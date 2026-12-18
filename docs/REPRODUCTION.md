@@ -1,5 +1,7 @@
 # Reproduction
 
+These records cover the earlier PDMM experiments. See [SyncDMM](../syncdmm/README.md) for the December symbolic generator and its four research questions.
+
 ## Saved-data analysis
 
 ```sh

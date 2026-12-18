@@ -1,0 +1,219 @@
+pc	target	callback	jimple
+0	-1	-	p_10 := @parameter0: android.os.Bundle[]
+1	-1	-	p_14 := @parameter1: android.os.Bundle[]
+2	-1	-	p_22 := @parameter2: android.os.Bundle[]
+3	-1	-	p_28 := @parameter3: android.os.Bundle[]
+4	-1	-	preds_0 := @parameter4: boolean[]
+5	-1	-	epochIndex_11 = 0
+6	-1	-	epochIndex_15 = 0
+7	-1	-	epochIndex_23 = 0
+8	-1	-	epochIndex_29 = 0
+9	-1	-	self_1 = null
+10	214	-	if preds_0 == null goto nop
+11	-1	-	cursor_2 = 0
+12	-1	-	capacity_3 = lengthof preds_0
+13	-1	-	nop
+14	214	-	if cursor_2 >= capacity_3 goto nop
+15	-1	-	z_4 = preds_0[cursor_2]
+16	-1	-	cursor_2 = cursor_2 + 1
+17	212	-	if z_4 == 0 goto nop
+18	-1	-	self_1 = new newholdout.A
+19	-1	A.<init>	specialinvoke self_1.<newholdout.A: void <init>()>()
+20	-1	-	frag_6 = null
+21	214	-	if cursor_2 >= capacity_3 goto nop
+22	-1	-	attached_7 = preds_0[cursor_2]
+23	-1	-	cursor_2 = cursor_2 + 1
+24	-1	-	frag_8 = null
+25	214	-	if cursor_2 >= capacity_3 goto nop
+26	-1	-	attached_9 = preds_0[cursor_2]
+27	-1	-	cursor_2 = cursor_2 + 1
+28	-1	-	nop
+29	45	-	if attached_7 == 0 goto nop
+30	-1	-	frag_6 = new newholdout.X
+31	-1	X.<init>	specialinvoke frag_6.<newholdout.X: void <init>()>()
+32	216	-	if p_10 == null goto nop
+33	-1	-	numEpochs_13 = lengthof p_10
+34	216	-	if epochIndex_11 >= numEpochs_13 goto nop
+35	-1	-	fragmentInput_12 = p_10[epochIndex_11]
+36	-1	-	epochIndex_11 = epochIndex_11 + 1
+37	-1	-	nop
+38	-1	-	nop
+39	-1	-	nop
+40	-1	-	nop
+41	-1	-	nop
+42	-1	-	nop
+43	-1	X.onActivityCreated	virtualinvoke frag_6.<newholdout.X: void onActivityCreated(android.os.Bundle)>(fragmentInput_12)
+44	-1	-	nop
+45	-1	-	nop
+46	62	-	if attached_9 == 0 goto nop
+47	-1	-	frag_8 = new newholdout.Y
+48	-1	Y.<init>	specialinvoke frag_8.<newholdout.Y: void <init>()>()
+49	216	-	if p_14 == null goto nop
+50	-1	-	numEpochs_17 = lengthof p_14
+51	216	-	if epochIndex_15 >= numEpochs_17 goto nop
+52	-1	-	fragmentInput_16 = p_14[epochIndex_15]
+53	-1	-	epochIndex_15 = epochIndex_15 + 1
+54	-1	-	nop
+55	-1	-	nop
+56	-1	-	nop
+57	-1	-	nop
+58	-1	-	nop
+59	-1	-	nop
+60	-1	Y.onActivityCreated	virtualinvoke frag_8.<newholdout.Y: void onActivityCreated(android.os.Bundle)>(fragmentInput_16)
+61	-1	-	nop
+62	-1	-	nop
+63	-1	-	nop
+64	66	-	if attached_7 == 0 goto nop
+65	-1	X.onStart	virtualinvoke frag_6.<newholdout.X: void onStart()>()
+66	-1	-	nop
+67	69	-	if attached_9 == 0 goto nop
+68	-1	Y.onStart	virtualinvoke frag_8.<newholdout.Y: void onStart()>()
+69	-1	-	nop
+70	214	-	if cursor_2 >= capacity_3 goto nop
+71	-1	-	z_18 = preds_0[cursor_2]
+72	-1	-	cursor_2 = cursor_2 + 1
+73	75	-	if z_18 == 0 goto nop
+74	-1	-	nop
+75	-1	-	nop
+76	-1	-	nop
+77	-1	-	nop
+78	-1	-	activityOutput_5 = null
+79	-1	-	nop
+80	82	-	if attached_7 == 0 goto nop
+81	-1	X.onResume	virtualinvoke frag_6.<newholdout.X: void onResume()>()
+82	-1	-	nop
+83	85	-	if attached_9 == 0 goto nop
+84	-1	Y.onResume	virtualinvoke frag_8.<newholdout.Y: void onResume()>()
+85	-1	-	nop
+86	-1	A.onPostResume	virtualinvoke self_1.<newholdout.A: void onPostResume()>()
+87	-1	-	nop
+88	214	-	if cursor_2 >= capacity_3 goto nop
+89	-1	-	z_19 = preds_0[cursor_2]
+90	-1	-	cursor_2 = cursor_2 + 1
+91	150	-	if z_19 == 0 goto nop
+92	214	-	if cursor_2 >= capacity_3 goto nop
+93	-1	-	nestedAttached_21 = preds_0[cursor_2]
+94	-1	-	cursor_2 = cursor_2 + 1
+95	118	-	if nestedAttached_21 == 0 goto nop
+96	-1	-	nestedFrag_20 = new newholdout.X
+97	-1	X.<init>	specialinvoke nestedFrag_20.<newholdout.X: void <init>()>()
+98	216	-	if p_22 == null goto nop
+99	-1	-	numEpochs_25 = lengthof p_22
+100	216	-	if epochIndex_23 >= numEpochs_25 goto nop
+101	-1	-	fragmentInput_24 = p_22[epochIndex_23]
+102	-1	-	epochIndex_23 = epochIndex_23 + 1
+103	-1	-	nop
+104	-1	-	nop
+105	-1	-	nop
+106	-1	-	nop
+107	-1	-	nop
+108	-1	-	nop
+109	-1	X.onActivityCreated	virtualinvoke nestedFrag_20.<newholdout.X: void onActivityCreated(android.os.Bundle)>(fragmentInput_24)
+110	-1	-	nop
+111	-1	X.onStart	virtualinvoke nestedFrag_20.<newholdout.X: void onStart()>()
+112	-1	X.onResume	virtualinvoke nestedFrag_20.<newholdout.X: void onResume()>()
+113	-1	X.onPause	virtualinvoke nestedFrag_20.<newholdout.X: void onPause()>()
+114	-1	X.onStop	virtualinvoke nestedFrag_20.<newholdout.X: void onStop()>()
+115	-1	-	nop
+116	-1	X.onDestroy	virtualinvoke nestedFrag_20.<newholdout.X: void onDestroy()>()
+117	-1	-	nop
+118	-1	-	nop
+119	214	-	if cursor_2 >= capacity_3 goto nop
+120	-1	-	nestedAttached_27 = preds_0[cursor_2]
+121	-1	-	cursor_2 = cursor_2 + 1
+122	145	-	if nestedAttached_27 == 0 goto nop
+123	-1	-	nestedFrag_26 = new newholdout.Y
+124	-1	Y.<init>	specialinvoke nestedFrag_26.<newholdout.Y: void <init>()>()
+125	216	-	if p_28 == null goto nop
+126	-1	-	numEpochs_31 = lengthof p_28
+127	216	-	if epochIndex_29 >= numEpochs_31 goto nop
+128	-1	-	fragmentInput_30 = p_28[epochIndex_29]
+129	-1	-	epochIndex_29 = epochIndex_29 + 1
+130	-1	-	nop
+131	-1	-	nop
+132	-1	-	nop
+133	-1	-	nop
+134	-1	-	nop
+135	-1	-	nop
+136	-1	Y.onActivityCreated	virtualinvoke nestedFrag_26.<newholdout.Y: void onActivityCreated(android.os.Bundle)>(fragmentInput_30)
+137	-1	-	nop
+138	-1	Y.onStart	virtualinvoke nestedFrag_26.<newholdout.Y: void onStart()>()
+139	-1	Y.onResume	virtualinvoke nestedFrag_26.<newholdout.Y: void onResume()>()
+140	-1	Y.onPause	virtualinvoke nestedFrag_26.<newholdout.Y: void onPause()>()
+141	-1	Y.onStop	virtualinvoke nestedFrag_26.<newholdout.Y: void onStop()>()
+142	-1	-	nop
+143	-1	Y.onDestroy	virtualinvoke nestedFrag_26.<newholdout.Y: void onDestroy()>()
+144	-1	-	nop
+145	-1	-	nop
+146	214	-	if cursor_2 >= capacity_3 goto nop
+147	-1	-	z_32 = preds_0[cursor_2]
+148	-1	-	cursor_2 = cursor_2 + 1
+149	87	-	if z_32 == 0 goto nop
+150	-1	-	nop
+151	153	-	if attached_7 == 0 goto nop
+152	-1	X.onPause	virtualinvoke frag_6.<newholdout.X: void onPause()>()
+153	-1	-	nop
+154	156	-	if attached_9 == 0 goto nop
+155	-1	Y.onPause	virtualinvoke frag_8.<newholdout.Y: void onPause()>()
+156	-1	-	nop
+157	-1	A.onPause	virtualinvoke self_1.<newholdout.A: void onPause()>()
+158	214	-	if cursor_2 >= capacity_3 goto nop
+159	-1	-	z_33 = preds_0[cursor_2]
+160	-1	-	cursor_2 = cursor_2 + 1
+161	77	-	if z_33 == 0 goto nop
+162	-1	-	nop
+163	165	-	if attached_7 == 0 goto nop
+164	-1	X.onStop	virtualinvoke frag_6.<newholdout.X: void onStop()>()
+165	-1	-	nop
+166	168	-	if attached_9 == 0 goto nop
+167	-1	Y.onStop	virtualinvoke frag_8.<newholdout.Y: void onStop()>()
+168	-1	-	nop
+169	-1	-	nop
+170	214	-	if cursor_2 >= capacity_3 goto nop
+171	-1	-	z_34 = preds_0[cursor_2]
+172	-1	-	cursor_2 = cursor_2 + 1
+173	181	-	if z_34 == 0 goto nop
+174	176	-	if attached_7 == 0 goto nop
+175	-1	-	nop
+176	-1	-	nop
+177	179	-	if attached_9 == 0 goto nop
+178	-1	-	nop
+179	-1	-	nop
+180	-1	-	nop
+181	-1	-	nop
+182	-1	-	nop
+183	214	-	if cursor_2 >= capacity_3 goto nop
+184	-1	-	z_35 = preds_0[cursor_2]
+185	-1	-	cursor_2 = cursor_2 + 1
+186	196	-	if z_35 == 0 goto nop
+187	-1	-	nop
+188	-1	-	nop
+189	191	-	if attached_7 == 0 goto nop
+190	-1	X.onStart	virtualinvoke frag_6.<newholdout.X: void onStart()>()
+191	-1	-	nop
+192	194	-	if attached_9 == 0 goto nop
+193	-1	Y.onStart	virtualinvoke frag_8.<newholdout.Y: void onStart()>()
+194	-1	-	nop
+195	77	-	goto [?= nop]
+196	-1	-	nop
+197	201	-	if attached_7 == 0 goto nop
+198	-1	-	nop
+199	-1	X.onDestroy	virtualinvoke frag_6.<newholdout.X: void onDestroy()>()
+200	-1	-	nop
+201	-1	-	nop
+202	206	-	if attached_9 == 0 goto nop
+203	-1	-	nop
+204	-1	Y.onDestroy	virtualinvoke frag_8.<newholdout.Y: void onDestroy()>()
+205	-1	-	nop
+206	-1	-	nop
+207	-1	-	nop
+208	214	-	if cursor_2 >= capacity_3 goto nop
+209	-1	-	z_36 = preds_0[cursor_2]
+210	-1	-	cursor_2 = cursor_2 + 1
+211	13	-	if z_36 == 0 goto nop
+212	-1	-	nop
+213	-1	-	return self_1
+214	-1	-	nop
+215	-1	-	return null
+216	-1	-	nop
+217	-1	-	return null

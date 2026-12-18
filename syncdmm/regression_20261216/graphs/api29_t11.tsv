@@ -1,0 +1,70 @@
+pc	target	callback	jimple
+0	-1	-	p_5 := @parameter0: android.os.Bundle
+1	-1	-	p_7 := @parameter1: android.os.Bundle
+2	-1	-	p_8 := @parameter2: android.os.Bundle
+3	-1	-	p_13 := @parameter3: android.os.Bundle
+4	-1	-	preds_0 := @parameter4: boolean[]
+5	-1	-	self_1 = null
+6	67	-	if preds_0 == null goto nop
+7	-1	-	cursor_2 = 0
+8	-1	-	capacity_3 = lengthof preds_0
+9	-1	-	nop
+10	67	-	if cursor_2 >= capacity_3 goto nop
+11	-1	-	z_4 = preds_0[cursor_2]
+12	-1	-	cursor_2 = cursor_2 + 1
+13	65	-	if z_4 == 0 goto nop
+14	-1	-	self_1 = new fixture.A
+15	-1	A.<init>	specialinvoke self_1.<fixture.A: void <init>()>()
+16	-1	A.onCreate	virtualinvoke self_1.<fixture.A: void onCreate(android.os.Bundle)>(p_5)
+17	-1	A.onStart	virtualinvoke self_1.<fixture.A: void onStart()>()
+18	67	-	if cursor_2 >= capacity_3 goto nop
+19	-1	-	z_6 = preds_0[cursor_2]
+20	-1	-	cursor_2 = cursor_2 + 1
+21	23	-	if z_6 == 0 goto nop
+22	-1	A.onRestoreInstanceState	virtualinvoke self_1.<fixture.A: void onRestoreInstanceState(android.os.Bundle)>(p_7)
+23	-1	-	nop
+24	-1	A.onPostCreate	virtualinvoke self_1.<fixture.A: void onPostCreate(android.os.Bundle)>(p_8)
+25	-1	-	nop
+26	-1	A.onResume	virtualinvoke self_1.<fixture.A: void onResume()>()
+27	-1	A.onPostResume	virtualinvoke self_1.<fixture.A: void onPostResume()>()
+28	-1	-	nop
+29	67	-	if cursor_2 >= capacity_3 goto nop
+30	-1	-	z_9 = preds_0[cursor_2]
+31	-1	-	cursor_2 = cursor_2 + 1
+32	37	-	if z_9 == 0 goto nop
+33	67	-	if cursor_2 >= capacity_3 goto nop
+34	-1	-	z_10 = preds_0[cursor_2]
+35	-1	-	cursor_2 = cursor_2 + 1
+36	28	-	if z_10 == 0 goto nop
+37	-1	-	nop
+38	-1	A.onPause	virtualinvoke self_1.<fixture.A: void onPause()>()
+39	67	-	if cursor_2 >= capacity_3 goto nop
+40	-1	-	z_11 = preds_0[cursor_2]
+41	-1	-	cursor_2 = cursor_2 + 1
+42	25	-	if z_11 == 0 goto nop
+43	-1	-	nop
+44	67	-	if cursor_2 >= capacity_3 goto nop
+45	-1	-	z_12 = preds_0[cursor_2]
+46	-1	-	cursor_2 = cursor_2 + 1
+47	49	-	if z_12 == 0 goto nop
+48	-1	A.onSaveInstanceState	virtualinvoke self_1.<fixture.A: void onSaveInstanceState(android.os.Bundle)>(p_13)
+49	-1	-	nop
+50	-1	A.onStop	virtualinvoke self_1.<fixture.A: void onStop()>()
+51	-1	-	nop
+52	67	-	if cursor_2 >= capacity_3 goto nop
+53	-1	-	z_14 = preds_0[cursor_2]
+54	-1	-	cursor_2 = cursor_2 + 1
+55	59	-	if z_14 == 0 goto nop
+56	-1	A.onRestart	virtualinvoke self_1.<fixture.A: void onRestart()>()
+57	-1	A.onStart	virtualinvoke self_1.<fixture.A: void onStart()>()
+58	25	-	goto [?= nop]
+59	-1	-	nop
+60	-1	A.onDestroy	virtualinvoke self_1.<fixture.A: void onDestroy()>()
+61	67	-	if cursor_2 >= capacity_3 goto nop
+62	-1	-	z_15 = preds_0[cursor_2]
+63	-1	-	cursor_2 = cursor_2 + 1
+64	9	-	if z_15 == 0 goto nop
+65	-1	-	nop
+66	-1	-	return self_1
+67	-1	-	nop
+68	-1	-	return null

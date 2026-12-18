@@ -1,0 +1,80 @@
+    public static android.app.Fragment dummyMainMethod_fbx_p4_F(android.content.Intent, android.app.Activity)
+    {
+        fbx.p4.F $r0;
+        'int' $i0;
+        android.view.View $r1, $r2;
+        android.content.Intent parameter0;
+        android.app.Activity parameter1;
+
+        parameter0 := @parameter0: android.content.Intent;
+
+        parameter1 := @parameter1: android.app.Activity;
+
+        $i0 = 0;
+
+        $r0 = new fbx.p4.F;
+
+        specialinvoke $r0.<fbx.p4.F: 'void' <init>()>();
+
+        if $i0 == 0 goto label1;
+
+     label1:
+        nop;
+
+        if $i0 == 1 goto label6;
+
+     label2:
+        virtualinvoke $r0.<fbx.p4.F: 'void' onAttach(android.app.Activity)>(parameter1);
+
+        virtualinvoke $r0.<fbx.p4.F: 'void' onCreate(android.os.Bundle)>(null);
+
+     label3:
+        $r1 = virtualinvoke $r0.<fbx.p4.F: android.view.View onCreateView(android.view.LayoutInflater,android.view.ViewGroup,android.os.Bundle)>(null, null, null);
+
+        virtualinvoke $r0.<fbx.p4.F: 'void' onViewCreated(android.view.View,android.os.Bundle)>(null, null);
+
+        virtualinvoke $r0.<fbx.p4.F: 'void' onActivityCreated(android.os.Bundle)>(null);
+
+     label4:
+        virtualinvoke $r0.<fbx.p4.F: 'void' onStart()>();
+
+     label5:
+        nop;
+
+        virtualinvoke $r0.<fbx.p4.F: 'void' onResume()>();
+
+        $r2 = new android.view.View;
+
+        specialinvoke $r2.<android.view.View: 'void' <init>(android.content.Context)>(null);
+
+        nop;
+
+        virtualinvoke $r0.<fbx.p4.F: 'void' onPause()>();
+
+        if $i0 == 2 goto label5;
+
+        virtualinvoke $r0.<fbx.p4.F: 'void' onSaveInstanceState(android.os.Bundle)>(null);
+
+        virtualinvoke $r0.<fbx.p4.F: 'void' onStop()>();
+
+        if $i0 == 3 goto label3;
+
+        if $i0 == 4 goto label4;
+
+        virtualinvoke $r0.<fbx.p4.F: 'void' onDestroyView()>();
+
+        if $i0 == 5 goto label3;
+
+        virtualinvoke $r0.<fbx.p4.F: 'void' onDestroy()>();
+
+        virtualinvoke $r0.<fbx.p4.F: 'void' onDetach()>();
+
+        if $i0 == 6 goto label2;
+
+        $r0 = null;
+
+     label6:
+        nop;
+
+        return $r0;
+    }

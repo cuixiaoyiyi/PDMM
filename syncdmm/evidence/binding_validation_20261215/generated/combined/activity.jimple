@@ -1,0 +1,161 @@
+    public static test.A DMMPP(android.os.Bundle, boolean[])
+    {
+        android.os.Bundle activityOutput_5, activityInput_6, p_7;
+        boolean[] preds_0;
+        test.A self_1;
+        int cursor_2, capacity_3;
+        boolean z_4, z_8, z_9, z_10, z_11, z_12, z_13, z_14;
+
+        p_7 := @parameter0: android.os.Bundle;
+
+        preds_0 := @parameter1: boolean[];
+
+        activityInput_6 = p_7;
+
+        self_1 = null;
+
+        if preds_0 == null goto label9;
+
+        cursor_2 = 0;
+
+        capacity_3 = lengthof preds_0;
+
+     label1:
+        nop;
+
+        if cursor_2 >= capacity_3 goto label9;
+
+        z_4 = preds_0[cursor_2];
+
+        cursor_2 = cursor_2 + 1;
+
+        if z_4 == 0 goto label8;
+
+        self_1 = new test.A;
+
+        specialinvoke self_1.<test.A: void <init>()>();
+
+        virtualinvoke self_1.<test.A: void onCreate(android.os.Bundle)>(activityInput_6);
+
+        virtualinvoke self_1.<test.A: void onStart()>();
+
+        if cursor_2 >= capacity_3 goto label9;
+
+        z_8 = preds_0[cursor_2];
+
+        cursor_2 = cursor_2 + 1;
+
+        if z_8 == 0 goto label2;
+
+        if activityInput_6 == null goto label2;
+
+        virtualinvoke self_1.<test.A: void onRestoreInstanceState(android.os.Bundle)>(activityInput_6);
+
+     label2:
+        nop;
+
+        virtualinvoke self_1.<test.A: void onPostCreate(android.os.Bundle)>(activityInput_6);
+
+     label3:
+        nop;
+
+        activityOutput_5 = null;
+
+        virtualinvoke self_1.<test.A: void onResume()>();
+
+        nop;
+
+     label4:
+        nop;
+
+        if cursor_2 >= capacity_3 goto label9;
+
+        z_9 = preds_0[cursor_2];
+
+        cursor_2 = cursor_2 + 1;
+
+        if z_9 == 0 goto label5;
+
+        if cursor_2 >= capacity_3 goto label9;
+
+        z_10 = preds_0[cursor_2];
+
+        cursor_2 = cursor_2 + 1;
+
+        if z_10 == 0 goto label4;
+
+     label5:
+        nop;
+
+        virtualinvoke self_1.<test.A: void onPause()>();
+
+        if cursor_2 >= capacity_3 goto label9;
+
+        z_11 = preds_0[cursor_2];
+
+        cursor_2 = cursor_2 + 1;
+
+        if z_11 == 0 goto label3;
+
+        nop;
+
+        virtualinvoke self_1.<test.A: void onStop()>();
+
+        if cursor_2 >= capacity_3 goto label9;
+
+        z_12 = preds_0[cursor_2];
+
+        cursor_2 = cursor_2 + 1;
+
+        if z_12 == 0 goto label6;
+
+        activityOutput_5 = new android.os.Bundle;
+
+        specialinvoke activityOutput_5.<android.os.Bundle: void <init>()>();
+
+        virtualinvoke self_1.<test.A: void onSaveInstanceState(android.os.Bundle)>(activityOutput_5);
+
+     label6:
+        nop;
+
+        nop;
+
+        if cursor_2 >= capacity_3 goto label9;
+
+        z_13 = preds_0[cursor_2];
+
+        cursor_2 = cursor_2 + 1;
+
+        if z_13 == 0 goto label7;
+
+        virtualinvoke self_1.<test.A: void onRestart()>();
+
+        virtualinvoke self_1.<test.A: void onStart()>();
+
+        goto label3;
+
+     label7:
+        nop;
+
+        virtualinvoke self_1.<test.A: void onDestroy()>();
+
+        activityInput_6 = activityOutput_5;
+
+        if cursor_2 >= capacity_3 goto label9;
+
+        z_14 = preds_0[cursor_2];
+
+        cursor_2 = cursor_2 + 1;
+
+        if z_14 == 0 goto label1;
+
+     label8:
+        nop;
+
+        return self_1;
+
+     label9:
+        nop;
+
+        return null;
+    }

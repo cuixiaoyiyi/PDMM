@@ -1,5 +1,7 @@
 # Experiment data
 
+These records cover the earlier PDMM experiments. See [SyncDMM](../syncdmm/README.md) for the December symbolic generator and its four research questions.
+
 `experiments/data/manifest.json` records the size, row count, and SHA-256 of each data file. Empty numeric cells represent unavailable observations. Failed and incomplete runs retain their status and do not contribute invented zeros.
 
 | File | Rows | Unit |

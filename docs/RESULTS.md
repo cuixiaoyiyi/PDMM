@@ -1,5 +1,7 @@
 # Reported results
 
+These records cover the earlier PDMM experiments. See [SyncDMM](../syncdmm/README.md) for the December symbolic generator and its four research questions.
+
 Run `python scripts/reproduce_results.py --output reproduced` to recompute these values from the included measurements.
 
 ## Lifecycle interaction modeling

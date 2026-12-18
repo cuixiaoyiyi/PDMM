@@ -1,0 +1,63 @@
+{
+  "above_500": 668,
+  "absent_stage_major": 500,
+  "all_six_entries": 2748,
+  "apps": 20,
+  "comparisons": 68,
+  "confirmed_final_major": 500,
+  "count_log_agreement": 100,
+  "count_log_cross_tab": {
+    "exception_nonempty": 80,
+    "none_absent": 20
+  },
+  "counter_totals": {
+    "admitted_work_items": 190504,
+    "entries": 2301,
+    "entries_at_cap": 322,
+    "entries_skipping": 322,
+    "entries_without_return": 105,
+    "exceptions": 7151,
+    "formals": 136104,
+    "length_limits": 0,
+    "other_leaves": 20462,
+    "rejected_if_tests": 106058,
+    "root_returns": 162891,
+    "runs_skipping": 90,
+    "runs_with_exceptions": 80,
+    "skipped_budget_edges": 18439,
+    "visited_units_sum": 343473,
+    "within_range": 33
+  },
+  "counts": 100,
+  "event_scope": "Observed generation and solve notifications. Final major GC occupancy is separate.",
+  "first_start": "2026-12-16T02:25:27.674+00:00",
+  "holm_rejections": 9,
+  "largest": 976,
+  "last_end": "2026-12-16T04:18:13.368+00:00",
+  "logs": {
+    "count": {
+      "absent": 20,
+      "apps_nonempty": 16,
+      "empty": 0,
+      "nonempty": 80
+    },
+    "timed": {
+      "absent": 100,
+      "apps_nonempty": 16,
+      "empty": 0,
+      "nonempty": 400
+    }
+  },
+  "notifications": 5289,
+  "overlaps": 0,
+  "paired_unit": "median of five repetitions per APK and configuration",
+  "tests": "Exact two-sided signed ranks, zeros excluded, tied mean ranks. Holm over 17 x 4.",
+  "timed_entries": 11505,
+  "timings": 500,
+  "variable_cells": 27,
+  "within_hsm_rules_to_perarg": {
+    "external_wall_seconds": 1.0062392132047042,
+    "forced_gc_after_heap_bytes": 1.0001002018969447,
+    "visited_units_sum": 1.0062433429454707
+  }
+}

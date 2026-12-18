@@ -1,0 +1,56 @@
+{
+  "corpus__fr.neamar.kiss": {
+    "original_apk": "da6ab0b1219ad3b5ee573698523fb15d60a918083e0843f94a03c1b12e1098c9",
+    "result": "ok",
+    "receipt": "c9d0c46635cfc443ba2d96f4af60da13625a15d8f5cd2222acebf421c5887647",
+    "raw": "834820980d38f81031fb64b232587b7bfb66d6c035b8359e675121ed012c3345",
+    "process_log": "7153f04b5c84aa2ff4fe40e72a5acf14230ef8f41503a51234eb18287e086695",
+    "body_count": 180,
+    "formals": {
+      "fixed/perarg": 52,
+      "fixed/pertype": 34,
+      "fixed/rules": 52,
+      "hsm/perarg": 52,
+      "hsm/pertype": 34,
+      "hsm/rules": 52
+    },
+    "started_at": "2026-12-16T02:11:24.486+00:00",
+    "ended_at": "2026-12-16T02:11:36.285+00:00",
+    "wall_seconds": 11.663055399956647,
+    "exit_code": 0,
+    "peak_root_working_set_bytes": 539697152,
+    "peak_tree_sampled_working_set_bytes": 547860480,
+    "sample_interval_s": 0.5,
+    "concurrency_in_retry": 1,
+    "host_jvms_at_launch": 4,
+    "first_receipt_sha256": "4f06c9c4e8d493d607023b0b556fe1d403b57fafcfda89d69f122135e2761ba6",
+    "included_in_primary": false
+  },
+  "large__antennapod": {
+    "original_apk": "8faee459f952e62e5c12be18620911b01c15b5fa0ee67768dcf8ae1e1a68b09c",
+    "result": "ok",
+    "receipt": "dc60ebebab6e2bf853bd662d2df1f5276b28d758da4a15f2f875831ac76f479c",
+    "raw": "df61dc7d1d45d525ef2d92f61b9e2a830c9a264af4ca4dd2fd01d99a1eaa69fc",
+    "process_log": "f6df1a48846d8e361374086ac6ebb171072e0378a197b89488773e394e9f25d4",
+    "body_count": 816,
+    "formals": {
+      "fixed/perarg": 325,
+      "fixed/pertype": 269,
+      "fixed/rules": 266,
+      "hsm/perarg": 357,
+      "hsm/pertype": 252,
+      "hsm/rules": 291
+    },
+    "started_at": "2026-12-16T02:11:50.951+00:00",
+    "ended_at": "2026-12-16T02:12:30.701+00:00",
+    "wall_seconds": 39.6238659999799,
+    "exit_code": 0,
+    "peak_root_working_set_bytes": 936562688,
+    "peak_tree_sampled_working_set_bytes": 943513600,
+    "sample_interval_s": 0.5,
+    "concurrency_in_retry": 1,
+    "host_jvms_at_launch": 4,
+    "first_receipt_sha256": "aab0f86c76d8d631ea70b33728727b6b765041c967767bc936a171c1bc0693f2",
+    "included_in_primary": false
+  }
+}

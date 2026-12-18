@@ -1,0 +1,38 @@
+{
+  "source": {
+    "ExportEntries.java": "593639c159f2df0eabcedb27aa9a0764295310c6cd8d59f7bb3225dc9da2a413",
+    "Gen8.java": "22b99e387cd61da9c6cdb033da6279b13bcd4931b8f1411bfff44d2fd7bff1bc",
+    "ActivityOrder.java": "e5f9f158064727e4a76061edd37469a65b4ac7697f0730a68c075f8d894cecd6",
+    "Kinds.java": "1f12b67c542349dc32dbd071260816d2a2ddfed6459aeca81e5661e596846065",
+    "SootSetup.java": "0d88a69ab4fb336dc61ea68a7a9fd8d100c83f0014f9d8e89b4c12c98fcba26d",
+    "FragmentHosts.java": "65ed4ee0a559bc9dffcf4a57a0b0322beb7c0d4a6bd12c7e6b44560217f0d10c"
+  },
+  "classes": {
+    "ActivityOrder.class": "437733d97c7014cb0e6c27ce93de39b4ff2520d05cda63a777d94669a6268202",
+    "Kinds.class": "60a744f43d7361fea46a7b27b07ca4029b51e130f289564fd94ace74cee8dfa0",
+    "ExportEntries.class": "d83cfad4bafca85727e035598fd7c68916e8aa505e83d0cbab84de477a3029ed",
+    "FragmentHosts$Info.class": "ff627952599435e76804d821b44b652b8a7a0208338e371e8af310916f90a4f8",
+    "FragmentHosts.class": "5b64b2d5f661b2f6f68c71701e3f04d4b8a1c1dd37284bed1e2653e3da8fdfff",
+    "Gen8$1.class": "301192cfd1370fb87195f728e54a0e2a7551e344d3f03dfde03a1ab3888d8357",
+    "Gen8$FragmentEpoch.class": "7f6e2a5c9f4f5c06be1fecaa1d1b4c4ea511dcce7f75c7fd96fd40613fe6f962",
+    "Gen8$Lifecycle.class": "a1e02f337bb28448771a2b607436255fb24aea45f65e11bfe7ee60f255f4b843",
+    "Gen8$Params.class": "fc26af3a5261cb99cbde712a269eb3d86572288d42221457dee2df53b39f7f99",
+    "Gen8$Result.class": "bd1d217a5eee65191421ec1a236dc5f49916690239c09f9cb77c6c69892574c3",
+    "Gen8.class": "5918f0bd6bc563fb6f858df50d90ca07f015b76d63432b9771b1ec40b1369ba1",
+    "SootSetup$1.class": "b377f70d2f34f18302cf5c86831e224bfc93821e928c3ea023fb69c317987890",
+    "SootSetup.class": "f4be9465c7b4ca30a48a50cd0101ac40d9a34407e8349896efdeb0c33c96d6fe"
+  },
+  "jdk": "java version \"1.8.0_121\"\r\nJava(TM) SE Runtime Environment (build 1.8.0_121-b13)\r\nJava HotSpot(TM) 64-Bit Server VM (build 25.121-b13, mixed mode)\r\n",
+  "jar": "89152091f35c75795c2fdee17bf5ebfbdca60b5e7e79a6f789b3bc33f23cdea1",
+  "aapt": "2a9bd1798d3841c7592d995c87fd1fb92397cdb700f076c51b9e9e722f9eb82c",
+  "cohort": "a6075279437489ef8580959e8b757422702a86fa181a866db67a8847febc1aa9",
+  "platforms": {
+    "android-25": "0ae3bbc23e47d2fa5b8e2523a6c0dc0c0d093c2f3bbd2db515c2ff87b1c339c1",
+    "android-29": "d4ce0daae1695abc7497009c61237f774f52c6ffdc222784e03f60effb917532",
+    "android-30": "ffb9f6f7bb313642d8c4abf28566af829405e370ad9151e2258811a514b8bbb6"
+  },
+  "runtime": 29,
+  "mode": "HSM/Rules dynamicPlacement",
+  "workers": 1,
+  "sampling_seconds": 0.5
+}

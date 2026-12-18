@@ -1,0 +1,29 @@
+{
+  "seal2": "846dc8f2fa786ea8c4702957391fed2ea8b29fb1040d78a916178a51abcc887f",
+  "graphs": {
+    "X_off": {
+      "graph_sha256": "b4d1f6cbc261b4e8e256039d4c14ae9bf10ce9b3d20e7f7657f6220a1e47629f",
+      "inputs": 30,
+      "unique_words": 8,
+      "index_sha256": "f3e0e3d561184b85dfaac908ccfbb8ccc09de63129bbb2719f56abf916d331e8"
+    },
+    "X_on": {
+      "graph_sha256": "720622691998d778dd171777123c5da0c94f2ea76df285c6833459f1ceb68344",
+      "inputs": 170,
+      "unique_words": 53,
+      "index_sha256": "3beec2bd1db07fb8f588dec06d1e11dc58b336fc13b0fc72d2a99666a42448cb"
+    },
+    "XY_off": {
+      "graph_sha256": "baa1c8fd7fd35f82181dc53289ba4694d5c97f271f62e9b7fdc3b4ccce788d68",
+      "inputs": 340,
+      "unique_words": 132,
+      "index_sha256": "3cc89794cbad8de7e0caae909b5df27982ed30a8a3e196f1885afe4b4adb3543"
+    },
+    "XY_on": {
+      "graph_sha256": "2b77bbdabafb05d2c8906f7db7746a962dc6a8b2273322dd82cb474f848b09fa",
+      "inputs": 17476,
+      "unique_words": 11444,
+      "index_sha256": "69aa4eb9430e60bbe27c4e74c1027c114d4ea99a3cc5e57f34b3dedb920faea0"
+    }
+  }
+}

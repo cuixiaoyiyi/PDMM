@@ -1,0 +1,15 @@
+{
+  "local_utc": "2026-12-16T01:36:16.273727+00:00",
+  "stage": 2,
+  "sha256": {
+    "JSS-LaTeX/evidence/holdout_20261216/seal1.json": "b0a6b29863067b2003065e41475cfc8391a36535efb2f0297a73c3844ce98b9f",
+    "JSS-LaTeX/evidence/holdout_20261216/Programs.java": "9371291bab13d068285708930e78e190fa763d666226f97d17db6c3082c8e454",
+    "JSS-LaTeX/evidence/holdout_20261216/Fixture.java": "61a3a212356eaf814c3c1d15466735b833032fc2743d51923957b47c6f785a82",
+    "JSS-LaTeX/evidence/holdout_20261216/inputs.py": "7a27b490cd52ea47a3ec04ae89284b83be257e260f6bff9445eab477fbad5462",
+    "JSS-LaTeX/evidence/holdout_20261216/graphs.py": "988c1521d7404cadcca36bea7417e9d1cdf438e5cfdad4672daaab18cb8b3b7b",
+    "JSS-LaTeX/evidence/holdout_20261216/compare.py": "494a94279dd21c6a24688265d54acd66313fed44d30cf9ac8f8f33d5947b4eef",
+    "JSS-LaTeX/evidence/holdout_20261216/evaluate.py": "d3cd14a40c6c1eec657782b1a9278364c0f2e0d1b92bab0ff6aedebb258cef1d",
+    "JSS-LaTeX/evidence/holdout_20261216/fifo.jsonl": "1eaadc41d35fd485b0ccf7ae774c8c79de33bbe794858124cab5342909f1072b",
+    "JSS-LaTeX/evidence/holdout_20261216/reverse.jsonl": "b31d1f6a266f88b2085a987df8c1ad1cf3add290203baf5970b4e04173c9670f"
+  }
+}

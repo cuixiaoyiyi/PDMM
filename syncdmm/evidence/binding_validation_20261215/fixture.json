@@ -1,0 +1,51 @@
+{
+  "checks": {
+    "binding": [
+      "PASS standalone repeat view consumes separate nullable input, view and save"
+    ],
+    "combined": [
+      "PASS standalone repeat view consumes separate nullable input, view and save",
+      "PASS two A epochs, restore/post inputs, fresh save and recreation handoff",
+      "PASS restart followed by skipped save or second fresh save",
+      "PASS nested same-class F, reciprocal host, view return and F state/save",
+      "PASS independent nested guard and null-view exclusion",
+      "PASS missing producer fallback, incompatible notification excluded",
+      "PASS exhausted state array terminates before dispatch"
+    ],
+    "original": [
+      "REPRODUCED historical input/save alias, class-state alias and receiver overwrite"
+    ]
+  },
+  "compiler": "javac 1.8.0_121",
+  "generated": {
+    "binding": {
+      "activity.jimple": "416a2c7417eed831dbe4889856553d17d8579f61f52f28068d2b147ded838931",
+      "nested.jimple": "1e0e8d539b359fef8e0b10a04d082c175a6a414e00a4c1f4df0ea5e613459850",
+      "standalone.jimple": "23ae58c1c363ba670a7fc25225da10839fdb2b29b7a2aa8ce304292182f860ac"
+    },
+    "combined": {
+      "activity.jimple": "2dc892f91e6280c1123777998910460154f95ebb576697dff47387a5c4304239",
+      "mixed.jimple": "6bee748b8a9824b4ab78f74d378be5b8b091bbc4a42b106413f85f9881fea739",
+      "nested.jimple": "128a776400f5395b0a58bdb2380cf0d1040c05b5b3a166f3a91b223cd5128b65",
+      "standalone.jimple": "23ae58c1c363ba670a7fc25225da10839fdb2b29b7a2aa8ce304292182f860ac"
+    },
+    "original": {
+      "historical.jimple": "eb0b573c6bfb9eab4a3d2b98648db2e54b034bacec5f48cb7244e323ff235e39"
+    }
+  },
+  "scope": "Synthetic Jimple fixtures only. Body.validate on binding and combined bodies. Historical baseline inspected structurally.",
+  "source_sha256": {
+    "0930Revision/src/rev/common/Kinds.java": "1f12b67c542349dc32dbd071260816d2a2ddfed6459aeca81e5661e596846065",
+    "0930Revision/src/rev8/FragmentHosts.java": "65ed4ee0a559bc9dffcf4a57a0b0322beb7c0d4a6bd12c7e6b44560217f0d10c",
+    "0930Revision/src/rev8/Gen8.java": "11291223a5f7fe7cd5a02465275a3f9f676a5f6be0dcbeebcde3404e639e728f",
+    "0930Revision/work/jss_20261215/binding/apply_binding.py": "3485df6c920e1a9fbac36d54e2d03d71e31568a757c395e536deeb5841b4b7ac",
+    "0930Revision/work/jss_20261215/binding/combined/rev8/Gen8.java": "9a93687be16c3ef47f06b04ca658d4a3e368098a82b73e45e1be0866a44e98a5",
+    "0930Revision/work/jss_20261215/binding/rev8/Gen8.java": "917ebc06bc0609c03b2270d6ffce5fc9082dba613501950abdb6837a4ecb102d",
+    "0930Revision/work/jss_20261215/lifecycle/rev/common/ActivityOrder.java": "e5f9f158064727e4a76061edd37469a65b4ac7697f0730a68c075f8d894cecd6",
+    "0930Revision/work/jss_20261215/lifecycle/rev8/Gen8.java": "8c7e2b1bfbcc818105ee5e3427b87816fce1979781f7c7735919f77a44703b4c",
+    "DMMPP/Androlic_DMMPP.jar": "228c61d17b90d43d85da8d7084749efab32757735b94204a0508b473ef0d614e",
+    "DMMPP/DMMPP.jar": "89152091f35c75795c2fdee17bf5ebfbdca60b5e7e79a6f789b3bc33f23cdea1",
+    "JSS-LaTeX/evidence/binding_validation_20261215/BindingFixture.java": "29afe3bd5167f99ccee8fcc4f7745b485064531105f2066f317b289c9563a2e2",
+    "JSS-LaTeX/evidence/binding_validation_20261215/build.py": "e0646fd62f163746a52cb76b11f6197f96eaba3321f62ef17dd8d9c60226f307"
+  }
+}

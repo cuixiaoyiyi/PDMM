@@ -1,0 +1,24 @@
+Observed executions, distinct orders, distinct paired projections 40 36 24
+off index 132 matched executions 11 retained 9 shared 9 observed only 27 model only 0
+on index 11444 matched executions 33 retained 41 shared 30 observed only 6 model only 11
+Lost observations 0
+Added observations 21
+Observed only
+  Y1C X1C Y1S X1S Y1R X1R [ X1P X1T X1D Y1P ] Y1T Y1D
+  Y1C X1C Y1S X1S Y1R X1R [ Y1P X1P ] Y1T X1T Y1D X1D
+  Y1C X1C Y1S X1S Y1R X1R [ Y1P Y1T Y1D X1P X1T X1D ]
+  Y1C X1C Y1S X1S Y1R X1R [ Y1P Y1T Y1D X1P ] X1T X1D
+  Y1C Y1S Y1R [ X1C X1S X1R Y1P X1P ] Y1T X1T Y1D X1D
+  [ Y1C Y1S Y1R X1C X1S X1R Y1P X1P ] Y1T X1T Y1D X1D
+Model only within observed paired projections. Validity unknown.
+  X1C X1S X1R [ Y1C Y1S Y1R X1P X1T X1D Y1P Y1T Y1D ]
+  X1C Y1C X1S Y1S X1R Y1R [ Y1P Y1T Y1D X1P X1T X1D ]
+  Y1C Y1S Y1R [ X1C X1S X1R X1P Y1P ] X1T Y1T X1D Y1D
+  Y1C Y1S Y1R [ X1C X1S X1R Y1P Y1T Y1D X1P X1T X1D ]
+  [ X1C X1S X1R Y1C Y1S Y1R X1P X1T X1D Y1P Y1T Y1D ]
+  [ X1C X1S X1R Y1C Y1S Y1R X1P X1T X1D Y1P ] Y1T Y1D
+  [ X1C X1S X1R Y1C Y1S Y1R Y1P Y1T Y1D X1P X1T X1D ]
+  [ Y1C Y1S Y1R X1C X1S X1R X1P X1T X1D Y1P Y1T Y1D ]
+  [ Y1C Y1S Y1R X1C X1S X1R X1P Y1P ] X1T Y1T X1D Y1D
+  [ Y1C Y1S Y1R X1C X1S X1R Y1P Y1T Y1D X1P X1T X1D ]
+  [ Y1C Y1S Y1R X1C X1S X1R Y1P Y1T Y1D X1P ] X1T X1D

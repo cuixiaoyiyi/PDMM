@@ -1,0 +1,14 @@
+{
+  "local_utc": "2026-12-16T01:33:24.754502+00:00",
+  "stage": 1,
+  "sha256": {
+    "JSS-LaTeX/evidence/holdout_20261216/protocol.md": "33bb889c268a466a3328d2dce4ca22f009a57adc0743504eb860b2e99ede03bd",
+    "JSS-LaTeX/evidence/holdout_20261216/seal.py": "af95b124feae2cfb5a12c5c01fb2e8cbdbdb7ac071e35813e9e2cb5d13ba3226",
+    "JSS-LaTeX/evidence/lifecycle_validation_20261215/placement/variant/rev8/Gen8.java": "22b99e387cd61da9c6cdb033da6279b13bcd4931b8f1411bfff44d2fd7bff1bc",
+    "JSS-LaTeX/evidence/revision_20261215/candidate/ActivityOrder.java": "e5f9f158064727e4a76061edd37469a65b4ac7697f0730a68c075f8d894cecd6",
+    "0930Revision/src/rev/common/Kinds.java": "1f12b67c542349dc32dbd071260816d2a2ddfed6459aeca81e5661e596846065",
+    "0930Revision/src/rev8/FragmentHosts.java": "65ed4ee0a559bc9dffcf4a57a0b0322beb7c0d4a6bd12c7e6b44560217f0d10c",
+    "DMMPP/DMMPP.jar": "89152091f35c75795c2fdee17bf5ebfbdca60b5e7e79a6f789b3bc33f23cdea1",
+    "DMMPP/Androlic_DMMPP.jar": "228c61d17b90d43d85da8d7084749efab32757735b94204a0508b473ef0d614e"
+  }
+}

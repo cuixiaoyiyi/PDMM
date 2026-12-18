@@ -1,0 +1,24 @@
+pc	target	callback	jimple
+0	-1	-	preds_0 := @parameter0: boolean[]
+1	-1	-	self_1 = null
+2	-1	-	z_2 = preds_0[0]
+3	21	-	if z_2 == 0 goto nop
+4	-1	-	self_1 = new fixture.S
+5	-1	S.<init>	specialinvoke self_1.<fixture.S: void <init>()>()
+6	-1	-	nop
+7	-1	-	nop
+8	-1	-	z_3 = preds_0[1]
+9	11	-	if z_3 == 0 goto nop
+10	-1	-	nop
+11	-1	-	nop
+12	-1	-	z_4 = preds_0[2]
+13	17	-	if z_4 == 0 goto nop
+14	-1	-	nop
+15	-1	-	nop
+16	-1	-	nop
+17	-1	-	nop
+18	-1	-	z_5 = preds_0[3]
+19	7	-	if z_5 == 0 goto nop
+20	-1	S.onDestroy	virtualinvoke self_1.<fixture.S: void onDestroy()>()
+21	-1	-	nop
+22	-1	-	return self_1

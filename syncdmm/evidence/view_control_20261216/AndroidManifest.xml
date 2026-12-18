@@ -1,0 +1,6 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="local.viewcheck.dec16">
+    <uses-sdk android:minSdkVersion="26" android:targetSdkVersion="29"/>
+    <application android:label="Blue View check" android:theme="@android:style/Theme.Material.Light.NoActionBar" android:allowBackup="false">
+        <activity android:name=".BlueActivity" android:exported="true"/>
+    </application>
+</manifest>

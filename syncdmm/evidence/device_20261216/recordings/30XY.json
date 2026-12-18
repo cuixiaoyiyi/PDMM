@@ -1,0 +1,31 @@
+{
+  "android_rss": null,
+  "api": 30,
+  "apk": "44b6bbad71c8f4af16ba287f072a70ac0e368976ea8127ec8c73f0b17714f44b",
+  "case": "30XY",
+  "concurrency": 1,
+  "elapsed": 2.194830299995374,
+  "end": "2026-12-16T01:38:19.755478+00:00",
+  "events": [
+    "30XY A 1 begin",
+    "30XY X 2 onActivityCreated",
+    "30XY X 2 onStart",
+    "30XY X 2 onResume",
+    "30XY A 1 onPostResume",
+    "30XY A 1 afterResume",
+    "30XY X 2 onPause",
+    "30XY X 2 onStop",
+    "30XY X 2 onDestroy",
+    "30XY A 1 applied",
+    "30XY A 1 onPause",
+    "30XY A 1 afterPause",
+    "30XY A 1 end"
+  ],
+  "pause_before_logcat_seconds": 0.2,
+  "peak_qemu_sampled_ws": 3505262592,
+  "samples": 1,
+  "serial": "emulator-5584",
+  "start": "2026-12-16T01:38:17.560672+00:00",
+  "status": "complete",
+  "target": 29
+}

@@ -1,0 +1,14 @@
+{
+  "api": 30,
+  "apk_sha256": "faa12415984a2afbd228a78998b33929feac368f281d36af73709bf2cffd8566",
+  "frozen_at": "2026-12-16T02:00:30.993447+00:00",
+  "permissions": [],
+  "source_sha256": {
+    "AndroidManifest.xml": "d298065ab73d9e03457d8824ef274ca1c0a6293b4d9193a5afe059cbeb7b1729",
+    "BlueActivity.java": "cb57e4b1a2115e6d0507d8e63a7df302381b9cda8d46943bfaeafeeecee5fc5b",
+    "protocol.md": "90edeffb948762aea874962d29059ebb6f25ab7ef3888e434d2bb4c4756887d9",
+    "run.py": "df8cf2889ea70db1bf824f6d78353b6f015bcc5f759e8e7d6658d9a463a06322"
+  },
+  "system_image": "Pkg.Desc=Android SDK System Image\nPkg.UserSrc=false\nPkg.Revision=10\nPkg.Dependencies=emulator#29.1.11\nAndroidVersion.ApiLevel=30\nSystemImage.Abi=x86_64\nSystemImage.GpuSupport=true\nSystemImage.TagId=default\nSystemImage.TagDisplay=Default Android System Image\n",
+  "target": 29
+}

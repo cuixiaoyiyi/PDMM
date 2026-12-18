@@ -1,0 +1,1164 @@
+{
+  "individual": [
+    {
+      "case": "01XY",
+      "off": 1,
+      "on": 1,
+      "role": "Y"
+    },
+    {
+      "case": "02XY",
+      "off": 0,
+      "on": 1,
+      "role": "Y"
+    },
+    {
+      "case": "03XY",
+      "off": 0,
+      "on": 1,
+      "role": "Y"
+    },
+    {
+      "case": "04XY",
+      "off": 1,
+      "on": 1,
+      "role": "Y"
+    },
+    {
+      "case": "10XY",
+      "off": 1,
+      "on": 1,
+      "role": "X"
+    },
+    {
+      "case": "11XY",
+      "off": 1,
+      "on": 1,
+      "role": "X"
+    },
+    {
+      "case": "11XY",
+      "off": 1,
+      "on": 1,
+      "role": "Y"
+    },
+    {
+      "case": "11YX",
+      "off": 1,
+      "on": 1,
+      "role": "X"
+    },
+    {
+      "case": "11YX",
+      "off": 1,
+      "on": 1,
+      "role": "Y"
+    },
+    {
+      "case": "12XY",
+      "off": 1,
+      "on": 1,
+      "role": "X"
+    },
+    {
+      "case": "12XY",
+      "off": 0,
+      "on": 1,
+      "role": "Y"
+    },
+    {
+      "case": "12YX",
+      "off": 1,
+      "on": 1,
+      "role": "X"
+    },
+    {
+      "case": "12YX",
+      "off": 0,
+      "on": 1,
+      "role": "Y"
+    },
+    {
+      "case": "13XY",
+      "off": 1,
+      "on": 1,
+      "role": "X"
+    },
+    {
+      "case": "13XY",
+      "off": 0,
+      "on": 1,
+      "role": "Y"
+    },
+    {
+      "case": "13YX",
+      "off": 1,
+      "on": 1,
+      "role": "X"
+    },
+    {
+      "case": "13YX",
+      "off": 0,
+      "on": 1,
+      "role": "Y"
+    },
+    {
+      "case": "14XY",
+      "off": 1,
+      "on": 1,
+      "role": "X"
+    },
+    {
+      "case": "14XY",
+      "off": 1,
+      "on": 1,
+      "role": "Y"
+    },
+    {
+      "case": "14YX",
+      "off": 1,
+      "on": 1,
+      "role": "X"
+    },
+    {
+      "case": "14YX",
+      "off": 1,
+      "on": 1,
+      "role": "Y"
+    },
+    {
+      "case": "20XY",
+      "off": 0,
+      "on": 1,
+      "role": "X"
+    },
+    {
+      "case": "21XY",
+      "off": 0,
+      "on": 1,
+      "role": "X"
+    },
+    {
+      "case": "21XY",
+      "off": 1,
+      "on": 1,
+      "role": "Y"
+    },
+    {
+      "case": "21YX",
+      "off": 0,
+      "on": 1,
+      "role": "X"
+    },
+    {
+      "case": "21YX",
+      "off": 1,
+      "on": 1,
+      "role": "Y"
+    },
+    {
+      "case": "22XY",
+      "off": 0,
+      "on": 1,
+      "role": "X"
+    },
+    {
+      "case": "22XY",
+      "off": 0,
+      "on": 1,
+      "role": "Y"
+    },
+    {
+      "case": "22YX",
+      "off": 0,
+      "on": 1,
+      "role": "X"
+    },
+    {
+      "case": "22YX",
+      "off": 0,
+      "on": 1,
+      "role": "Y"
+    },
+    {
+      "case": "23XY",
+      "off": 0,
+      "on": 1,
+      "role": "X"
+    },
+    {
+      "case": "23XY",
+      "off": 0,
+      "on": 1,
+      "role": "Y"
+    },
+    {
+      "case": "23YX",
+      "off": 0,
+      "on": 1,
+      "role": "X"
+    },
+    {
+      "case": "23YX",
+      "off": 0,
+      "on": 1,
+      "role": "Y"
+    },
+    {
+      "case": "24XY",
+      "off": 0,
+      "on": 1,
+      "role": "X"
+    },
+    {
+      "case": "24XY",
+      "off": 1,
+      "on": 1,
+      "role": "Y"
+    },
+    {
+      "case": "24YX",
+      "off": 0,
+      "on": 1,
+      "role": "X"
+    },
+    {
+      "case": "24YX",
+      "off": 1,
+      "on": 1,
+      "role": "Y"
+    },
+    {
+      "case": "30XY",
+      "off": 0,
+      "on": 1,
+      "role": "X"
+    },
+    {
+      "case": "31XY",
+      "off": 0,
+      "on": 1,
+      "role": "X"
+    },
+    {
+      "case": "31XY",
+      "off": 1,
+      "on": 1,
+      "role": "Y"
+    },
+    {
+      "case": "31YX",
+      "off": 0,
+      "on": 1,
+      "role": "X"
+    },
+    {
+      "case": "31YX",
+      "off": 1,
+      "on": 1,
+      "role": "Y"
+    },
+    {
+      "case": "32XY",
+      "off": 0,
+      "on": 1,
+      "role": "X"
+    },
+    {
+      "case": "32XY",
+      "off": 0,
+      "on": 1,
+      "role": "Y"
+    },
+    {
+      "case": "32YX",
+      "off": 0,
+      "on": 1,
+      "role": "X"
+    },
+    {
+      "case": "32YX",
+      "off": 0,
+      "on": 1,
+      "role": "Y"
+    },
+    {
+      "case": "33XY",
+      "off": 0,
+      "on": 1,
+      "role": "X"
+    },
+    {
+      "case": "33XY",
+      "off": 0,
+      "on": 1,
+      "role": "Y"
+    },
+    {
+      "case": "33YX",
+      "off": 0,
+      "on": 1,
+      "role": "X"
+    },
+    {
+      "case": "33YX",
+      "off": 0,
+      "on": 1,
+      "role": "Y"
+    },
+    {
+      "case": "34XY",
+      "off": 0,
+      "on": 1,
+      "role": "X"
+    },
+    {
+      "case": "34XY",
+      "off": 1,
+      "on": 1,
+      "role": "Y"
+    },
+    {
+      "case": "34YX",
+      "off": 0,
+      "on": 1,
+      "role": "X"
+    },
+    {
+      "case": "34YX",
+      "off": 1,
+      "on": 1,
+      "role": "Y"
+    },
+    {
+      "case": "40XY",
+      "off": 1,
+      "on": 1,
+      "role": "X"
+    },
+    {
+      "case": "41XY",
+      "off": 1,
+      "on": 1,
+      "role": "X"
+    },
+    {
+      "case": "41XY",
+      "off": 1,
+      "on": 1,
+      "role": "Y"
+    },
+    {
+      "case": "41YX",
+      "off": 1,
+      "on": 1,
+      "role": "X"
+    },
+    {
+      "case": "41YX",
+      "off": 1,
+      "on": 1,
+      "role": "Y"
+    },
+    {
+      "case": "42XY",
+      "off": 1,
+      "on": 1,
+      "role": "X"
+    },
+    {
+      "case": "42XY",
+      "off": 0,
+      "on": 1,
+      "role": "Y"
+    },
+    {
+      "case": "42YX",
+      "off": 1,
+      "on": 1,
+      "role": "X"
+    },
+    {
+      "case": "42YX",
+      "off": 0,
+      "on": 1,
+      "role": "Y"
+    },
+    {
+      "case": "43XY",
+      "off": 1,
+      "on": 1,
+      "role": "X"
+    },
+    {
+      "case": "43XY",
+      "off": 0,
+      "on": 1,
+      "role": "Y"
+    },
+    {
+      "case": "43YX",
+      "off": 1,
+      "on": 1,
+      "role": "X"
+    },
+    {
+      "case": "43YX",
+      "off": 0,
+      "on": 1,
+      "role": "Y"
+    },
+    {
+      "case": "44XY",
+      "off": 1,
+      "on": 1,
+      "role": "X"
+    },
+    {
+      "case": "44XY",
+      "off": 1,
+      "on": 1,
+      "role": "Y"
+    },
+    {
+      "case": "44YX",
+      "off": 1,
+      "on": 1,
+      "role": "X"
+    },
+    {
+      "case": "44YX",
+      "off": 1,
+      "on": 1,
+      "role": "Y"
+    }
+  ],
+  "post_super": [
+    {
+      "case": "01XY",
+      "off": 1,
+      "on": 1,
+      "same": true
+    },
+    {
+      "case": "02XY",
+      "off": 0,
+      "on": 1,
+      "same": true
+    },
+    {
+      "case": "03XY",
+      "off": 0,
+      "on": 1,
+      "same": true
+    },
+    {
+      "case": "04XY",
+      "off": 1,
+      "on": 1,
+      "same": true
+    },
+    {
+      "case": "10XY",
+      "off": 1,
+      "on": 1,
+      "same": true
+    },
+    {
+      "case": "11XY",
+      "off": 1,
+      "on": 1,
+      "same": true
+    },
+    {
+      "case": "11YX",
+      "off": 0,
+      "on": 0,
+      "same": true
+    },
+    {
+      "case": "12XY",
+      "off": 0,
+      "on": 1,
+      "same": true
+    },
+    {
+      "case": "12YX",
+      "off": 0,
+      "on": 1,
+      "same": true
+    },
+    {
+      "case": "13XY",
+      "off": 0,
+      "on": 1,
+      "same": true
+    },
+    {
+      "case": "13YX",
+      "off": 0,
+      "on": 0,
+      "same": true
+    },
+    {
+      "case": "14XY",
+      "off": 1,
+      "on": 1,
+      "same": true
+    },
+    {
+      "case": "14YX",
+      "off": 1,
+      "on": 1,
+      "same": true
+    },
+    {
+      "case": "20XY",
+      "off": 0,
+      "on": 1,
+      "same": true
+    },
+    {
+      "case": "21XY",
+      "off": 0,
+      "on": 0,
+      "same": true
+    },
+    {
+      "case": "21YX",
+      "off": 0,
+      "on": 0,
+      "same": true
+    },
+    {
+      "case": "22XY",
+      "off": 0,
+      "on": 1,
+      "same": true
+    },
+    {
+      "case": "22YX",
+      "off": 0,
+      "on": 0,
+      "same": true
+    },
+    {
+      "case": "23XY",
+      "off": 0,
+      "on": 1,
+      "same": true
+    },
+    {
+      "case": "23YX",
+      "off": 0,
+      "on": 1,
+      "same": true
+    },
+    {
+      "case": "24XY",
+      "off": 0,
+      "on": 1,
+      "same": true
+    },
+    {
+      "case": "24YX",
+      "off": 0,
+      "on": 1,
+      "same": true
+    },
+    {
+      "case": "30XY",
+      "off": 0,
+      "on": 1,
+      "same": true
+    },
+    {
+      "case": "31XY",
+      "off": 0,
+      "on": 1,
+      "same": true
+    },
+    {
+      "case": "31YX",
+      "off": 0,
+      "on": 0,
+      "same": true
+    },
+    {
+      "case": "32XY",
+      "off": 0,
+      "on": 1,
+      "same": true
+    },
+    {
+      "case": "32YX",
+      "off": 0,
+      "on": 1,
+      "same": true
+    },
+    {
+      "case": "33XY",
+      "off": 0,
+      "on": 1,
+      "same": true
+    },
+    {
+      "case": "33YX",
+      "off": 0,
+      "on": 0,
+      "same": true
+    },
+    {
+      "case": "34XY",
+      "off": 0,
+      "on": 1,
+      "same": true
+    },
+    {
+      "case": "34YX",
+      "off": 0,
+      "on": 1,
+      "same": true
+    },
+    {
+      "case": "40XY",
+      "off": 1,
+      "on": 1,
+      "same": true
+    },
+    {
+      "case": "41XY",
+      "off": 1,
+      "on": 1,
+      "same": true
+    },
+    {
+      "case": "41YX",
+      "off": 1,
+      "on": 1,
+      "same": true
+    },
+    {
+      "case": "42XY",
+      "off": 0,
+      "on": 1,
+      "same": true
+    },
+    {
+      "case": "42YX",
+      "off": 0,
+      "on": 1,
+      "same": true
+    },
+    {
+      "case": "43XY",
+      "off": 0,
+      "on": 1,
+      "same": true
+    },
+    {
+      "case": "43YX",
+      "off": 0,
+      "on": 1,
+      "same": true
+    },
+    {
+      "case": "44XY",
+      "off": 1,
+      "on": 1,
+      "same": true
+    },
+    {
+      "case": "44YX",
+      "off": 1,
+      "on": 1,
+      "same": true
+    }
+  ],
+  "primary": [
+    {
+      "case": "01XY",
+      "off": 1,
+      "on": 1,
+      "word": "Y1C Y1S Y1R [ Y1P ] Y1T Y1D"
+    },
+    {
+      "case": "02XY",
+      "off": 0,
+      "on": 1,
+      "word": "[ Y1C Y1S Y1R Y1P ] Y1T Y1D"
+    },
+    {
+      "case": "03XY",
+      "off": 0,
+      "on": 1,
+      "word": "Y1C Y1S Y1R [ Y1P Y1T Y1D ]"
+    },
+    {
+      "case": "04XY",
+      "off": 1,
+      "on": 1,
+      "word": "[ Y1C Y1S Y1R Y1P Y1T Y1D ]"
+    },
+    {
+      "case": "10XY",
+      "off": 1,
+      "on": 1,
+      "word": "X1C X1S X1R [ X1P ] X1T X1D"
+    },
+    {
+      "case": "11XY",
+      "off": 1,
+      "on": 1,
+      "word": "X1C Y1C X1S Y1S X1R Y1R [ X1P Y1P ] X1T Y1T X1D Y1D"
+    },
+    {
+      "case": "11YX",
+      "off": 0,
+      "on": 0,
+      "word": "Y1C X1C Y1S X1S Y1R X1R [ Y1P X1P ] Y1T X1T Y1D X1D"
+    },
+    {
+      "case": "12XY",
+      "off": 0,
+      "on": 1,
+      "word": "X1C X1S X1R [ Y1C Y1S Y1R X1P Y1P ] X1T Y1T X1D Y1D"
+    },
+    {
+      "case": "12YX",
+      "off": 0,
+      "on": 1,
+      "word": "X1C X1S X1R [ Y1C Y1S Y1R X1P Y1P ] X1T Y1T X1D Y1D"
+    },
+    {
+      "case": "13XY",
+      "off": 0,
+      "on": 1,
+      "word": "X1C Y1C X1S Y1S X1R Y1R [ Y1P Y1T Y1D X1P ] X1T X1D"
+    },
+    {
+      "case": "13YX",
+      "off": 0,
+      "on": 0,
+      "word": "Y1C X1C Y1S X1S Y1R X1R [ Y1P Y1T Y1D X1P ] X1T X1D"
+    },
+    {
+      "case": "14XY",
+      "off": 1,
+      "on": 1,
+      "word": "X1C X1S X1R [ Y1C Y1S Y1R Y1P Y1T Y1D X1P ] X1T X1D"
+    },
+    {
+      "case": "14YX",
+      "off": 1,
+      "on": 1,
+      "word": "X1C X1S X1R [ Y1C Y1S Y1R Y1P Y1T Y1D X1P ] X1T X1D"
+    },
+    {
+      "case": "20XY",
+      "off": 0,
+      "on": 1,
+      "word": "[ X1C X1S X1R X1P ] X1T X1D"
+    },
+    {
+      "case": "21XY",
+      "off": 0,
+      "on": 0,
+      "word": "Y1C Y1S Y1R [ X1C X1S X1R Y1P X1P ] Y1T X1T Y1D X1D"
+    },
+    {
+      "case": "21YX",
+      "off": 0,
+      "on": 0,
+      "word": "Y1C Y1S Y1R [ X1C X1S X1R Y1P X1P ] Y1T X1T Y1D X1D"
+    },
+    {
+      "case": "22XY",
+      "off": 0,
+      "on": 1,
+      "word": "[ X1C X1S X1R Y1C Y1S Y1R X1P Y1P ] X1T Y1T X1D Y1D"
+    },
+    {
+      "case": "22YX",
+      "off": 0,
+      "on": 0,
+      "word": "[ Y1C Y1S Y1R X1C X1S X1R Y1P X1P ] Y1T X1T Y1D X1D"
+    },
+    {
+      "case": "23XY",
+      "off": 0,
+      "on": 1,
+      "word": "Y1C Y1S Y1R [ X1C X1S X1R Y1P Y1T Y1D X1P ] X1T X1D"
+    },
+    {
+      "case": "23YX",
+      "off": 0,
+      "on": 1,
+      "word": "Y1C Y1S Y1R [ Y1P Y1T Y1D X1C X1S X1R X1P ] X1T X1D"
+    },
+    {
+      "case": "24XY",
+      "off": 0,
+      "on": 1,
+      "word": "[ X1C X1S X1R Y1C Y1S Y1R Y1P Y1T Y1D X1P ] X1T X1D"
+    },
+    {
+      "case": "24YX",
+      "off": 0,
+      "on": 1,
+      "word": "[ Y1C Y1S Y1R Y1P Y1T Y1D X1C X1S X1R X1P ] X1T X1D"
+    },
+    {
+      "case": "30XY",
+      "off": 0,
+      "on": 1,
+      "word": "X1C X1S X1R [ X1P X1T X1D ]"
+    },
+    {
+      "case": "31XY",
+      "off": 0,
+      "on": 1,
+      "word": "X1C Y1C X1S Y1S X1R Y1R [ X1P X1T X1D Y1P ] Y1T Y1D"
+    },
+    {
+      "case": "31YX",
+      "off": 0,
+      "on": 0,
+      "word": "Y1C X1C Y1S X1S Y1R X1R [ X1P X1T X1D Y1P ] Y1T Y1D"
+    },
+    {
+      "case": "32XY",
+      "off": 0,
+      "on": 1,
+      "word": "X1C X1S X1R [ X1P X1T X1D Y1C Y1S Y1R Y1P ] Y1T Y1D"
+    },
+    {
+      "case": "32YX",
+      "off": 0,
+      "on": 1,
+      "word": "X1C X1S X1R [ Y1C Y1S Y1R X1P X1T X1D Y1P ] Y1T Y1D"
+    },
+    {
+      "case": "33XY",
+      "off": 0,
+      "on": 1,
+      "word": "X1C Y1C X1S Y1S X1R Y1R [ X1P X1T X1D Y1P Y1T Y1D ]"
+    },
+    {
+      "case": "33YX",
+      "off": 0,
+      "on": 0,
+      "word": "Y1C X1C Y1S X1S Y1R X1R [ Y1P Y1T Y1D X1P X1T X1D ]"
+    },
+    {
+      "case": "34XY",
+      "off": 0,
+      "on": 1,
+      "word": "X1C X1S X1R [ X1P X1T X1D Y1C Y1S Y1R Y1P Y1T Y1D ]"
+    },
+    {
+      "case": "34YX",
+      "off": 0,
+      "on": 1,
+      "word": "X1C X1S X1R [ Y1C Y1S Y1R Y1P Y1T Y1D X1P X1T X1D ]"
+    },
+    {
+      "case": "40XY",
+      "off": 1,
+      "on": 1,
+      "word": "[ X1C X1S X1R X1P X1T X1D ]"
+    },
+    {
+      "case": "41XY",
+      "off": 1,
+      "on": 1,
+      "word": "Y1C Y1S Y1R [ X1C X1S X1R X1P X1T X1D Y1P ] Y1T Y1D"
+    },
+    {
+      "case": "41YX",
+      "off": 1,
+      "on": 1,
+      "word": "Y1C Y1S Y1R [ X1C X1S X1R X1P X1T X1D Y1P ] Y1T Y1D"
+    },
+    {
+      "case": "42XY",
+      "off": 0,
+      "on": 1,
+      "word": "[ X1C X1S X1R X1P X1T X1D Y1C Y1S Y1R Y1P ] Y1T Y1D"
+    },
+    {
+      "case": "42YX",
+      "off": 0,
+      "on": 1,
+      "word": "[ Y1C Y1S Y1R X1C X1S X1R X1P X1T X1D Y1P ] Y1T Y1D"
+    },
+    {
+      "case": "43XY",
+      "off": 0,
+      "on": 1,
+      "word": "Y1C Y1S Y1R [ X1C X1S X1R X1P X1T X1D Y1P Y1T Y1D ]"
+    },
+    {
+      "case": "43YX",
+      "off": 0,
+      "on": 1,
+      "word": "Y1C Y1S Y1R [ Y1P Y1T Y1D X1C X1S X1R X1P X1T X1D ]"
+    },
+    {
+      "case": "44XY",
+      "off": 1,
+      "on": 1,
+      "word": "[ X1C X1S X1R X1P X1T X1D Y1C Y1S Y1R Y1P Y1T Y1D ]"
+    },
+    {
+      "case": "44YX",
+      "off": 1,
+      "on": 1,
+      "word": "[ Y1C Y1S Y1R Y1P Y1T Y1D X1C X1S X1R X1P X1T X1D ]"
+    }
+  ],
+  "recordings": {
+    "01XY": "2a2c0ebd448c48c6cce67df08a185daad89aa95345f211acaa96333dd615c959",
+    "02XY": "309d306ed39a128e3d5f152e1908446c41b0930e5ad03b6d98efe77d643680c6",
+    "03XY": "c416b592e7c2e747476006b976ade3d0acd323320e79b425302ea1c62630bc12",
+    "04XY": "9f025f3310472abf21fbb992f0ed0042521a83de787fd01fcee12f56e59e4e1b",
+    "10XY": "28a57af6769ba090be88bf97683181dadcc1c34a521a7a643046464ac3cc10b8",
+    "11XY": "4d69f30df60abc1392935f199ec0c54075f005d526d7b32b217201be4d980bd4",
+    "11YX": "4a6b3ddd976724ea1ab2ee76d26830d786d7f68b35dd21a8782b360be66a5069",
+    "12XY": "1bf6babc3ef43100a5d7b93dc3b721949a45c26d3d4814bcf1d79e4cf6cc0df0",
+    "12YX": "4b293aa9fe31bfd4b076ac86106eb9b9c932e07825b60383cb8acc810d9b5683",
+    "13XY": "3990249ce4b00f050b8c2bac0346c369b3807a7f6c5cb7b8db7ebeb48d52a3b1",
+    "13YX": "665749a2847e6e1d9c739780312c50d4fc9e78fe4b2a8c3078f7dc69b15d8686",
+    "14XY": "ff17c4492fbbddc7f12aec21eadba152fa0a901f78a1096fb3ea4630d3c6ba31",
+    "14YX": "30f35f7675d2c55eb38a6b730cfe83d2e85080e5d7952b992429ca3ebad101b6",
+    "20XY": "408280cd1d198c612178b1a0367c538ce0c668fb8a8beee6aef949bd5251b168",
+    "21XY": "53f965304d9ca225fe7b8461643cc6a86ce67c59d7039c28eed8c884f97980dc",
+    "21YX": "292e55c792469ef570eb1c9298da060749de9e9f5630ad6b60f416af338e93f6",
+    "22XY": "a473fc8bb0ee9f00da6eb07f059cb4dc050290e2594f34fd1a9aaa186780cede",
+    "22YX": "d9727fb83b2fdfef1e1c801408766dd6c9d4806d0575f577f00ca636db554adc",
+    "23XY": "440128f342a53993448107b4061f01e910f2307370d1a5142bbbcefe4222dcd6",
+    "23YX": "65f6c488a0306bc04f0b49b20a6e64f13cd158d3cbef7864cfe62386169a9de0",
+    "24XY": "a8e868182179220d5fe232eb51a7ef947b34f253fd523f8d5d7c6212d367ece7",
+    "24YX": "33bbd26e69ac8fbbd0f90f7b2659ee36bd48c8fc8de095c7e22a5243f70cb0a9",
+    "30XY": "2f9b5c236f98d8c772044a1d6818dedbc86c9864dbc7d6d30f95581d7675226c",
+    "31XY": "afd2d7d2f61dfc78f97ef472754dc902cca63af891c432ae938368a78be9c1af",
+    "31YX": "a1aa8847f8289efd11c1e5ab1af7d25c76ba0a9cf6c506ec133b67fd5560e603",
+    "32XY": "b79ddc7a7866141b3a8ce213211b219c7a93004b59f0f195a352b7f10cd95283",
+    "32YX": "99f7f27158c224a541c889d112504b4c4d723d739b3cb936633d9450a178f6f3",
+    "33XY": "0889587338a0f738464121698a8d1d4a35acbdafc6a8303e93953eb04f5a03fe",
+    "33YX": "75ed5eb84badbc3b5b0cc0fa14665ae255c05e5d217b74d5d1351fc910d11faa",
+    "34XY": "a0df74d76fdd5974dc90fed0ef115dadfcfffcf740166e7f61ab59e6ede7dd79",
+    "34YX": "49cdccb72cc649f1a45a991b92906b75a42476399d9ea6aca06dbaae8e674655",
+    "40XY": "0995821b0e7219d0c90a65a1de48e35a68c5dcde5838706636565a55194a19f6",
+    "41XY": "27850f6357c39ec7a11fdffebaedd9a09b786ec4bbfdf46d4974ce776b003285",
+    "41YX": "f0683a71d40069da9a5beeceb7a7f50016c77852bce674a33456fb6beaa09bc0",
+    "42XY": "ba428438b27a5ec0be9f3036211fd424b90f273751034497c4f68020b9f570c4",
+    "42YX": "94ee257ad5a65e372ce417311c0fa5d88a09474f132441923193411fc96ffc5b",
+    "43XY": "0f275bd5faa22d0ec502d663ffb7be7d708993de49494aee7e98bf0b4b1cae08",
+    "43YX": "2bdb01130c9e159745b933fdb9cc07d695200fecc4f06c337ae4190ace454ec0",
+    "44XY": "e54d62357de20b78c72d7c03830e9489f38b352fd06222080b04a1d3e07f68bb",
+    "44YX": "29d7873f117e03a24a510c3a5e4bb816d8af9373b25df6d608545ad9fb4deef2"
+  },
+  "swaps": [
+    {
+      "case": "01XY",
+      "off": 0,
+      "on": 0
+    },
+    {
+      "case": "02XY",
+      "off": 0,
+      "on": 0
+    },
+    {
+      "case": "03XY",
+      "off": 0,
+      "on": 0
+    },
+    {
+      "case": "04XY",
+      "off": 0,
+      "on": 0
+    },
+    {
+      "case": "10XY",
+      "off": 0,
+      "on": 0
+    },
+    {
+      "case": "11XY",
+      "off": 0,
+      "on": 0
+    },
+    {
+      "case": "11YX",
+      "off": 0,
+      "on": 0
+    },
+    {
+      "case": "12XY",
+      "off": 0,
+      "on": 0
+    },
+    {
+      "case": "12YX",
+      "off": 0,
+      "on": 0
+    },
+    {
+      "case": "13XY",
+      "off": 0,
+      "on": 0
+    },
+    {
+      "case": "13YX",
+      "off": 0,
+      "on": 0
+    },
+    {
+      "case": "14XY",
+      "off": 0,
+      "on": 0
+    },
+    {
+      "case": "14YX",
+      "off": 0,
+      "on": 0
+    },
+    {
+      "case": "20XY",
+      "off": 0,
+      "on": 0
+    },
+    {
+      "case": "21XY",
+      "off": 0,
+      "on": 0
+    },
+    {
+      "case": "21YX",
+      "off": 0,
+      "on": 0
+    },
+    {
+      "case": "22XY",
+      "off": 0,
+      "on": 0
+    },
+    {
+      "case": "22YX",
+      "off": 0,
+      "on": 0
+    },
+    {
+      "case": "23XY",
+      "off": 0,
+      "on": 0
+    },
+    {
+      "case": "23YX",
+      "off": 0,
+      "on": 0
+    },
+    {
+      "case": "24XY",
+      "off": 0,
+      "on": 0
+    },
+    {
+      "case": "24YX",
+      "off": 0,
+      "on": 0
+    },
+    {
+      "case": "30XY",
+      "off": 0,
+      "on": 0
+    },
+    {
+      "case": "31XY",
+      "off": 0,
+      "on": 0
+    },
+    {
+      "case": "31YX",
+      "off": 0,
+      "on": 0
+    },
+    {
+      "case": "32XY",
+      "off": 0,
+      "on": 0
+    },
+    {
+      "case": "32YX",
+      "off": 0,
+      "on": 0
+    },
+    {
+      "case": "33XY",
+      "off": 0,
+      "on": 0
+    },
+    {
+      "case": "33YX",
+      "off": 0,
+      "on": 0
+    },
+    {
+      "case": "34XY",
+      "off": 0,
+      "on": 0
+    },
+    {
+      "case": "34YX",
+      "off": 0,
+      "on": 0
+    },
+    {
+      "case": "40XY",
+      "off": 0,
+      "on": 0
+    },
+    {
+      "case": "41XY",
+      "off": 0,
+      "on": 0
+    },
+    {
+      "case": "41YX",
+      "off": 0,
+      "on": 0
+    },
+    {
+      "case": "42XY",
+      "off": 0,
+      "on": 0
+    },
+    {
+      "case": "42YX",
+      "off": 0,
+      "on": 0
+    },
+    {
+      "case": "43XY",
+      "off": 0,
+      "on": 0
+    },
+    {
+      "case": "43YX",
+      "off": 0,
+      "on": 0
+    },
+    {
+      "case": "44XY",
+      "off": 0,
+      "on": 0
+    },
+    {
+      "case": "44YX",
+      "off": 0,
+      "on": 0
+    }
+  ]
+}

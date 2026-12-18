@@ -1,0 +1,161 @@
+    public static test.F DMMPP(android.os.Bundle[], android.app.Activity, android.view.LayoutInflater, android.view.ViewGroup, boolean[])
+    {
+        android.os.Bundle fragmentInput_5, fragmentOutput_12;
+        int epochIndex_4, numEpochs_6, numEpochs_8;
+        android.view.View r_11;
+        test.F self_1;
+        boolean z_2, z_13, z_14, z_15, z_16, z_17;
+        android.view.LayoutInflater p_9;
+        boolean[] preds_0;
+        android.view.ViewGroup p_10;
+        android.os.Bundle[] p_3;
+        android.app.Activity p_7;
+
+        p_3 := @parameter0: android.os.Bundle[];
+
+        p_7 := @parameter1: android.app.Activity;
+
+        p_9 := @parameter2: android.view.LayoutInflater;
+
+        p_10 := @parameter3: android.view.ViewGroup;
+
+        preds_0 := @parameter4: boolean[];
+
+        epochIndex_4 = 0;
+
+        r_11 = null;
+
+        self_1 = null;
+
+     label01:
+        nop;
+
+        z_2 = preds_0[0];
+
+        if z_2 == 0 goto label11;
+
+        self_1 = new test.F;
+
+        specialinvoke self_1.<test.F: void <init>()>();
+
+     label02:
+        nop;
+
+        if p_3 == null goto label12;
+
+        numEpochs_6 = lengthof p_3;
+
+        if epochIndex_4 >= numEpochs_6 goto label12;
+
+        fragmentInput_5 = p_3[epochIndex_4];
+
+        epochIndex_4 = epochIndex_4 + 1;
+
+        virtualinvoke self_1.<test.F: void onAttach(android.app.Activity)>(p_7);
+
+        virtualinvoke self_1.<test.F: void onCreate(android.os.Bundle)>(fragmentInput_5);
+
+        goto label04;
+
+     label03:
+        nop;
+
+        if p_3 == null goto label12;
+
+        numEpochs_8 = lengthof p_3;
+
+        if epochIndex_4 >= numEpochs_8 goto label12;
+
+        fragmentInput_5 = p_3[epochIndex_4];
+
+        epochIndex_4 = epochIndex_4 + 1;
+
+     label04:
+        nop;
+
+        r_11 = virtualinvoke self_1.<test.F: android.view.View onCreateView(android.view.LayoutInflater,android.view.ViewGroup,android.os.Bundle)>(p_9, p_10, fragmentInput_5);
+
+        if r_11 == null goto label05;
+
+        virtualinvoke self_1.<test.F: void onViewCreated(android.view.View,android.os.Bundle)>(r_11, fragmentInput_5);
+
+     label05:
+        nop;
+
+        virtualinvoke self_1.<test.F: void onActivityCreated(android.os.Bundle)>(fragmentInput_5);
+
+     label06:
+        nop;
+
+        virtualinvoke self_1.<test.F: void onStart()>();
+
+        virtualinvoke self_1.<test.F: void onResume()>();
+
+        virtualinvoke self_1.<test.F: void onPause()>();
+
+        fragmentOutput_12 = new android.os.Bundle;
+
+        specialinvoke fragmentOutput_12.<android.os.Bundle: void <init>()>();
+
+        virtualinvoke self_1.<test.F: void onSaveInstanceState(android.os.Bundle)>(fragmentOutput_12);
+
+        virtualinvoke self_1.<test.F: void onStop()>();
+
+        z_13 = preds_0[1];
+
+        if z_13 == 0 goto label07;
+
+        goto label03;
+
+     label07:
+        nop;
+
+        z_14 = preds_0[2];
+
+        if z_14 == 0 goto label08;
+
+        goto label06;
+
+     label08:
+        nop;
+
+        if r_11 == null goto label09;
+
+        virtualinvoke self_1.<test.F: void onDestroyView()>();
+
+     label09:
+        nop;
+
+        r_11 = null;
+
+        z_15 = preds_0[3];
+
+        if z_15 == 0 goto label10;
+
+        goto label03;
+
+     label10:
+        nop;
+
+        virtualinvoke self_1.<test.F: void onDestroy()>();
+
+        virtualinvoke self_1.<test.F: void onDetach()>();
+
+        z_16 = preds_0[4];
+
+        if z_16 == 0 goto label02;
+
+        z_17 = preds_0[5];
+
+        if z_17 == 0 goto label01;
+
+     label11:
+        nop;
+
+        return self_1;
+
+     label12:
+        nop;
+
+        return null;
+    }

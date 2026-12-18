@@ -1,0 +1,241 @@
+{
+  "apk_sha256": "c91cf2bc0b7fcc75c14b35b69dd74d186d669c87c05d49139d9e3c4831124b1f",
+  "callbacks": {
+    "consumer": {
+      "append_line": 54,
+      "output_line": 58,
+      "parameter_line": 12,
+      "read_line": 50,
+      "string_line": 52,
+      "view_local": "$r0"
+    },
+    "producer": {
+      "allocation_line": 53,
+      "button": "$r6",
+      "return_line": 73,
+      "return_local": "$r6",
+      "value_line": 69,
+      "write_line": 71
+    }
+  },
+  "dynamic": {
+    "callback_checkpoints": 201,
+    "click_proxy": [
+      {
+        "line": 39,
+        "same_view_token": true
+      }
+    ],
+    "direct_return_token_comparison": null,
+    "marker_prefixes": 10,
+    "paired_triples": 10,
+    "processes": 2,
+    "triples": [
+      {
+        "lines": [
+          23,
+          24,
+          25
+        ],
+        "marker_prefix": true,
+        "pid": 3297,
+        "receiver": "F@6c547e8",
+        "view_argument": "View@5fbe971"
+      },
+      {
+        "lines": [
+          72,
+          73,
+          74
+        ],
+        "marker_prefix": true,
+        "pid": 3297,
+        "receiver": "F@5d54580",
+        "view_argument": "View@eb172be"
+      },
+      {
+        "lines": [
+          81,
+          82,
+          83
+        ],
+        "marker_prefix": true,
+        "pid": 3297,
+        "receiver": "F@4f71b96",
+        "view_argument": "View@dcb9646"
+      },
+      {
+        "lines": [
+          121,
+          122,
+          123
+        ],
+        "marker_prefix": true,
+        "pid": 3297,
+        "receiver": "F@8c9d63",
+        "view_argument": "View@692f111"
+      },
+      {
+        "lines": [
+          126,
+          127,
+          128
+        ],
+        "marker_prefix": true,
+        "pid": 3297,
+        "receiver": "F@1b90b51",
+        "view_argument": "View@de58468"
+      },
+      {
+        "lines": [
+          135,
+          136,
+          137
+        ],
+        "marker_prefix": true,
+        "pid": 3297,
+        "receiver": "F@bd27880",
+        "view_argument": "View@b501b0"
+      },
+      {
+        "lines": [
+          180,
+          181,
+          182
+        ],
+        "marker_prefix": true,
+        "pid": 3825,
+        "receiver": "F@2ea6109",
+        "view_argument": "View@ac8fe63"
+      },
+      {
+        "lines": [
+          185,
+          186,
+          187
+        ],
+        "marker_prefix": true,
+        "pid": 3825,
+        "receiver": "F@cc249a5",
+        "view_argument": "View@31a9642"
+      },
+      {
+        "lines": [
+          190,
+          191,
+          192
+        ],
+        "marker_prefix": true,
+        "pid": 3825,
+        "receiver": "F@dab15d2",
+        "view_argument": "View@a3daafd"
+      },
+      {
+        "lines": [
+          199,
+          200,
+          201
+        ],
+        "marker_prefix": true,
+        "pid": 3825,
+        "receiver": "F@66c3cb5",
+        "view_argument": "View@a66bd25"
+      }
+    ]
+  },
+  "entry": {
+    "hsm": {
+      "argument_zero": "null",
+      "consumer_line": 27,
+      "direct_handoff": false,
+      "input_bundles": [
+        "null",
+        "null"
+      ],
+      "producer_line": 25,
+      "program": "hsm.jimple",
+      "receiver": "$r0",
+      "result_local": "$r2",
+      "same_receiver": true
+    },
+    "hsm_tx": {
+      "argument_zero": "null",
+      "consumer_line": 27,
+      "direct_handoff": false,
+      "input_bundles": [
+        "null",
+        "null"
+      ],
+      "producer_line": 25,
+      "program": "hsm_tx.jimple",
+      "receiver": "$r0",
+      "result_local": "$r2",
+      "same_receiver": true
+    },
+    "hsm_tx_alias": {
+      "argument_zero": "$r2",
+      "consumer_line": 27,
+      "direct_handoff": true,
+      "input_bundles": [
+        "parameter3",
+        "parameter3"
+      ],
+      "producer_line": 25,
+      "program": "hsm_tx_alias.jimple",
+      "receiver": "$r0",
+      "result_local": "$r2",
+      "same_receiver": true
+    },
+    "hsm_tx_alias_mand": {
+      "argument_zero": "$r2",
+      "consumer_line": 27,
+      "direct_handoff": true,
+      "input_bundles": [
+        "parameter3",
+        "parameter3"
+      ],
+      "producer_line": 25,
+      "program": "hsm_tx_alias_mand.jimple",
+      "receiver": "$r0",
+      "result_local": "$r2",
+      "same_receiver": true
+    },
+    "native": {
+      "argument_zero": "null",
+      "consumer_line": 34,
+      "direct_handoff": false,
+      "input_bundles": [
+        "null",
+        "null"
+      ],
+      "producer_line": 32,
+      "program": "native_block.jimple",
+      "receiver": "$r0",
+      "result_local": "$r1",
+      "same_receiver": true
+    }
+  },
+  "historical_full_failure_location": null,
+  "library": {
+    "each_historical_log": [
+      "Initializing summary taint wrapper with summaries for 347 classes...",
+      "Taint wrapper hits: 4",
+      "Taint wrapper misses: 1"
+    ],
+    "getter_literal_count": 0,
+    "manual_class_files": 347,
+    "manual_method_ids": 4127,
+    "matching_method_ids": [],
+    "override_in_command": false,
+    "per_method_hit_or_miss": null,
+    "runs_with_accessor_names": 0,
+    "setter_literal_count": 0,
+    "stub_only_for_both_accessors": {
+      "25": true,
+      "29": true,
+      "30": true
+    },
+    "summary_configuration_in_bytecode": true,
+    "view_xml_present": false
+  }
+}

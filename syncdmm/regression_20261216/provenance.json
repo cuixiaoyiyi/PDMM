@@ -1,0 +1,35 @@
+{
+  "comparison_graph_sha256": {
+    "api0_t0.tsv": "fcfe41b2ae960254e35123ef3a6d1ccc95f7a6084cfe78d960d3eb467e9fadc6",
+    "api0_t27.tsv": "b1240d12bfd15dea990356f5455fd02252fbfb847dd33490ebec1565727766bd",
+    "api0_t29.tsv": "fcfe41b2ae960254e35123ef3a6d1ccc95f7a6084cfe78d960d3eb467e9fadc6",
+    "api10_t29.tsv": "b23460b723ee1a87d1311cc9301b4fd0e2baac88eedfaa71adc2708a546296bb",
+    "api27_t0.tsv": "b1240d12bfd15dea990356f5455fd02252fbfb847dd33490ebec1565727766bd",
+    "api27_t29.tsv": "c76eb637bcb4ded7ae8b6f377d98c9a4ed1998f8958f33e49be954eb6f31c32e",
+    "api28_t28.tsv": "169663e78736f38e3eab32b6ddb0a5b542c9603f51fcb6c6ecf99c2d44d01383",
+    "api29_t0.tsv": "fcfe41b2ae960254e35123ef3a6d1ccc95f7a6084cfe78d960d3eb467e9fadc6",
+    "api29_t10.tsv": "b23460b723ee1a87d1311cc9301b4fd0e2baac88eedfaa71adc2708a546296bb",
+    "api29_t11.tsv": "c76eb637bcb4ded7ae8b6f377d98c9a4ed1998f8958f33e49be954eb6f31c32e",
+    "api29_t27.tsv": "c76eb637bcb4ded7ae8b6f377d98c9a4ed1998f8958f33e49be954eb6f31c32e",
+    "api29_t27_host.tsv": "3f3fd3856eb55f6962834cdc06a06b575a823ff38ea22f5fca7737d8bc62733f",
+    "api29_t28.tsv": "169663e78736f38e3eab32b6ddb0a5b542c9603f51fcb6c6ecf99c2d44d01383",
+    "api29_t29.tsv": "169663e78736f38e3eab32b6ddb0a5b542c9603f51fcb6c6ecf99c2d44d01383",
+    "api29_t29_host.tsv": "51b382e935305ae0b748fe3ceb9c570bb97a5decc70c93a375f7c7c9d8504a50",
+    "fragment.tsv": "9dd7555b79668a9c8cffea52cdb12a377b619ea46533d76f1937741dfc5a8aeb",
+    "missing.tsv": "fcfe41b2ae960254e35123ef3a6d1ccc95f7a6084cfe78d960d3eb467e9fadc6",
+    "original.tsv": "cb8dfd525394aaf827e348cd3bf622bd49fb908a5647871fddbb0a4770de806b",
+    "service.tsv": "026b53eef22a1695619e0cb8fa7f2f7081f655f1a1c09f5800e63895aa1a10b8"
+  },
+  "method": "Original ScheduleFixture copied verbatim, reference grammar and controls extracted from verify.py, archived AndroidX subset only. BindingFixture adds a membership bit and two dynamic controls.",
+  "original_source_sha256": {
+    "0930Revision/src/rev/common/Kinds.java": "1f12b67c542349dc32dbd071260816d2a2ddfed6459aeca81e5661e596846065",
+    "0930Revision/src/rev8/FragmentHosts.java": "65ed4ee0a559bc9dffcf4a57a0b0322beb7c0d4a6bd12c7e6b44560217f0d10c",
+    "JSS-LaTeX/evidence/binding_validation_20261215/BindingFixture.java": "29afe3bd5167f99ccee8fcc4f7745b485064531105f2066f317b289c9563a2e2",
+    "JSS-LaTeX/evidence/lifecycle_validation_20261215/ScheduleFixture.java": "a14c7d37f9b6e872a69eefe9fa95ab31a5128c1b86a9a9121fcb3299a2c788c9",
+    "JSS-LaTeX/evidence/lifecycle_validation_20261215/combined/generated/original.tsv": "cb8dfd525394aaf827e348cd3bf622bd49fb908a5647871fddbb0a4770de806b",
+    "JSS-LaTeX/evidence/lifecycle_validation_20261215/cycles.jsonl": "d3192fc5d57d29ac73a5c1e482137e7312f743447bae854ba108f7e60febb114",
+    "JSS-LaTeX/evidence/lifecycle_validation_20261215/placement/variant/rev8/Gen8.java": "22b99e387cd61da9c6cdb033da6279b13bcd4931b8f1411bfff44d2fd7bff1bc",
+    "JSS-LaTeX/evidence/lifecycle_validation_20261215/verify.py": "f00fba09f9437ad9d979450fd1a2a9ca37b2725f2820b67d44bcb6194e7ae146",
+    "JSS-LaTeX/evidence/revision_20261215/candidate/ActivityOrder.java": "e5f9f158064727e4a76061edd37469a65b4ac7697f0730a68c075f8d894cecd6"
+  }
+}

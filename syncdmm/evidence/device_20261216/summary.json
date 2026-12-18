@@ -1,0 +1,70 @@
+{
+  "by_receiver": {
+    "lost": 0,
+    "n": 72,
+    "off": 36,
+    "on": 72
+  },
+  "cohort": {
+    "both": {
+      "lost": 0,
+      "n": 32,
+      "off": 7,
+      "on": 25
+    },
+    "one": {
+      "lost": 0,
+      "n": 8,
+      "off": 4,
+      "on": 8
+    },
+    "two_xy": {
+      "lost": 0,
+      "n": 16,
+      "off": 4,
+      "on": 15
+    },
+    "two_yx": {
+      "lost": 0,
+      "n": 16,
+      "off": 3,
+      "on": 10
+    }
+  },
+  "distinct_joint_words": 36,
+  "excluded": [],
+  "first_added_reverse": 6,
+  "misses": [
+    "11YX",
+    "13YX",
+    "21XY",
+    "21YX",
+    "22YX",
+    "31YX",
+    "33YX"
+  ],
+  "post_super": {
+    "lost": 0,
+    "n": 40,
+    "off": 11,
+    "on": 33
+  },
+  "posthoc_swapped_class_order": {
+    "both": 26,
+    "flipped_only": 7,
+    "original_only": 7
+  },
+  "primary": {
+    "lost": 0,
+    "n": 40,
+    "off": 11,
+    "on": 33
+  },
+  "projections_equal": 40,
+  "swaps": {
+    "lost": 0,
+    "n": 40,
+    "off": 0,
+    "on": 0
+  }
+}

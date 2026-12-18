@@ -1,0 +1,100 @@
+app,component,policy,placements,paths,complete,empty,violations
+com.asdoi.quicktiles,androidx.activity.ComponentActivity,Shared,early inside,2,1,1,0
+com.asdoi.quicktiles,androidx.activity.ComponentActivity,Independent,early inside late spanning,2177,74,19,2084
+com.asdoi.quicktiles,androidx.activity.ComponentActivity,Stream,early inside late spanning,41,32,9,0
+com.asdoi.quicktiles,com.asdoi.quicksettings.SettingsActivity,Shared,early inside,2,1,1,0
+com.asdoi.quicktiles,com.asdoi.quicksettings.SettingsActivity,Independent,early inside late spanning,2177,74,19,2084
+com.asdoi.quicktiles,com.asdoi.quicksettings.SettingsActivity,Stream,early inside late spanning,41,32,9,0
+com.asdoi.quicktiles,com.mikepenz.aboutlibraries.ui.LibsActivity,Shared,early inside,2,1,1,0
+com.asdoi.quicktiles,com.mikepenz.aboutlibraries.ui.LibsActivity,Independent,early inside late spanning,2177,74,19,2084
+com.asdoi.quicktiles,com.mikepenz.aboutlibraries.ui.LibsActivity,Stream,early inside late spanning,41,32,9,0
+com.asdoi.quicktiles,e.b.a.g,Shared,early inside,2,1,1,0
+com.asdoi.quicktiles,e.b.a.g,Independent,early inside late spanning,2177,74,19,2084
+com.asdoi.quicktiles,e.b.a.g,Stream,early inside late spanning,41,32,9,0
+com.asdoi.quicktiles,e.h.a.d,Shared,early inside,2,1,1,0
+com.asdoi.quicktiles,e.h.a.d,Independent,early inside late spanning,2177,74,19,2084
+com.asdoi.quicktiles,e.h.a.d,Stream,early inside late spanning,41,32,9,0
+com.asdoi.quicktiles,e.k.a.e,Shared,early inside,2,1,1,0
+com.asdoi.quicktiles,e.k.a.e,Independent,early inside late spanning,2177,74,19,2084
+com.asdoi.quicktiles,e.k.a.e,Stream,early inside late spanning,41,32,9,0
+com.tuyafeng.watt,androidx.activity.ComponentActivity,Shared,early inside,2,1,1,0
+com.tuyafeng.watt,androidx.activity.ComponentActivity,Independent,early inside late spanning,2177,74,19,2084
+com.tuyafeng.watt,androidx.activity.ComponentActivity,Stream,early inside late spanning,41,32,9,0
+com.tuyafeng.watt,com.tuyafeng.watt.Main,Shared,early inside,2,1,1,0
+com.tuyafeng.watt,com.tuyafeng.watt.Main,Independent,early inside late spanning,2177,74,19,2084
+com.tuyafeng.watt,com.tuyafeng.watt.Main,Stream,early inside late spanning,41,32,9,0
+com.tuyafeng.watt,g.b.c.j,Shared,early inside,2,1,1,0
+com.tuyafeng.watt,g.b.c.j,Independent,early inside late spanning,2177,74,19,2084
+com.tuyafeng.watt,g.b.c.j,Stream,early inside late spanning,41,32,9,0
+com.tuyafeng.watt,g.h.b.f,Shared,early inside,2,1,1,0
+com.tuyafeng.watt,g.h.b.f,Independent,early inside late spanning,2177,74,19,2084
+com.tuyafeng.watt,g.h.b.f,Stream,early inside late spanning,41,32,9,0
+com.tuyafeng.watt,g.l.b.o,Shared,early inside,2,1,1,0
+com.tuyafeng.watt,g.l.b.o,Independent,early inside late spanning,2177,74,19,2084
+com.tuyafeng.watt,g.l.b.o,Stream,early inside late spanning,41,32,9,0
+jp.takke.cpustats,androidx.activity.ComponentActivity,Shared,early inside,2,1,1,0
+jp.takke.cpustats,androidx.activity.ComponentActivity,Independent,early inside late spanning,2177,74,19,2084
+jp.takke.cpustats,androidx.activity.ComponentActivity,Stream,early inside late spanning,41,32,9,0
+jp.takke.cpustats,f.b.c.l,Shared,early inside,2,1,1,0
+jp.takke.cpustats,f.b.c.l,Independent,early inside late spanning,2177,74,19,2084
+jp.takke.cpustats,f.b.c.l,Stream,early inside late spanning,41,32,9,0
+jp.takke.cpustats,f.f.b.i,Shared,early inside,2,1,1,0
+jp.takke.cpustats,f.f.b.i,Independent,early inside late spanning,2177,74,19,2084
+jp.takke.cpustats,f.f.b.i,Stream,early inside late spanning,41,32,9,0
+jp.takke.cpustats,f.i.b.p,Shared,early inside,2,1,1,0
+jp.takke.cpustats,f.i.b.p,Independent,early inside late spanning,2177,74,19,2084
+jp.takke.cpustats,f.i.b.p,Stream,early inside late spanning,41,32,9,0
+jp.takke.cpustats,jp.takke.cpustats.AboutActivity,Shared,early inside,2,1,1,0
+jp.takke.cpustats,jp.takke.cpustats.AboutActivity,Independent,early inside late spanning,2177,74,19,2084
+jp.takke.cpustats,jp.takke.cpustats.AboutActivity,Stream,early inside late spanning,41,32,9,0
+jp.takke.cpustats,jp.takke.cpustats.ConfigActivity,Shared,early inside,2,1,1,0
+jp.takke.cpustats,jp.takke.cpustats.ConfigActivity,Independent,early inside late spanning,2177,74,19,2084
+jp.takke.cpustats,jp.takke.cpustats.ConfigActivity,Stream,early inside late spanning,41,32,9,0
+jp.takke.cpustats,jp.takke.cpustats.PreviewActivity,Shared,early inside,2,1,1,0
+jp.takke.cpustats,jp.takke.cpustats.PreviewActivity,Independent,early inside late spanning,2177,74,19,2084
+jp.takke.cpustats,jp.takke.cpustats.PreviewActivity,Stream,early inside late spanning,41,32,9,0
+net.easyjoin.zipnship,a.b.c.h,Shared,early inside,2,1,1,0
+net.easyjoin.zipnship,a.b.c.h,Independent,early inside late spanning,2177,74,19,2084
+net.easyjoin.zipnship,a.b.c.h,Stream,early inside late spanning,41,32,9,0
+net.easyjoin.zipnship,a.e.b.g,Shared,early inside,2,1,1,0
+net.easyjoin.zipnship,a.e.b.g,Independent,early inside late spanning,2177,74,19,2084
+net.easyjoin.zipnship,a.e.b.g,Stream,early inside late spanning,41,32,9,0
+net.easyjoin.zipnship,a.i.a.d,Shared,early inside,2,1,1,0
+net.easyjoin.zipnship,a.i.a.d,Independent,early inside late spanning,2177,74,19,2084
+net.easyjoin.zipnship,a.i.a.d,Stream,early inside late spanning,41,32,9,0
+net.easyjoin.zipnship,androidx.activity.ComponentActivity,Shared,early inside,2,1,1,0
+net.easyjoin.zipnship,androidx.activity.ComponentActivity,Independent,early inside late spanning,2177,74,19,2084
+net.easyjoin.zipnship,androidx.activity.ComponentActivity,Stream,early inside late spanning,41,32,9,0
+net.easyjoin.zipnship,net.easyjoin.zipnship.activity.MainActivity,Shared,early inside,2,1,1,0
+net.easyjoin.zipnship,net.easyjoin.zipnship.activity.MainActivity,Independent,early inside late spanning,2177,74,19,2084
+net.easyjoin.zipnship,net.easyjoin.zipnship.activity.MainActivity,Stream,early inside late spanning,41,32,9,0
+net.easyjoin.zipnship,net.easyjoin.zipnship.activity.UnzipActivity,Shared,early inside,2,1,1,0
+net.easyjoin.zipnship,net.easyjoin.zipnship.activity.UnzipActivity,Independent,early inside late spanning,2177,74,19,2084
+net.easyjoin.zipnship,net.easyjoin.zipnship.activity.UnzipActivity,Stream,early inside late spanning,41,32,9,0
+net.easyjoin.zipnship,net.easyjoin.zipnship.activity.ZipActivity,Shared,early inside,2,1,1,0
+net.easyjoin.zipnship,net.easyjoin.zipnship.activity.ZipActivity,Independent,early inside late spanning,2177,74,19,2084
+net.easyjoin.zipnship,net.easyjoin.zipnship.activity.ZipActivity,Stream,early inside late spanning,41,32,9,0
+xyz.myachin.downloader,androidx.activity.ComponentActivity,Shared,early inside,2,1,1,0
+xyz.myachin.downloader,androidx.activity.ComponentActivity,Independent,early inside late spanning,2177,74,19,2084
+xyz.myachin.downloader,androidx.activity.ComponentActivity,Stream,early inside late spanning,41,32,9,0
+xyz.myachin.downloader,b.b.c.g,Shared,early inside,2,1,1,0
+xyz.myachin.downloader,b.b.c.g,Independent,early inside late spanning,2177,74,19,2084
+xyz.myachin.downloader,b.b.c.g,Stream,early inside late spanning,41,32,9,0
+xyz.myachin.downloader,b.h.b.f,Shared,early inside,2,1,1,0
+xyz.myachin.downloader,b.h.b.f,Independent,early inside late spanning,2177,74,19,2084
+xyz.myachin.downloader,b.h.b.f,Stream,early inside late spanning,41,32,9,0
+xyz.myachin.downloader,b.k.b.e,Shared,early inside,2,1,1,0
+xyz.myachin.downloader,b.k.b.e,Independent,early inside late spanning,2177,74,19,2084
+xyz.myachin.downloader,b.k.b.e,Stream,early inside late spanning,41,32,9,0
+xyz.myachin.downloader,xyz.myachin.downloader.ui.DisableIconActivity,Shared,early inside,2,1,1,0
+xyz.myachin.downloader,xyz.myachin.downloader.ui.DisableIconActivity,Independent,early inside late spanning,2177,74,19,2084
+xyz.myachin.downloader,xyz.myachin.downloader.ui.DisableIconActivity,Stream,early inside late spanning,41,32,9,0
+xyz.myachin.downloader,xyz.myachin.downloader.ui.SettingsActivity,Shared,early inside,2,1,1,0
+xyz.myachin.downloader,xyz.myachin.downloader.ui.SettingsActivity,Independent,early inside late spanning,2177,74,19,2084
+xyz.myachin.downloader,xyz.myachin.downloader.ui.SettingsActivity,Stream,early inside late spanning,41,32,9,0
+xyz.myachin.downloader,xyz.myachin.downloader.ui.share.ProxySharingActivity,Shared,early inside,2,1,1,0
+xyz.myachin.downloader,xyz.myachin.downloader.ui.share.ProxySharingActivity,Independent,early inside late spanning,2177,74,19,2084
+xyz.myachin.downloader,xyz.myachin.downloader.ui.share.ProxySharingActivity,Stream,early inside late spanning,41,32,9,0
+xyz.myachin.downloader,xyz.myachin.downloader.ui.share.SharingActivity,Shared,early inside,2,1,1,0
+xyz.myachin.downloader,xyz.myachin.downloader.ui.share.SharingActivity,Independent,early inside late spanning,2177,74,19,2084
+xyz.myachin.downloader,xyz.myachin.downloader.ui.share.SharingActivity,Stream,early inside late spanning,41,32,9,0

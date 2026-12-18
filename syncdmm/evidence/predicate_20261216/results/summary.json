@@ -1,0 +1,1068 @@
+{
+  "entries": 447,
+  "validated": 447,
+  "guard_entries": 344,
+  "sdk_apps": {
+    "30": 6,
+    "29": 11,
+    "28": 3
+  },
+  "log_error_lines": 1,
+  "min_available_MiB": 38915,
+  "max_sampled_rss_MiB": 2421,
+  "incomplete_exits": 191,
+  "entries_with_incomplete_exit": 157,
+  "slots_reused": 106,
+  "attachment_writes": 210,
+  "0": {
+    "all": {
+      "apps": 20,
+      "entries": 447,
+      "static_sites": 13631,
+      "Shared": {
+        "paths": 900,
+        "call_paths": 301,
+        "sites": 10174,
+        "prefix": 13594,
+        "unscored": 834,
+        "empty": 33,
+        "complete": 33,
+        "before_new": 0,
+        "after_destroy": 0,
+        "wrong_order": 0,
+        "unclosed": 0,
+        "median_paths": 2
+      },
+      "Independent": {
+        "paths": 243613892411,
+        "call_paths": 243613552869,
+        "sites": 13571,
+        "prefix": 13631,
+        "unscored": 243613820570,
+        "empty": 627,
+        "complete": 2442,
+        "before_new": 34386,
+        "after_destroy": 0,
+        "wrong_order": 27852,
+        "unclosed": 6534,
+        "median_paths": 5
+      },
+      "Stream": {
+        "paths": 73203,
+        "call_paths": 72127,
+        "sites": 13571,
+        "prefix": 13631,
+        "unscored": 71850,
+        "empty": 297,
+        "complete": 1056,
+        "before_new": 0,
+        "after_destroy": 0,
+        "wrong_order": 0,
+        "unclosed": 0,
+        "median_paths": 5
+      },
+      "Stream_gain_paths": {
+        "apps": 20,
+        "entries": 323,
+        "count": 72303
+      },
+      "Stream_gain_sites": {
+        "apps": 15,
+        "entries": 96,
+        "count": 3397
+      },
+      "Stream_gain_prefix": {
+        "apps": 8,
+        "entries": 37,
+        "count": 37
+      }
+    },
+    "by_kind": {
+      "ACT": {
+        "apps": 20,
+        "entries": 150,
+        "static_sites": 10245,
+        "Shared": {
+          "paths": 300,
+          "call_paths": 150,
+          "sites": 9987,
+          "prefix": 10212,
+          "unscored": 234,
+          "empty": 33,
+          "complete": 33,
+          "before_new": 0,
+          "after_destroy": 0,
+          "wrong_order": 0,
+          "unclosed": 0,
+          "median_paths": 2.0
+        },
+        "Independent": {
+          "paths": 243613891638,
+          "call_paths": 243613552642,
+          "sites": 10185,
+          "prefix": 10245,
+          "unscored": 243613819797,
+          "empty": 627,
+          "complete": 2442,
+          "before_new": 34386,
+          "after_destroy": 0,
+          "wrong_order": 27852,
+          "unclosed": 6534,
+          "median_paths": 2177.0
+        },
+        "Stream": {
+          "paths": 72430,
+          "call_paths": 71900,
+          "sites": 10185,
+          "prefix": 10245,
+          "unscored": 71077,
+          "empty": 297,
+          "complete": 1056,
+          "before_new": 0,
+          "after_destroy": 0,
+          "wrong_order": 0,
+          "unclosed": 0,
+          "median_paths": 41.0
+        },
+        "Stream_gain_paths": {
+          "apps": 20,
+          "entries": 150,
+          "count": 72130
+        },
+        "Stream_gain_sites": {
+          "apps": 5,
+          "entries": 33,
+          "count": 198
+        },
+        "Stream_gain_prefix": {
+          "apps": 5,
+          "entries": 33,
+          "count": 33
+        }
+      },
+      "FRAG": {
+        "apps": 13,
+        "entries": 72,
+        "static_sites": 3199,
+        "Shared": {
+          "paths": 72,
+          "call_paths": 0,
+          "sites": 0,
+          "prefix": 3195,
+          "unscored": 72,
+          "empty": 0,
+          "complete": 0,
+          "before_new": 0,
+          "after_destroy": 0,
+          "wrong_order": 0,
+          "unclosed": 0,
+          "median_paths": 1.0
+        },
+        "Independent": {
+          "paths": 144,
+          "call_paths": 63,
+          "sites": 3199,
+          "prefix": 3199,
+          "unscored": 144,
+          "empty": 0,
+          "complete": 0,
+          "before_new": 0,
+          "after_destroy": 0,
+          "wrong_order": 0,
+          "unclosed": 0,
+          "median_paths": 2.0
+        },
+        "Stream": {
+          "paths": 144,
+          "call_paths": 63,
+          "sites": 3199,
+          "prefix": 3199,
+          "unscored": 144,
+          "empty": 0,
+          "complete": 0,
+          "before_new": 0,
+          "after_destroy": 0,
+          "wrong_order": 0,
+          "unclosed": 0,
+          "median_paths": 2.0
+        },
+        "Stream_gain_paths": {
+          "apps": 13,
+          "entries": 72,
+          "count": 72
+        },
+        "Stream_gain_sites": {
+          "apps": 13,
+          "entries": 63,
+          "count": 3199
+        },
+        "Stream_gain_prefix": {
+          "apps": 3,
+          "entries": 4,
+          "count": 4
+        }
+      },
+      "PRV": {
+        "apps": 14,
+        "entries": 21,
+        "static_sites": 49,
+        "Shared": {
+          "paths": 21,
+          "call_paths": 9,
+          "sites": 49,
+          "prefix": 49,
+          "unscored": 21,
+          "empty": 0,
+          "complete": 0,
+          "before_new": 0,
+          "after_destroy": 0,
+          "wrong_order": 0,
+          "unclosed": 0,
+          "median_paths": 1
+        },
+        "Independent": {
+          "paths": 21,
+          "call_paths": 9,
+          "sites": 49,
+          "prefix": 49,
+          "unscored": 21,
+          "empty": 0,
+          "complete": 0,
+          "before_new": 0,
+          "after_destroy": 0,
+          "wrong_order": 0,
+          "unclosed": 0,
+          "median_paths": 1
+        },
+        "Stream": {
+          "paths": 21,
+          "call_paths": 9,
+          "sites": 49,
+          "prefix": 49,
+          "unscored": 21,
+          "empty": 0,
+          "complete": 0,
+          "before_new": 0,
+          "after_destroy": 0,
+          "wrong_order": 0,
+          "unclosed": 0,
+          "median_paths": 1
+        },
+        "Stream_gain_paths": {
+          "apps": 0,
+          "entries": 0,
+          "count": 0
+        },
+        "Stream_gain_sites": {
+          "apps": 0,
+          "entries": 0,
+          "count": 0
+        },
+        "Stream_gain_prefix": {
+          "apps": 0,
+          "entries": 0,
+          "count": 0
+        }
+      },
+      "RCV": {
+        "apps": 16,
+        "entries": 103,
+        "static_sites": 74,
+        "Shared": {
+          "paths": 103,
+          "call_paths": 74,
+          "sites": 74,
+          "prefix": 74,
+          "unscored": 103,
+          "empty": 0,
+          "complete": 0,
+          "before_new": 0,
+          "after_destroy": 0,
+          "wrong_order": 0,
+          "unclosed": 0,
+          "median_paths": 1
+        },
+        "Independent": {
+          "paths": 103,
+          "call_paths": 74,
+          "sites": 74,
+          "prefix": 74,
+          "unscored": 103,
+          "empty": 0,
+          "complete": 0,
+          "before_new": 0,
+          "after_destroy": 0,
+          "wrong_order": 0,
+          "unclosed": 0,
+          "median_paths": 1
+        },
+        "Stream": {
+          "paths": 103,
+          "call_paths": 74,
+          "sites": 74,
+          "prefix": 74,
+          "unscored": 103,
+          "empty": 0,
+          "complete": 0,
+          "before_new": 0,
+          "after_destroy": 0,
+          "wrong_order": 0,
+          "unclosed": 0,
+          "median_paths": 1
+        },
+        "Stream_gain_paths": {
+          "apps": 0,
+          "entries": 0,
+          "count": 0
+        },
+        "Stream_gain_sites": {
+          "apps": 0,
+          "entries": 0,
+          "count": 0
+        },
+        "Stream_gain_prefix": {
+          "apps": 0,
+          "entries": 0,
+          "count": 0
+        }
+      },
+      "SRV": {
+        "apps": 13,
+        "entries": 101,
+        "static_sites": 64,
+        "Shared": {
+          "paths": 404,
+          "call_paths": 68,
+          "sites": 64,
+          "prefix": 64,
+          "unscored": 404,
+          "empty": 0,
+          "complete": 0,
+          "before_new": 0,
+          "after_destroy": 0,
+          "wrong_order": 0,
+          "unclosed": 0,
+          "median_paths": 4
+        },
+        "Independent": {
+          "paths": 505,
+          "call_paths": 81,
+          "sites": 64,
+          "prefix": 64,
+          "unscored": 505,
+          "empty": 0,
+          "complete": 0,
+          "before_new": 0,
+          "after_destroy": 0,
+          "wrong_order": 0,
+          "unclosed": 0,
+          "median_paths": 5
+        },
+        "Stream": {
+          "paths": 505,
+          "call_paths": 81,
+          "sites": 64,
+          "prefix": 64,
+          "unscored": 505,
+          "empty": 0,
+          "complete": 0,
+          "before_new": 0,
+          "after_destroy": 0,
+          "wrong_order": 0,
+          "unclosed": 0,
+          "median_paths": 5
+        },
+        "Stream_gain_paths": {
+          "apps": 13,
+          "entries": 101,
+          "count": 101
+        },
+        "Stream_gain_sites": {
+          "apps": 0,
+          "entries": 0,
+          "count": 0
+        },
+        "Stream_gain_prefix": {
+          "apps": 0,
+          "entries": 0,
+          "count": 0
+        }
+      }
+    },
+    "reuse": {
+      "apps": 15,
+      "entries": 82,
+      "static_sites": 8997,
+      "Shared": {
+        "paths": 164,
+        "call_paths": 82,
+        "sites": 8743,
+        "prefix": 8964,
+        "unscored": 98,
+        "empty": 33,
+        "complete": 33,
+        "before_new": 0,
+        "after_destroy": 0,
+        "wrong_order": 0,
+        "unclosed": 0,
+        "median_paths": 2.0
+      },
+      "Independent": {
+        "paths": 243613891026,
+        "call_paths": 243613552098,
+        "sites": 8941,
+        "prefix": 8997,
+        "unscored": 243613819185,
+        "empty": 627,
+        "complete": 2442,
+        "before_new": 34386,
+        "after_destroy": 0,
+        "wrong_order": 27852,
+        "unclosed": 6534,
+        "median_paths": 2177.0
+      },
+      "Stream": {
+        "paths": 71818,
+        "call_paths": 71356,
+        "sites": 8941,
+        "prefix": 8997,
+        "unscored": 70465,
+        "empty": 297,
+        "complete": 1056,
+        "before_new": 0,
+        "after_destroy": 0,
+        "wrong_order": 0,
+        "unclosed": 0,
+        "median_paths": 41.0
+      },
+      "Stream_gain_paths": {
+        "apps": 15,
+        "entries": 82,
+        "count": 71654
+      },
+      "Stream_gain_sites": {
+        "apps": 5,
+        "entries": 33,
+        "count": 198
+      },
+      "Stream_gain_prefix": {
+        "apps": 5,
+        "entries": 33,
+        "count": 33
+      }
+    },
+    "eligible": {
+      "apps": 5,
+      "entries": 33,
+      "static_sites": 6345,
+      "Shared": {
+        "paths": 66,
+        "call_paths": 33,
+        "sites": 6093,
+        "prefix": 6312,
+        "unscored": 0,
+        "empty": 33,
+        "complete": 33,
+        "before_new": 0,
+        "after_destroy": 0,
+        "wrong_order": 0,
+        "unclosed": 0,
+        "median_paths": 2
+      },
+      "Independent": {
+        "paths": 71841,
+        "call_paths": 71778,
+        "sites": 6291,
+        "prefix": 6345,
+        "unscored": 0,
+        "empty": 627,
+        "complete": 2442,
+        "before_new": 34386,
+        "after_destroy": 0,
+        "wrong_order": 27852,
+        "unclosed": 6534,
+        "median_paths": 2177
+      },
+      "Stream": {
+        "paths": 1353,
+        "call_paths": 1300,
+        "sites": 6291,
+        "prefix": 6345,
+        "unscored": 0,
+        "empty": 297,
+        "complete": 1056,
+        "before_new": 0,
+        "after_destroy": 0,
+        "wrong_order": 0,
+        "unclosed": 0,
+        "median_paths": 41
+      },
+      "Stream_gain_paths": {
+        "apps": 5,
+        "entries": 33,
+        "count": 1287
+      },
+      "Stream_gain_sites": {
+        "apps": 5,
+        "entries": 33,
+        "count": 198
+      },
+      "Stream_gain_prefix": {
+        "apps": 5,
+        "entries": 33,
+        "count": 33
+      }
+    },
+    "gained_already_on_shared_prefix": 3360,
+    "gained_by_kind": {
+      "FRAG": 3199,
+      "ACT": 198
+    },
+    "missed_by_Stream": {
+      "onStart": 58,
+      "onRestart": 2
+    },
+    "null_data_sensitivity": {
+      "entries_with_data_guard": 5,
+      "Shared_changed_entries": 1,
+      "Shared_delta_paths": 0,
+      "Shared_delta_call_paths": 0,
+      "Shared_delta_sites": -1,
+      "Shared_delta_prefix": -1,
+      "Independent_changed_entries": 1,
+      "Independent_delta_paths": 0,
+      "Independent_delta_call_paths": 0,
+      "Independent_delta_sites": -1,
+      "Independent_delta_prefix": -1,
+      "Stream_changed_entries": 1,
+      "Stream_delta_paths": 0,
+      "Stream_delta_call_paths": 0,
+      "Stream_delta_sites": -1,
+      "Stream_delta_prefix": -1
+    }
+  },
+  "1": {
+    "all": {
+      "apps": 20,
+      "entries": 447,
+      "static_sites": 13631,
+      "Shared": {
+        "paths": 1050,
+        "call_paths": 451,
+        "sites": 10399,
+        "prefix": 13627,
+        "unscored": 951,
+        "empty": 33,
+        "complete": 66,
+        "before_new": 0,
+        "after_destroy": 0,
+        "wrong_order": 0,
+        "unclosed": 0,
+        "median_paths": 3
+      },
+      "Independent": {
+        "paths": 14829442893052521685811,
+        "call_paths": 14829442893038669705747,
+        "sites": 13631,
+        "prefix": 13631,
+        "unscored": 14829442893052346072978,
+        "empty": 20823,
+        "complete": 503448,
+        "before_new": 87614736,
+        "after_destroy": 0,
+        "wrong_order": 72081504,
+        "unclosed": 15392322,
+        "median_paths": 5
+      },
+      "Stream": {
+        "paths": 1151422363,
+        "call_paths": 1151415783,
+        "sites": 13631,
+        "prefix": 13631,
+        "unscored": 1151340226,
+        "empty": 4653,
+        "complete": 77484,
+        "before_new": 0,
+        "after_destroy": 0,
+        "wrong_order": 0,
+        "unclosed": 0,
+        "median_paths": 5
+      },
+      "Stream_gain_paths": {
+        "apps": 20,
+        "entries": 323,
+        "count": 1151421313
+      },
+      "Stream_gain_sites": {
+        "apps": 15,
+        "entries": 96,
+        "count": 3232
+      },
+      "Stream_gain_prefix": {
+        "apps": 3,
+        "entries": 4,
+        "count": 4
+      }
+    },
+    "by_kind": {
+      "ACT": {
+        "apps": 20,
+        "entries": 150,
+        "static_sites": 10245,
+        "Shared": {
+          "paths": 450,
+          "call_paths": 300,
+          "sites": 10212,
+          "prefix": 10245,
+          "unscored": 351,
+          "empty": 33,
+          "complete": 66,
+          "before_new": 0,
+          "after_destroy": 0,
+          "wrong_order": 0,
+          "unclosed": 0,
+          "median_paths": 3.0
+        },
+        "Independent": {
+          "paths": 14829442893052521685038,
+          "call_paths": 14829442893038669705520,
+          "sites": 10245,
+          "prefix": 10245,
+          "unscored": 14829442893052346072205,
+          "empty": 20823,
+          "complete": 503448,
+          "before_new": 87614736,
+          "after_destroy": 0,
+          "wrong_order": 72081504,
+          "unclosed": 15392322,
+          "median_paths": 5321601.0
+        },
+        "Stream": {
+          "paths": 1151421590,
+          "call_paths": 1151415556,
+          "sites": 10245,
+          "prefix": 10245,
+          "unscored": 1151339453,
+          "empty": 4653,
+          "complete": 77484,
+          "before_new": 0,
+          "after_destroy": 0,
+          "wrong_order": 0,
+          "unclosed": 0,
+          "median_paths": 2489.0
+        },
+        "Stream_gain_paths": {
+          "apps": 20,
+          "entries": 150,
+          "count": 1151421140
+        },
+        "Stream_gain_sites": {
+          "apps": 5,
+          "entries": 33,
+          "count": 33
+        },
+        "Stream_gain_prefix": {
+          "apps": 0,
+          "entries": 0,
+          "count": 0
+        }
+      },
+      "FRAG": {
+        "apps": 13,
+        "entries": 72,
+        "static_sites": 3199,
+        "Shared": {
+          "paths": 72,
+          "call_paths": 0,
+          "sites": 0,
+          "prefix": 3195,
+          "unscored": 72,
+          "empty": 0,
+          "complete": 0,
+          "before_new": 0,
+          "after_destroy": 0,
+          "wrong_order": 0,
+          "unclosed": 0,
+          "median_paths": 1.0
+        },
+        "Independent": {
+          "paths": 144,
+          "call_paths": 63,
+          "sites": 3199,
+          "prefix": 3199,
+          "unscored": 144,
+          "empty": 0,
+          "complete": 0,
+          "before_new": 0,
+          "after_destroy": 0,
+          "wrong_order": 0,
+          "unclosed": 0,
+          "median_paths": 2.0
+        },
+        "Stream": {
+          "paths": 144,
+          "call_paths": 63,
+          "sites": 3199,
+          "prefix": 3199,
+          "unscored": 144,
+          "empty": 0,
+          "complete": 0,
+          "before_new": 0,
+          "after_destroy": 0,
+          "wrong_order": 0,
+          "unclosed": 0,
+          "median_paths": 2.0
+        },
+        "Stream_gain_paths": {
+          "apps": 13,
+          "entries": 72,
+          "count": 72
+        },
+        "Stream_gain_sites": {
+          "apps": 13,
+          "entries": 63,
+          "count": 3199
+        },
+        "Stream_gain_prefix": {
+          "apps": 3,
+          "entries": 4,
+          "count": 4
+        }
+      },
+      "PRV": {
+        "apps": 14,
+        "entries": 21,
+        "static_sites": 49,
+        "Shared": {
+          "paths": 21,
+          "call_paths": 9,
+          "sites": 49,
+          "prefix": 49,
+          "unscored": 21,
+          "empty": 0,
+          "complete": 0,
+          "before_new": 0,
+          "after_destroy": 0,
+          "wrong_order": 0,
+          "unclosed": 0,
+          "median_paths": 1
+        },
+        "Independent": {
+          "paths": 21,
+          "call_paths": 9,
+          "sites": 49,
+          "prefix": 49,
+          "unscored": 21,
+          "empty": 0,
+          "complete": 0,
+          "before_new": 0,
+          "after_destroy": 0,
+          "wrong_order": 0,
+          "unclosed": 0,
+          "median_paths": 1
+        },
+        "Stream": {
+          "paths": 21,
+          "call_paths": 9,
+          "sites": 49,
+          "prefix": 49,
+          "unscored": 21,
+          "empty": 0,
+          "complete": 0,
+          "before_new": 0,
+          "after_destroy": 0,
+          "wrong_order": 0,
+          "unclosed": 0,
+          "median_paths": 1
+        },
+        "Stream_gain_paths": {
+          "apps": 0,
+          "entries": 0,
+          "count": 0
+        },
+        "Stream_gain_sites": {
+          "apps": 0,
+          "entries": 0,
+          "count": 0
+        },
+        "Stream_gain_prefix": {
+          "apps": 0,
+          "entries": 0,
+          "count": 0
+        }
+      },
+      "RCV": {
+        "apps": 16,
+        "entries": 103,
+        "static_sites": 74,
+        "Shared": {
+          "paths": 103,
+          "call_paths": 74,
+          "sites": 74,
+          "prefix": 74,
+          "unscored": 103,
+          "empty": 0,
+          "complete": 0,
+          "before_new": 0,
+          "after_destroy": 0,
+          "wrong_order": 0,
+          "unclosed": 0,
+          "median_paths": 1
+        },
+        "Independent": {
+          "paths": 103,
+          "call_paths": 74,
+          "sites": 74,
+          "prefix": 74,
+          "unscored": 103,
+          "empty": 0,
+          "complete": 0,
+          "before_new": 0,
+          "after_destroy": 0,
+          "wrong_order": 0,
+          "unclosed": 0,
+          "median_paths": 1
+        },
+        "Stream": {
+          "paths": 103,
+          "call_paths": 74,
+          "sites": 74,
+          "prefix": 74,
+          "unscored": 103,
+          "empty": 0,
+          "complete": 0,
+          "before_new": 0,
+          "after_destroy": 0,
+          "wrong_order": 0,
+          "unclosed": 0,
+          "median_paths": 1
+        },
+        "Stream_gain_paths": {
+          "apps": 0,
+          "entries": 0,
+          "count": 0
+        },
+        "Stream_gain_sites": {
+          "apps": 0,
+          "entries": 0,
+          "count": 0
+        },
+        "Stream_gain_prefix": {
+          "apps": 0,
+          "entries": 0,
+          "count": 0
+        }
+      },
+      "SRV": {
+        "apps": 13,
+        "entries": 101,
+        "static_sites": 64,
+        "Shared": {
+          "paths": 404,
+          "call_paths": 68,
+          "sites": 64,
+          "prefix": 64,
+          "unscored": 404,
+          "empty": 0,
+          "complete": 0,
+          "before_new": 0,
+          "after_destroy": 0,
+          "wrong_order": 0,
+          "unclosed": 0,
+          "median_paths": 4
+        },
+        "Independent": {
+          "paths": 505,
+          "call_paths": 81,
+          "sites": 64,
+          "prefix": 64,
+          "unscored": 505,
+          "empty": 0,
+          "complete": 0,
+          "before_new": 0,
+          "after_destroy": 0,
+          "wrong_order": 0,
+          "unclosed": 0,
+          "median_paths": 5
+        },
+        "Stream": {
+          "paths": 505,
+          "call_paths": 81,
+          "sites": 64,
+          "prefix": 64,
+          "unscored": 505,
+          "empty": 0,
+          "complete": 0,
+          "before_new": 0,
+          "after_destroy": 0,
+          "wrong_order": 0,
+          "unclosed": 0,
+          "median_paths": 5
+        },
+        "Stream_gain_paths": {
+          "apps": 13,
+          "entries": 101,
+          "count": 101
+        },
+        "Stream_gain_sites": {
+          "apps": 0,
+          "entries": 0,
+          "count": 0
+        },
+        "Stream_gain_prefix": {
+          "apps": 0,
+          "entries": 0,
+          "count": 0
+        }
+      }
+    },
+    "reuse": {
+      "apps": 15,
+      "entries": 82,
+      "static_sites": 8997,
+      "Shared": {
+        "paths": 246,
+        "call_paths": 164,
+        "sites": 8964,
+        "prefix": 8997,
+        "unscored": 147,
+        "empty": 33,
+        "complete": 66,
+        "before_new": 0,
+        "after_destroy": 0,
+        "wrong_order": 0,
+        "unclosed": 0,
+        "median_paths": 3.0
+      },
+      "Independent": {
+        "paths": 14829442893052521675474,
+        "call_paths": 14829442893038669696024,
+        "sites": 8997,
+        "prefix": 8997,
+        "unscored": 14829442893052346062641,
+        "empty": 20823,
+        "complete": 503448,
+        "before_new": 87614736,
+        "after_destroy": 0,
+        "wrong_order": 72081504,
+        "unclosed": 15392322,
+        "median_paths": 5321601.0
+      },
+      "Stream": {
+        "paths": 1151412026,
+        "call_paths": 1151406060,
+        "sites": 8997,
+        "prefix": 8997,
+        "unscored": 1151329889,
+        "empty": 4653,
+        "complete": 77484,
+        "before_new": 0,
+        "after_destroy": 0,
+        "wrong_order": 0,
+        "unclosed": 0,
+        "median_paths": 2489.0
+      },
+      "Stream_gain_paths": {
+        "apps": 15,
+        "entries": 82,
+        "count": 1151411780
+      },
+      "Stream_gain_sites": {
+        "apps": 5,
+        "entries": 33,
+        "count": 33
+      },
+      "Stream_gain_prefix": {
+        "apps": 0,
+        "entries": 0,
+        "count": 0
+      }
+    },
+    "eligible": {
+      "apps": 5,
+      "entries": 33,
+      "static_sites": 6345,
+      "Shared": {
+        "paths": 99,
+        "call_paths": 66,
+        "sites": 6312,
+        "prefix": 6345,
+        "unscored": 0,
+        "empty": 33,
+        "complete": 66,
+        "before_new": 0,
+        "after_destroy": 0,
+        "wrong_order": 0,
+        "unclosed": 0,
+        "median_paths": 3
+      },
+      "Independent": {
+        "paths": 175612833,
+        "call_paths": 175612440,
+        "sites": 6345,
+        "prefix": 6345,
+        "unscored": 0,
+        "empty": 20823,
+        "complete": 503448,
+        "before_new": 87614736,
+        "after_destroy": 0,
+        "wrong_order": 72081504,
+        "unclosed": 15392322,
+        "median_paths": 5321601
+      },
+      "Stream": {
+        "paths": 82137,
+        "call_paths": 81924,
+        "sites": 6345,
+        "prefix": 6345,
+        "unscored": 0,
+        "empty": 4653,
+        "complete": 77484,
+        "before_new": 0,
+        "after_destroy": 0,
+        "wrong_order": 0,
+        "unclosed": 0,
+        "median_paths": 2489
+      },
+      "Stream_gain_paths": {
+        "apps": 5,
+        "entries": 33,
+        "count": 82038
+      },
+      "Stream_gain_sites": {
+        "apps": 5,
+        "entries": 33,
+        "count": 33
+      },
+      "Stream_gain_prefix": {
+        "apps": 0,
+        "entries": 0,
+        "count": 0
+      }
+    },
+    "gained_already_on_shared_prefix": 3228,
+    "gained_by_kind": {
+      "FRAG": 3199,
+      "ACT": 33
+    },
+    "missed_by_Stream": {},
+    "null_data_sensitivity": {
+      "entries_with_data_guard": 5,
+      "Shared_changed_entries": 1,
+      "Shared_delta_paths": 0,
+      "Shared_delta_call_paths": 0,
+      "Shared_delta_sites": -1,
+      "Shared_delta_prefix": -1,
+      "Independent_changed_entries": 0,
+      "Independent_delta_paths": 0,
+      "Independent_delta_call_paths": 0,
+      "Independent_delta_sites": 0,
+      "Independent_delta_prefix": 0,
+      "Stream_changed_entries": 0,
+      "Stream_delta_paths": 0,
+      "Stream_delta_call_paths": 0,
+      "Stream_delta_sites": 0,
+      "Stream_delta_prefix": 0
+    }
+  }
+}

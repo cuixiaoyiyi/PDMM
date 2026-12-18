@@ -1,0 +1,25 @@
+{
+  "activity_graph_sha256": "169663e78736f38e3eab32b6ddb0a5b542c9603f51fcb6c6ecf99c2d44d01383",
+  "androidx": {
+    "checkpoints": 1596,
+    "closed": 107,
+    "closed_accepted": 107,
+    "prefix": 37,
+    "prefix_accepted": 37,
+    "reversed_rejected": 144,
+    "truncated_array_null": 901
+  },
+  "build_sha256": "e4443586716c35219723879a3a10034ccbcb7426fa7b65f7c4d3ba0d412d07b5",
+  "cases": 36,
+  "dynamicPlacement": true,
+  "generator": "22b99e387cd61da9c6cdb033da6279b13bcd4931b8f1411bfff44d2fd7bff1bc",
+  "grammar_sha256": "a1c0cadcfb375c3d997119e2e8bc95b69515083bfb80bf2fe25309843447d30f",
+  "matching_combined_graphs": 18,
+  "provenance_sha256": "7f6af545e44707c37672cdb10534dcadc27512ff173607bc8b1e295c994027a7",
+  "replay_sha256": "4a19605b8bbe121ad588dff62b8c94b8312f37438a7b6ee5ab5e381e8ab41252",
+  "revised_graphs": 18,
+  "saved_binding_checks": 9,
+  "scope": "11 Activity checkpoints, HSM PERARG, all overrides, no hosted Fragment on primary projection",
+  "synthetic_accepted": 52,
+  "synthetic_rejected": 48
+}

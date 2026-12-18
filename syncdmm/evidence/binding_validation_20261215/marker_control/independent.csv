@@ -1,0 +1,8 @@
+scenario,source,reference,marker
+pass,view,same,present
+replace,view,different,absent
+clear,view,same,absent
+copy,view,different,present
+null_result,null,skipped,skipped
+no_producer,formal,unobserved,absent
+sibling,view,different,present

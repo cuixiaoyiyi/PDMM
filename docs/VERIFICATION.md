@@ -1,6 +1,8 @@
 # Verification record
 
-Checked on November 4, 2026 against the saved experiment outputs and the current manuscript.
+These records cover the earlier PDMM experiments. See [SyncDMM](../syncdmm/README.md) for the December symbolic generator and its four research questions.
+
+Checked on November 4, 2026 against the saved outputs and the manuscript at that date.
 
 ## Data and statistics
 

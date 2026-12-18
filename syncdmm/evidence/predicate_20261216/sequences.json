@@ -1,0 +1,2064 @@
+{
+  "scope": "b=0, sufficient arrays, ordinary returns, complete nonempty allocations only for order sets",
+  "scanned_entries": 447,
+  "eligible_entries": 33,
+  "eligible_by_app": {
+    "com.asdoi.quicktiles": 6,
+    "com.tuyafeng.watt": 5,
+    "jp.takke.cpustats": 7,
+    "net.easyjoin.zipnship": 7,
+    "xyz.myachin.downloader": 8
+  },
+  "denominators": {
+    "Shared": {
+      "paths": 66,
+      "empty": 33,
+      "complete": 33,
+      "violations": 0
+    },
+    "Independent": {
+      "paths": 71841,
+      "empty": 627,
+      "complete": 2442,
+      "violations": 68772
+    },
+    "Stream": {
+      "paths": 1353,
+      "empty": 297,
+      "complete": 1056,
+      "violations": 0
+    }
+  },
+  "legend": {
+    "onActivityCreated": "C",
+    "onStart": "S",
+    "onResume": "R",
+    "onPause": "P",
+    "onStop": "T",
+    "onDestroy": "D"
+  },
+  "projection": {
+    "joint": "Parts before, inside and after the generated running window are separated by |. A dash is empty. Number allocations from 1 per path. Retain callback order across all receivers and equal IDs across parts. Erase local names, sites, classes and guards.",
+    "joint_visit": "Additionally record whether the running body was entered or skipped.",
+    "joint_host": "Additionally merge direct nonconstructor host calls (H.method) in execution order with joint. Do not supply absent host calls. Exclude other callback objects.",
+    "joint_host_visit": "Both refinements of joint.",
+    "entry_order_pairs": "Sum the distinct order counts within each (app, component).",
+    "global_orders": "Size of the union with entry identity removed."
+  },
+  "set_check": "Shared is a subset of Stream. Stream equals Independent in every view at every entry.",
+  "orders": {
+    "joint": {
+      "Shared": {
+        "entry_order_pairs": 33,
+        "global_orders": 1,
+        "entries_by_order_count": {
+          "1": 33
+        }
+      },
+      "Independent": {
+        "entry_order_pairs": 231,
+        "global_orders": 7,
+        "entries_by_order_count": {
+          "7": 33
+        }
+      },
+      "Stream": {
+        "entry_order_pairs": 231,
+        "global_orders": 7,
+        "entries_by_order_count": {
+          "7": 33
+        }
+      }
+    },
+    "joint_visit": {
+      "Shared": {
+        "entry_order_pairs": 33,
+        "global_orders": 1,
+        "entries_by_order_count": {
+          "1": 33
+        }
+      },
+      "Independent": {
+        "entry_order_pairs": 264,
+        "global_orders": 8,
+        "entries_by_order_count": {
+          "8": 33
+        }
+      },
+      "Stream": {
+        "entry_order_pairs": 264,
+        "global_orders": 8,
+        "entries_by_order_count": {
+          "8": 33
+        }
+      }
+    },
+    "joint_host": {
+      "Shared": {
+        "entry_order_pairs": 33,
+        "global_orders": 7,
+        "entries_by_order_count": {
+          "1": 33
+        }
+      },
+      "Independent": {
+        "entry_order_pairs": 371,
+        "global_orders": 49,
+        "entries_by_order_count": {
+          "7": 13,
+          "14": 20
+        }
+      },
+      "Stream": {
+        "entry_order_pairs": 371,
+        "global_orders": 49,
+        "entries_by_order_count": {
+          "7": 13,
+          "14": 20
+        }
+      }
+    },
+    "joint_host_visit": {
+      "Shared": {
+        "entry_order_pairs": 33,
+        "global_orders": 7,
+        "entries_by_order_count": {
+          "1": 33
+        }
+      },
+      "Independent": {
+        "entry_order_pairs": 424,
+        "global_orders": 56,
+        "entries_by_order_count": {
+          "8": 13,
+          "16": 20
+        }
+      },
+      "Stream": {
+        "entry_order_pairs": 424,
+        "global_orders": 56,
+        "entries_by_order_count": {
+          "8": 13,
+          "16": 20
+        }
+      }
+    }
+  },
+  "paths_per_joint_order_at_each_entry": {
+    "- | 1C 1S 1R 1P 1T 1D | -": {
+      "Shared": 0,
+      "Independent": 12,
+      "Stream": 4
+    },
+    "- | 1C 1S 1R 2C 2S 2R 2P 2T 2D | 1P 1T 1D": {
+      "Shared": 0,
+      "Independent": 8,
+      "Stream": 4
+    },
+    "- | 1C 1S 1R | 1P 1T 1D": {
+      "Shared": 0,
+      "Independent": 8,
+      "Stream": 4
+    },
+    "1C 1S 1R | - | 1P 1T 1D": {
+      "Shared": 0,
+      "Independent": 18,
+      "Stream": 8
+    },
+    "1C 1S 1R | 1P 1T 1D 2C 2S 2R 2P 2T 2D | -": {
+      "Shared": 1,
+      "Independent": 8,
+      "Stream": 4
+    },
+    "1C 1S 1R | 1P 1T 1D | -": {
+      "Shared": 0,
+      "Independent": 8,
+      "Stream": 4
+    },
+    "1C 1S 1R | 2C 2S 2R 2P 2T 2D | 1P 1T 1D": {
+      "Shared": 0,
+      "Independent": 12,
+      "Stream": 4
+    }
+  },
+  "entries": [
+    {
+      "app": "com.asdoi.quicktiles",
+      "component": "androidx.activity.ComponentActivity",
+      "window_guard_and_target": [
+        578,
+        1195
+      ],
+      "host_sites": {},
+      "Shared": {
+        "paths": 2,
+        "empty": 1,
+        "complete": 1,
+        "violations": 0
+      },
+      "Independent": {
+        "paths": 2177,
+        "empty": 19,
+        "complete": 74,
+        "violations": 2084
+      },
+      "Stream": {
+        "paths": 41,
+        "empty": 9,
+        "complete": 32,
+        "violations": 0
+      },
+      "orders": {
+        "joint": {
+          "Shared": 1,
+          "Independent": 7,
+          "Stream": 7
+        },
+        "joint_visit": {
+          "Shared": 1,
+          "Independent": 8,
+          "Stream": 8
+        },
+        "joint_host": {
+          "Shared": 1,
+          "Independent": 7,
+          "Stream": 7
+        },
+        "joint_host_visit": {
+          "Shared": 1,
+          "Independent": 8,
+          "Stream": 8
+        }
+      }
+    },
+    {
+      "app": "com.asdoi.quicktiles",
+      "component": "com.asdoi.quicksettings.SettingsActivity",
+      "window_guard_and_target": [
+        620,
+        1273
+      ],
+      "host_sites": {
+        "580": "onCreate",
+        "598": "onStart",
+        "608": "onPostCreate",
+        "611": "onResume",
+        "615": "onPostResume",
+        "1277": "onPause",
+        "1286": "onStop",
+        "1296": "onSaveInstanceState",
+        "1304": "onStart",
+        "1315": "onDestroy"
+      },
+      "Shared": {
+        "paths": 2,
+        "empty": 1,
+        "complete": 1,
+        "violations": 0
+      },
+      "Independent": {
+        "paths": 2177,
+        "empty": 19,
+        "complete": 74,
+        "violations": 2084
+      },
+      "Stream": {
+        "paths": 41,
+        "empty": 9,
+        "complete": 32,
+        "violations": 0
+      },
+      "orders": {
+        "joint": {
+          "Shared": 1,
+          "Independent": 7,
+          "Stream": 7
+        },
+        "joint_visit": {
+          "Shared": 1,
+          "Independent": 8,
+          "Stream": 8
+        },
+        "joint_host": {
+          "Shared": 1,
+          "Independent": 14,
+          "Stream": 14
+        },
+        "joint_host_visit": {
+          "Shared": 1,
+          "Independent": 16,
+          "Stream": 16
+        }
+      }
+    },
+    {
+      "app": "com.asdoi.quicktiles",
+      "component": "com.mikepenz.aboutlibraries.ui.LibsActivity",
+      "window_guard_and_target": [
+        594,
+        1226
+      ],
+      "host_sites": {
+        "554": "onCreate",
+        "572": "onStart",
+        "582": "onPostCreate",
+        "585": "onResume",
+        "589": "onPostResume",
+        "1230": "onPause",
+        "1239": "onStop",
+        "1249": "onSaveInstanceState",
+        "1257": "onStart",
+        "1268": "onDestroy"
+      },
+      "Shared": {
+        "paths": 2,
+        "empty": 1,
+        "complete": 1,
+        "violations": 0
+      },
+      "Independent": {
+        "paths": 2177,
+        "empty": 19,
+        "complete": 74,
+        "violations": 2084
+      },
+      "Stream": {
+        "paths": 41,
+        "empty": 9,
+        "complete": 32,
+        "violations": 0
+      },
+      "orders": {
+        "joint": {
+          "Shared": 1,
+          "Independent": 7,
+          "Stream": 7
+        },
+        "joint_visit": {
+          "Shared": 1,
+          "Independent": 8,
+          "Stream": 8
+        },
+        "joint_host": {
+          "Shared": 1,
+          "Independent": 14,
+          "Stream": 14
+        },
+        "joint_host_visit": {
+          "Shared": 1,
+          "Independent": 16,
+          "Stream": 16
+        }
+      }
+    },
+    {
+      "app": "com.asdoi.quicktiles",
+      "component": "e.b.a.g",
+      "window_guard_and_target": [
+        580,
+        1197
+      ],
+      "host_sites": {
+        "540": "onCreate",
+        "558": "onStart",
+        "568": "onPostCreate",
+        "571": "onResume",
+        "575": "onPostResume",
+        "1201": "onPause",
+        "1210": "onStop",
+        "1220": "onSaveInstanceState",
+        "1228": "onStart",
+        "1239": "onDestroy"
+      },
+      "Shared": {
+        "paths": 2,
+        "empty": 1,
+        "complete": 1,
+        "violations": 0
+      },
+      "Independent": {
+        "paths": 2177,
+        "empty": 19,
+        "complete": 74,
+        "violations": 2084
+      },
+      "Stream": {
+        "paths": 41,
+        "empty": 9,
+        "complete": 32,
+        "violations": 0
+      },
+      "orders": {
+        "joint": {
+          "Shared": 1,
+          "Independent": 7,
+          "Stream": 7
+        },
+        "joint_visit": {
+          "Shared": 1,
+          "Independent": 8,
+          "Stream": 8
+        },
+        "joint_host": {
+          "Shared": 1,
+          "Independent": 14,
+          "Stream": 14
+        },
+        "joint_host_visit": {
+          "Shared": 1,
+          "Independent": 16,
+          "Stream": 16
+        }
+      }
+    },
+    {
+      "app": "com.asdoi.quicktiles",
+      "component": "e.h.a.d",
+      "window_guard_and_target": [
+        580,
+        1197
+      ],
+      "host_sites": {
+        "540": "onCreate",
+        "1220": "onSaveInstanceState"
+      },
+      "Shared": {
+        "paths": 2,
+        "empty": 1,
+        "complete": 1,
+        "violations": 0
+      },
+      "Independent": {
+        "paths": 2177,
+        "empty": 19,
+        "complete": 74,
+        "violations": 2084
+      },
+      "Stream": {
+        "paths": 41,
+        "empty": 9,
+        "complete": 32,
+        "violations": 0
+      },
+      "orders": {
+        "joint": {
+          "Shared": 1,
+          "Independent": 7,
+          "Stream": 7
+        },
+        "joint_visit": {
+          "Shared": 1,
+          "Independent": 8,
+          "Stream": 8
+        },
+        "joint_host": {
+          "Shared": 1,
+          "Independent": 14,
+          "Stream": 14
+        },
+        "joint_host_visit": {
+          "Shared": 1,
+          "Independent": 16,
+          "Stream": 16
+        }
+      }
+    },
+    {
+      "app": "com.asdoi.quicktiles",
+      "component": "e.k.a.e",
+      "window_guard_and_target": [
+        580,
+        1197
+      ],
+      "host_sites": {
+        "540": "onCreate",
+        "558": "onStart",
+        "571": "onResume",
+        "575": "onPostResume",
+        "1201": "onPause",
+        "1210": "onStop",
+        "1220": "onSaveInstanceState",
+        "1228": "onStart",
+        "1239": "onDestroy"
+      },
+      "Shared": {
+        "paths": 2,
+        "empty": 1,
+        "complete": 1,
+        "violations": 0
+      },
+      "Independent": {
+        "paths": 2177,
+        "empty": 19,
+        "complete": 74,
+        "violations": 2084
+      },
+      "Stream": {
+        "paths": 41,
+        "empty": 9,
+        "complete": 32,
+        "violations": 0
+      },
+      "orders": {
+        "joint": {
+          "Shared": 1,
+          "Independent": 7,
+          "Stream": 7
+        },
+        "joint_visit": {
+          "Shared": 1,
+          "Independent": 8,
+          "Stream": 8
+        },
+        "joint_host": {
+          "Shared": 1,
+          "Independent": 14,
+          "Stream": 14
+        },
+        "joint_host_visit": {
+          "Shared": 1,
+          "Independent": 16,
+          "Stream": 16
+        }
+      }
+    },
+    {
+      "app": "com.tuyafeng.watt",
+      "component": "androidx.activity.ComponentActivity",
+      "window_guard_and_target": [
+        640,
+        1293
+      ],
+      "host_sites": {},
+      "Shared": {
+        "paths": 2,
+        "empty": 1,
+        "complete": 1,
+        "violations": 0
+      },
+      "Independent": {
+        "paths": 2177,
+        "empty": 19,
+        "complete": 74,
+        "violations": 2084
+      },
+      "Stream": {
+        "paths": 41,
+        "empty": 9,
+        "complete": 32,
+        "violations": 0
+      },
+      "orders": {
+        "joint": {
+          "Shared": 1,
+          "Independent": 7,
+          "Stream": 7
+        },
+        "joint_visit": {
+          "Shared": 1,
+          "Independent": 8,
+          "Stream": 8
+        },
+        "joint_host": {
+          "Shared": 1,
+          "Independent": 7,
+          "Stream": 7
+        },
+        "joint_host_visit": {
+          "Shared": 1,
+          "Independent": 8,
+          "Stream": 8
+        }
+      }
+    },
+    {
+      "app": "com.tuyafeng.watt",
+      "component": "com.tuyafeng.watt.Main",
+      "window_guard_and_target": [
+        642,
+        1295
+      ],
+      "host_sites": {
+        "602": "onCreate",
+        "620": "onStart",
+        "630": "onPostCreate",
+        "633": "onResume",
+        "637": "onPostResume",
+        "1299": "onPause",
+        "1308": "onStop",
+        "1318": "onSaveInstanceState",
+        "1326": "onStart",
+        "1337": "onDestroy"
+      },
+      "Shared": {
+        "paths": 2,
+        "empty": 1,
+        "complete": 1,
+        "violations": 0
+      },
+      "Independent": {
+        "paths": 2177,
+        "empty": 19,
+        "complete": 74,
+        "violations": 2084
+      },
+      "Stream": {
+        "paths": 41,
+        "empty": 9,
+        "complete": 32,
+        "violations": 0
+      },
+      "orders": {
+        "joint": {
+          "Shared": 1,
+          "Independent": 7,
+          "Stream": 7
+        },
+        "joint_visit": {
+          "Shared": 1,
+          "Independent": 8,
+          "Stream": 8
+        },
+        "joint_host": {
+          "Shared": 1,
+          "Independent": 14,
+          "Stream": 14
+        },
+        "joint_host_visit": {
+          "Shared": 1,
+          "Independent": 16,
+          "Stream": 16
+        }
+      }
+    },
+    {
+      "app": "com.tuyafeng.watt",
+      "component": "g.b.c.j",
+      "window_guard_and_target": [
+        642,
+        1295
+      ],
+      "host_sites": {
+        "602": "onCreate",
+        "620": "onStart",
+        "630": "onPostCreate",
+        "633": "onResume",
+        "637": "onPostResume",
+        "1299": "onPause",
+        "1308": "onStop",
+        "1318": "onSaveInstanceState",
+        "1326": "onStart",
+        "1337": "onDestroy"
+      },
+      "Shared": {
+        "paths": 2,
+        "empty": 1,
+        "complete": 1,
+        "violations": 0
+      },
+      "Independent": {
+        "paths": 2177,
+        "empty": 19,
+        "complete": 74,
+        "violations": 2084
+      },
+      "Stream": {
+        "paths": 41,
+        "empty": 9,
+        "complete": 32,
+        "violations": 0
+      },
+      "orders": {
+        "joint": {
+          "Shared": 1,
+          "Independent": 7,
+          "Stream": 7
+        },
+        "joint_visit": {
+          "Shared": 1,
+          "Independent": 8,
+          "Stream": 8
+        },
+        "joint_host": {
+          "Shared": 1,
+          "Independent": 14,
+          "Stream": 14
+        },
+        "joint_host_visit": {
+          "Shared": 1,
+          "Independent": 16,
+          "Stream": 16
+        }
+      }
+    },
+    {
+      "app": "com.tuyafeng.watt",
+      "component": "g.h.b.f",
+      "window_guard_and_target": [
+        642,
+        1295
+      ],
+      "host_sites": {
+        "602": "onCreate",
+        "1318": "onSaveInstanceState"
+      },
+      "Shared": {
+        "paths": 2,
+        "empty": 1,
+        "complete": 1,
+        "violations": 0
+      },
+      "Independent": {
+        "paths": 2177,
+        "empty": 19,
+        "complete": 74,
+        "violations": 2084
+      },
+      "Stream": {
+        "paths": 41,
+        "empty": 9,
+        "complete": 32,
+        "violations": 0
+      },
+      "orders": {
+        "joint": {
+          "Shared": 1,
+          "Independent": 7,
+          "Stream": 7
+        },
+        "joint_visit": {
+          "Shared": 1,
+          "Independent": 8,
+          "Stream": 8
+        },
+        "joint_host": {
+          "Shared": 1,
+          "Independent": 14,
+          "Stream": 14
+        },
+        "joint_host_visit": {
+          "Shared": 1,
+          "Independent": 16,
+          "Stream": 16
+        }
+      }
+    },
+    {
+      "app": "com.tuyafeng.watt",
+      "component": "g.l.b.o",
+      "window_guard_and_target": [
+        642,
+        1295
+      ],
+      "host_sites": {
+        "602": "onCreate",
+        "620": "onStart",
+        "633": "onResume",
+        "637": "onPostResume",
+        "1299": "onPause",
+        "1308": "onStop",
+        "1326": "onStart",
+        "1337": "onDestroy"
+      },
+      "Shared": {
+        "paths": 2,
+        "empty": 1,
+        "complete": 1,
+        "violations": 0
+      },
+      "Independent": {
+        "paths": 2177,
+        "empty": 19,
+        "complete": 74,
+        "violations": 2084
+      },
+      "Stream": {
+        "paths": 41,
+        "empty": 9,
+        "complete": 32,
+        "violations": 0
+      },
+      "orders": {
+        "joint": {
+          "Shared": 1,
+          "Independent": 7,
+          "Stream": 7
+        },
+        "joint_visit": {
+          "Shared": 1,
+          "Independent": 8,
+          "Stream": 8
+        },
+        "joint_host": {
+          "Shared": 1,
+          "Independent": 7,
+          "Stream": 7
+        },
+        "joint_host_visit": {
+          "Shared": 1,
+          "Independent": 8,
+          "Stream": 8
+        }
+      }
+    },
+    {
+      "app": "jp.takke.cpustats",
+      "component": "androidx.activity.ComponentActivity",
+      "window_guard_and_target": [
+        596,
+        1213
+      ],
+      "host_sites": {},
+      "Shared": {
+        "paths": 2,
+        "empty": 1,
+        "complete": 1,
+        "violations": 0
+      },
+      "Independent": {
+        "paths": 2177,
+        "empty": 19,
+        "complete": 74,
+        "violations": 2084
+      },
+      "Stream": {
+        "paths": 41,
+        "empty": 9,
+        "complete": 32,
+        "violations": 0
+      },
+      "orders": {
+        "joint": {
+          "Shared": 1,
+          "Independent": 7,
+          "Stream": 7
+        },
+        "joint_visit": {
+          "Shared": 1,
+          "Independent": 8,
+          "Stream": 8
+        },
+        "joint_host": {
+          "Shared": 1,
+          "Independent": 7,
+          "Stream": 7
+        },
+        "joint_host_visit": {
+          "Shared": 1,
+          "Independent": 8,
+          "Stream": 8
+        }
+      }
+    },
+    {
+      "app": "jp.takke.cpustats",
+      "component": "f.b.c.l",
+      "window_guard_and_target": [
+        598,
+        1215
+      ],
+      "host_sites": {
+        "558": "onCreate",
+        "576": "onStart",
+        "586": "onPostCreate",
+        "589": "onResume",
+        "593": "onPostResume",
+        "1219": "onPause",
+        "1228": "onStop",
+        "1246": "onStart",
+        "1257": "onDestroy"
+      },
+      "Shared": {
+        "paths": 2,
+        "empty": 1,
+        "complete": 1,
+        "violations": 0
+      },
+      "Independent": {
+        "paths": 2177,
+        "empty": 19,
+        "complete": 74,
+        "violations": 2084
+      },
+      "Stream": {
+        "paths": 41,
+        "empty": 9,
+        "complete": 32,
+        "violations": 0
+      },
+      "orders": {
+        "joint": {
+          "Shared": 1,
+          "Independent": 7,
+          "Stream": 7
+        },
+        "joint_visit": {
+          "Shared": 1,
+          "Independent": 8,
+          "Stream": 8
+        },
+        "joint_host": {
+          "Shared": 1,
+          "Independent": 7,
+          "Stream": 7
+        },
+        "joint_host_visit": {
+          "Shared": 1,
+          "Independent": 8,
+          "Stream": 8
+        }
+      }
+    },
+    {
+      "app": "jp.takke.cpustats",
+      "component": "f.f.b.i",
+      "window_guard_and_target": [
+        598,
+        1215
+      ],
+      "host_sites": {
+        "558": "onCreate",
+        "1238": "onSaveInstanceState"
+      },
+      "Shared": {
+        "paths": 2,
+        "empty": 1,
+        "complete": 1,
+        "violations": 0
+      },
+      "Independent": {
+        "paths": 2177,
+        "empty": 19,
+        "complete": 74,
+        "violations": 2084
+      },
+      "Stream": {
+        "paths": 41,
+        "empty": 9,
+        "complete": 32,
+        "violations": 0
+      },
+      "orders": {
+        "joint": {
+          "Shared": 1,
+          "Independent": 7,
+          "Stream": 7
+        },
+        "joint_visit": {
+          "Shared": 1,
+          "Independent": 8,
+          "Stream": 8
+        },
+        "joint_host": {
+          "Shared": 1,
+          "Independent": 14,
+          "Stream": 14
+        },
+        "joint_host_visit": {
+          "Shared": 1,
+          "Independent": 16,
+          "Stream": 16
+        }
+      }
+    },
+    {
+      "app": "jp.takke.cpustats",
+      "component": "f.i.b.p",
+      "window_guard_and_target": [
+        598,
+        1215
+      ],
+      "host_sites": {
+        "558": "onCreate",
+        "576": "onStart",
+        "589": "onResume",
+        "593": "onPostResume",
+        "1219": "onPause",
+        "1228": "onStop",
+        "1246": "onStart",
+        "1257": "onDestroy"
+      },
+      "Shared": {
+        "paths": 2,
+        "empty": 1,
+        "complete": 1,
+        "violations": 0
+      },
+      "Independent": {
+        "paths": 2177,
+        "empty": 19,
+        "complete": 74,
+        "violations": 2084
+      },
+      "Stream": {
+        "paths": 41,
+        "empty": 9,
+        "complete": 32,
+        "violations": 0
+      },
+      "orders": {
+        "joint": {
+          "Shared": 1,
+          "Independent": 7,
+          "Stream": 7
+        },
+        "joint_visit": {
+          "Shared": 1,
+          "Independent": 8,
+          "Stream": 8
+        },
+        "joint_host": {
+          "Shared": 1,
+          "Independent": 7,
+          "Stream": 7
+        },
+        "joint_host_visit": {
+          "Shared": 1,
+          "Independent": 8,
+          "Stream": 8
+        }
+      }
+    },
+    {
+      "app": "jp.takke.cpustats",
+      "component": "jp.takke.cpustats.AboutActivity",
+      "window_guard_and_target": [
+        600,
+        1220
+      ],
+      "host_sites": {
+        "560": "onCreate",
+        "578": "onStart",
+        "588": "onPostCreate",
+        "591": "onResume",
+        "595": "onPostResume",
+        "1224": "onPause",
+        "1233": "onStop",
+        "1251": "onStart",
+        "1262": "onDestroy"
+      },
+      "Shared": {
+        "paths": 2,
+        "empty": 1,
+        "complete": 1,
+        "violations": 0
+      },
+      "Independent": {
+        "paths": 2177,
+        "empty": 19,
+        "complete": 74,
+        "violations": 2084
+      },
+      "Stream": {
+        "paths": 41,
+        "empty": 9,
+        "complete": 32,
+        "violations": 0
+      },
+      "orders": {
+        "joint": {
+          "Shared": 1,
+          "Independent": 7,
+          "Stream": 7
+        },
+        "joint_visit": {
+          "Shared": 1,
+          "Independent": 8,
+          "Stream": 8
+        },
+        "joint_host": {
+          "Shared": 1,
+          "Independent": 7,
+          "Stream": 7
+        },
+        "joint_host_visit": {
+          "Shared": 1,
+          "Independent": 8,
+          "Stream": 8
+        }
+      }
+    },
+    {
+      "app": "jp.takke.cpustats",
+      "component": "jp.takke.cpustats.ConfigActivity",
+      "window_guard_and_target": [
+        608,
+        1234
+      ],
+      "host_sites": {
+        "568": "onCreate",
+        "586": "onStart",
+        "596": "onPostCreate",
+        "599": "onResume",
+        "603": "onPostResume",
+        "1238": "onPause",
+        "1247": "onStop",
+        "1265": "onStart",
+        "1276": "onDestroy"
+      },
+      "Shared": {
+        "paths": 2,
+        "empty": 1,
+        "complete": 1,
+        "violations": 0
+      },
+      "Independent": {
+        "paths": 2177,
+        "empty": 19,
+        "complete": 74,
+        "violations": 2084
+      },
+      "Stream": {
+        "paths": 41,
+        "empty": 9,
+        "complete": 32,
+        "violations": 0
+      },
+      "orders": {
+        "joint": {
+          "Shared": 1,
+          "Independent": 7,
+          "Stream": 7
+        },
+        "joint_visit": {
+          "Shared": 1,
+          "Independent": 8,
+          "Stream": 8
+        },
+        "joint_host": {
+          "Shared": 1,
+          "Independent": 7,
+          "Stream": 7
+        },
+        "joint_host_visit": {
+          "Shared": 1,
+          "Independent": 8,
+          "Stream": 8
+        }
+      }
+    },
+    {
+      "app": "jp.takke.cpustats",
+      "component": "jp.takke.cpustats.PreviewActivity",
+      "window_guard_and_target": [
+        598,
+        1215
+      ],
+      "host_sites": {
+        "558": "onCreate",
+        "576": "onStart",
+        "586": "onPostCreate",
+        "589": "onResume",
+        "593": "onPostResume",
+        "1219": "onPause",
+        "1228": "onStop",
+        "1246": "onStart",
+        "1257": "onDestroy"
+      },
+      "Shared": {
+        "paths": 2,
+        "empty": 1,
+        "complete": 1,
+        "violations": 0
+      },
+      "Independent": {
+        "paths": 2177,
+        "empty": 19,
+        "complete": 74,
+        "violations": 2084
+      },
+      "Stream": {
+        "paths": 41,
+        "empty": 9,
+        "complete": 32,
+        "violations": 0
+      },
+      "orders": {
+        "joint": {
+          "Shared": 1,
+          "Independent": 7,
+          "Stream": 7
+        },
+        "joint_visit": {
+          "Shared": 1,
+          "Independent": 8,
+          "Stream": 8
+        },
+        "joint_host": {
+          "Shared": 1,
+          "Independent": 7,
+          "Stream": 7
+        },
+        "joint_host_visit": {
+          "Shared": 1,
+          "Independent": 8,
+          "Stream": 8
+        }
+      }
+    },
+    {
+      "app": "net.easyjoin.zipnship",
+      "component": "a.b.c.h",
+      "window_guard_and_target": [
+        496,
+        981
+      ],
+      "host_sites": {
+        "456": "onCreate",
+        "474": "onStart",
+        "484": "onPostCreate",
+        "487": "onResume",
+        "491": "onPostResume",
+        "985": "onPause",
+        "994": "onStop",
+        "1004": "onSaveInstanceState",
+        "1012": "onStart",
+        "1023": "onDestroy"
+      },
+      "Shared": {
+        "paths": 2,
+        "empty": 1,
+        "complete": 1,
+        "violations": 0
+      },
+      "Independent": {
+        "paths": 2177,
+        "empty": 19,
+        "complete": 74,
+        "violations": 2084
+      },
+      "Stream": {
+        "paths": 41,
+        "empty": 9,
+        "complete": 32,
+        "violations": 0
+      },
+      "orders": {
+        "joint": {
+          "Shared": 1,
+          "Independent": 7,
+          "Stream": 7
+        },
+        "joint_visit": {
+          "Shared": 1,
+          "Independent": 8,
+          "Stream": 8
+        },
+        "joint_host": {
+          "Shared": 1,
+          "Independent": 14,
+          "Stream": 14
+        },
+        "joint_host_visit": {
+          "Shared": 1,
+          "Independent": 16,
+          "Stream": 16
+        }
+      }
+    },
+    {
+      "app": "net.easyjoin.zipnship",
+      "component": "a.e.b.g",
+      "window_guard_and_target": [
+        496,
+        981
+      ],
+      "host_sites": {
+        "456": "onCreate",
+        "1004": "onSaveInstanceState"
+      },
+      "Shared": {
+        "paths": 2,
+        "empty": 1,
+        "complete": 1,
+        "violations": 0
+      },
+      "Independent": {
+        "paths": 2177,
+        "empty": 19,
+        "complete": 74,
+        "violations": 2084
+      },
+      "Stream": {
+        "paths": 41,
+        "empty": 9,
+        "complete": 32,
+        "violations": 0
+      },
+      "orders": {
+        "joint": {
+          "Shared": 1,
+          "Independent": 7,
+          "Stream": 7
+        },
+        "joint_visit": {
+          "Shared": 1,
+          "Independent": 8,
+          "Stream": 8
+        },
+        "joint_host": {
+          "Shared": 1,
+          "Independent": 14,
+          "Stream": 14
+        },
+        "joint_host_visit": {
+          "Shared": 1,
+          "Independent": 16,
+          "Stream": 16
+        }
+      }
+    },
+    {
+      "app": "net.easyjoin.zipnship",
+      "component": "a.i.a.d",
+      "window_guard_and_target": [
+        496,
+        981
+      ],
+      "host_sites": {
+        "456": "onCreate",
+        "474": "onStart",
+        "487": "onResume",
+        "491": "onPostResume",
+        "985": "onPause",
+        "994": "onStop",
+        "1004": "onSaveInstanceState",
+        "1012": "onStart",
+        "1023": "onDestroy"
+      },
+      "Shared": {
+        "paths": 2,
+        "empty": 1,
+        "complete": 1,
+        "violations": 0
+      },
+      "Independent": {
+        "paths": 2177,
+        "empty": 19,
+        "complete": 74,
+        "violations": 2084
+      },
+      "Stream": {
+        "paths": 41,
+        "empty": 9,
+        "complete": 32,
+        "violations": 0
+      },
+      "orders": {
+        "joint": {
+          "Shared": 1,
+          "Independent": 7,
+          "Stream": 7
+        },
+        "joint_visit": {
+          "Shared": 1,
+          "Independent": 8,
+          "Stream": 8
+        },
+        "joint_host": {
+          "Shared": 1,
+          "Independent": 14,
+          "Stream": 14
+        },
+        "joint_host_visit": {
+          "Shared": 1,
+          "Independent": 16,
+          "Stream": 16
+        }
+      }
+    },
+    {
+      "app": "net.easyjoin.zipnship",
+      "component": "androidx.activity.ComponentActivity",
+      "window_guard_and_target": [
+        494,
+        979
+      ],
+      "host_sites": {},
+      "Shared": {
+        "paths": 2,
+        "empty": 1,
+        "complete": 1,
+        "violations": 0
+      },
+      "Independent": {
+        "paths": 2177,
+        "empty": 19,
+        "complete": 74,
+        "violations": 2084
+      },
+      "Stream": {
+        "paths": 41,
+        "empty": 9,
+        "complete": 32,
+        "violations": 0
+      },
+      "orders": {
+        "joint": {
+          "Shared": 1,
+          "Independent": 7,
+          "Stream": 7
+        },
+        "joint_visit": {
+          "Shared": 1,
+          "Independent": 8,
+          "Stream": 8
+        },
+        "joint_host": {
+          "Shared": 1,
+          "Independent": 7,
+          "Stream": 7
+        },
+        "joint_host_visit": {
+          "Shared": 1,
+          "Independent": 8,
+          "Stream": 8
+        }
+      }
+    },
+    {
+      "app": "net.easyjoin.zipnship",
+      "component": "net.easyjoin.zipnship.activity.MainActivity",
+      "window_guard_and_target": [
+        500,
+        991
+      ],
+      "host_sites": {
+        "460": "onCreate",
+        "478": "onStart",
+        "488": "onPostCreate",
+        "491": "onResume",
+        "495": "onPostResume",
+        "995": "onPause",
+        "1004": "onStop",
+        "1014": "onSaveInstanceState",
+        "1022": "onStart",
+        "1033": "onDestroy"
+      },
+      "Shared": {
+        "paths": 2,
+        "empty": 1,
+        "complete": 1,
+        "violations": 0
+      },
+      "Independent": {
+        "paths": 2177,
+        "empty": 19,
+        "complete": 74,
+        "violations": 2084
+      },
+      "Stream": {
+        "paths": 41,
+        "empty": 9,
+        "complete": 32,
+        "violations": 0
+      },
+      "orders": {
+        "joint": {
+          "Shared": 1,
+          "Independent": 7,
+          "Stream": 7
+        },
+        "joint_visit": {
+          "Shared": 1,
+          "Independent": 8,
+          "Stream": 8
+        },
+        "joint_host": {
+          "Shared": 1,
+          "Independent": 14,
+          "Stream": 14
+        },
+        "joint_host_visit": {
+          "Shared": 1,
+          "Independent": 16,
+          "Stream": 16
+        }
+      }
+    },
+    {
+      "app": "net.easyjoin.zipnship",
+      "component": "net.easyjoin.zipnship.activity.UnzipActivity",
+      "window_guard_and_target": [
+        512,
+        1018
+      ],
+      "host_sites": {
+        "472": "onCreate",
+        "490": "onStart",
+        "500": "onPostCreate",
+        "503": "onResume",
+        "507": "onPostResume",
+        "1022": "onPause",
+        "1031": "onStop",
+        "1041": "onSaveInstanceState",
+        "1049": "onStart",
+        "1060": "onDestroy"
+      },
+      "Shared": {
+        "paths": 2,
+        "empty": 1,
+        "complete": 1,
+        "violations": 0
+      },
+      "Independent": {
+        "paths": 2177,
+        "empty": 19,
+        "complete": 74,
+        "violations": 2084
+      },
+      "Stream": {
+        "paths": 41,
+        "empty": 9,
+        "complete": 32,
+        "violations": 0
+      },
+      "orders": {
+        "joint": {
+          "Shared": 1,
+          "Independent": 7,
+          "Stream": 7
+        },
+        "joint_visit": {
+          "Shared": 1,
+          "Independent": 8,
+          "Stream": 8
+        },
+        "joint_host": {
+          "Shared": 1,
+          "Independent": 14,
+          "Stream": 14
+        },
+        "joint_host_visit": {
+          "Shared": 1,
+          "Independent": 16,
+          "Stream": 16
+        }
+      }
+    },
+    {
+      "app": "net.easyjoin.zipnship",
+      "component": "net.easyjoin.zipnship.activity.ZipActivity",
+      "window_guard_and_target": [
+        504,
+        1001
+      ],
+      "host_sites": {
+        "464": "onCreate",
+        "482": "onStart",
+        "492": "onPostCreate",
+        "495": "onResume",
+        "499": "onPostResume",
+        "1005": "onPause",
+        "1014": "onStop",
+        "1024": "onSaveInstanceState",
+        "1032": "onStart",
+        "1043": "onDestroy"
+      },
+      "Shared": {
+        "paths": 2,
+        "empty": 1,
+        "complete": 1,
+        "violations": 0
+      },
+      "Independent": {
+        "paths": 2177,
+        "empty": 19,
+        "complete": 74,
+        "violations": 2084
+      },
+      "Stream": {
+        "paths": 41,
+        "empty": 9,
+        "complete": 32,
+        "violations": 0
+      },
+      "orders": {
+        "joint": {
+          "Shared": 1,
+          "Independent": 7,
+          "Stream": 7
+        },
+        "joint_visit": {
+          "Shared": 1,
+          "Independent": 8,
+          "Stream": 8
+        },
+        "joint_host": {
+          "Shared": 1,
+          "Independent": 14,
+          "Stream": 14
+        },
+        "joint_host_visit": {
+          "Shared": 1,
+          "Independent": 16,
+          "Stream": 16
+        }
+      }
+    },
+    {
+      "app": "xyz.myachin.downloader",
+      "component": "androidx.activity.ComponentActivity",
+      "window_guard_and_target": [
+        502,
+        1035
+      ],
+      "host_sites": {},
+      "Shared": {
+        "paths": 2,
+        "empty": 1,
+        "complete": 1,
+        "violations": 0
+      },
+      "Independent": {
+        "paths": 2177,
+        "empty": 19,
+        "complete": 74,
+        "violations": 2084
+      },
+      "Stream": {
+        "paths": 41,
+        "empty": 9,
+        "complete": 32,
+        "violations": 0
+      },
+      "orders": {
+        "joint": {
+          "Shared": 1,
+          "Independent": 7,
+          "Stream": 7
+        },
+        "joint_visit": {
+          "Shared": 1,
+          "Independent": 8,
+          "Stream": 8
+        },
+        "joint_host": {
+          "Shared": 1,
+          "Independent": 7,
+          "Stream": 7
+        },
+        "joint_host_visit": {
+          "Shared": 1,
+          "Independent": 8,
+          "Stream": 8
+        }
+      }
+    },
+    {
+      "app": "xyz.myachin.downloader",
+      "component": "b.b.c.g",
+      "window_guard_and_target": [
+        504,
+        1037
+      ],
+      "host_sites": {
+        "464": "onCreate",
+        "482": "onStart",
+        "492": "onPostCreate",
+        "495": "onResume",
+        "499": "onPostResume",
+        "1041": "onPause",
+        "1050": "onStop",
+        "1060": "onSaveInstanceState",
+        "1068": "onStart",
+        "1079": "onDestroy"
+      },
+      "Shared": {
+        "paths": 2,
+        "empty": 1,
+        "complete": 1,
+        "violations": 0
+      },
+      "Independent": {
+        "paths": 2177,
+        "empty": 19,
+        "complete": 74,
+        "violations": 2084
+      },
+      "Stream": {
+        "paths": 41,
+        "empty": 9,
+        "complete": 32,
+        "violations": 0
+      },
+      "orders": {
+        "joint": {
+          "Shared": 1,
+          "Independent": 7,
+          "Stream": 7
+        },
+        "joint_visit": {
+          "Shared": 1,
+          "Independent": 8,
+          "Stream": 8
+        },
+        "joint_host": {
+          "Shared": 1,
+          "Independent": 14,
+          "Stream": 14
+        },
+        "joint_host_visit": {
+          "Shared": 1,
+          "Independent": 16,
+          "Stream": 16
+        }
+      }
+    },
+    {
+      "app": "xyz.myachin.downloader",
+      "component": "b.h.b.f",
+      "window_guard_and_target": [
+        504,
+        1037
+      ],
+      "host_sites": {
+        "464": "onCreate",
+        "1060": "onSaveInstanceState"
+      },
+      "Shared": {
+        "paths": 2,
+        "empty": 1,
+        "complete": 1,
+        "violations": 0
+      },
+      "Independent": {
+        "paths": 2177,
+        "empty": 19,
+        "complete": 74,
+        "violations": 2084
+      },
+      "Stream": {
+        "paths": 41,
+        "empty": 9,
+        "complete": 32,
+        "violations": 0
+      },
+      "orders": {
+        "joint": {
+          "Shared": 1,
+          "Independent": 7,
+          "Stream": 7
+        },
+        "joint_visit": {
+          "Shared": 1,
+          "Independent": 8,
+          "Stream": 8
+        },
+        "joint_host": {
+          "Shared": 1,
+          "Independent": 14,
+          "Stream": 14
+        },
+        "joint_host_visit": {
+          "Shared": 1,
+          "Independent": 16,
+          "Stream": 16
+        }
+      }
+    },
+    {
+      "app": "xyz.myachin.downloader",
+      "component": "b.k.b.e",
+      "window_guard_and_target": [
+        504,
+        1037
+      ],
+      "host_sites": {
+        "464": "onCreate",
+        "482": "onStart",
+        "495": "onResume",
+        "499": "onPostResume",
+        "1041": "onPause",
+        "1050": "onStop",
+        "1060": "onSaveInstanceState",
+        "1068": "onStart",
+        "1079": "onDestroy"
+      },
+      "Shared": {
+        "paths": 2,
+        "empty": 1,
+        "complete": 1,
+        "violations": 0
+      },
+      "Independent": {
+        "paths": 2177,
+        "empty": 19,
+        "complete": 74,
+        "violations": 2084
+      },
+      "Stream": {
+        "paths": 41,
+        "empty": 9,
+        "complete": 32,
+        "violations": 0
+      },
+      "orders": {
+        "joint": {
+          "Shared": 1,
+          "Independent": 7,
+          "Stream": 7
+        },
+        "joint_visit": {
+          "Shared": 1,
+          "Independent": 8,
+          "Stream": 8
+        },
+        "joint_host": {
+          "Shared": 1,
+          "Independent": 14,
+          "Stream": 14
+        },
+        "joint_host_visit": {
+          "Shared": 1,
+          "Independent": 16,
+          "Stream": 16
+        }
+      }
+    },
+    {
+      "app": "xyz.myachin.downloader",
+      "component": "xyz.myachin.downloader.ui.DisableIconActivity",
+      "window_guard_and_target": [
+        506,
+        1042
+      ],
+      "host_sites": {
+        "466": "onCreate",
+        "484": "onStart",
+        "494": "onPostCreate",
+        "497": "onResume",
+        "501": "onPostResume",
+        "1046": "onPause",
+        "1055": "onStop",
+        "1065": "onSaveInstanceState",
+        "1073": "onStart",
+        "1084": "onDestroy"
+      },
+      "Shared": {
+        "paths": 2,
+        "empty": 1,
+        "complete": 1,
+        "violations": 0
+      },
+      "Independent": {
+        "paths": 2177,
+        "empty": 19,
+        "complete": 74,
+        "violations": 2084
+      },
+      "Stream": {
+        "paths": 41,
+        "empty": 9,
+        "complete": 32,
+        "violations": 0
+      },
+      "orders": {
+        "joint": {
+          "Shared": 1,
+          "Independent": 7,
+          "Stream": 7
+        },
+        "joint_visit": {
+          "Shared": 1,
+          "Independent": 8,
+          "Stream": 8
+        },
+        "joint_host": {
+          "Shared": 1,
+          "Independent": 14,
+          "Stream": 14
+        },
+        "joint_host_visit": {
+          "Shared": 1,
+          "Independent": 16,
+          "Stream": 16
+        }
+      }
+    },
+    {
+      "app": "xyz.myachin.downloader",
+      "component": "xyz.myachin.downloader.ui.SettingsActivity",
+      "window_guard_and_target": [
+        515,
+        1060
+      ],
+      "host_sites": {
+        "475": "onCreate",
+        "493": "onStart",
+        "503": "onPostCreate",
+        "506": "onResume",
+        "510": "onPostResume",
+        "1064": "onPause",
+        "1073": "onStop",
+        "1083": "onSaveInstanceState",
+        "1091": "onStart",
+        "1102": "onDestroy"
+      },
+      "Shared": {
+        "paths": 2,
+        "empty": 1,
+        "complete": 1,
+        "violations": 0
+      },
+      "Independent": {
+        "paths": 2177,
+        "empty": 19,
+        "complete": 74,
+        "violations": 2084
+      },
+      "Stream": {
+        "paths": 41,
+        "empty": 9,
+        "complete": 32,
+        "violations": 0
+      },
+      "orders": {
+        "joint": {
+          "Shared": 1,
+          "Independent": 7,
+          "Stream": 7
+        },
+        "joint_visit": {
+          "Shared": 1,
+          "Independent": 8,
+          "Stream": 8
+        },
+        "joint_host": {
+          "Shared": 1,
+          "Independent": 14,
+          "Stream": 14
+        },
+        "joint_host_visit": {
+          "Shared": 1,
+          "Independent": 16,
+          "Stream": 16
+        }
+      }
+    },
+    {
+      "app": "xyz.myachin.downloader",
+      "component": "xyz.myachin.downloader.ui.share.ProxySharingActivity",
+      "window_guard_and_target": [
+        504,
+        1037
+      ],
+      "host_sites": {
+        "464": "onCreate"
+      },
+      "Shared": {
+        "paths": 2,
+        "empty": 1,
+        "complete": 1,
+        "violations": 0
+      },
+      "Independent": {
+        "paths": 2177,
+        "empty": 19,
+        "complete": 74,
+        "violations": 2084
+      },
+      "Stream": {
+        "paths": 41,
+        "empty": 9,
+        "complete": 32,
+        "violations": 0
+      },
+      "orders": {
+        "joint": {
+          "Shared": 1,
+          "Independent": 7,
+          "Stream": 7
+        },
+        "joint_visit": {
+          "Shared": 1,
+          "Independent": 8,
+          "Stream": 8
+        },
+        "joint_host": {
+          "Shared": 1,
+          "Independent": 7,
+          "Stream": 7
+        },
+        "joint_host_visit": {
+          "Shared": 1,
+          "Independent": 8,
+          "Stream": 8
+        }
+      }
+    },
+    {
+      "app": "xyz.myachin.downloader",
+      "component": "xyz.myachin.downloader.ui.share.SharingActivity",
+      "window_guard_and_target": [
+        504,
+        1037
+      ],
+      "host_sites": {
+        "464": "onCreate"
+      },
+      "Shared": {
+        "paths": 2,
+        "empty": 1,
+        "complete": 1,
+        "violations": 0
+      },
+      "Independent": {
+        "paths": 2177,
+        "empty": 19,
+        "complete": 74,
+        "violations": 2084
+      },
+      "Stream": {
+        "paths": 41,
+        "empty": 9,
+        "complete": 32,
+        "violations": 0
+      },
+      "orders": {
+        "joint": {
+          "Shared": 1,
+          "Independent": 7,
+          "Stream": 7
+        },
+        "joint_visit": {
+          "Shared": 1,
+          "Independent": 8,
+          "Stream": 8
+        },
+        "joint_host": {
+          "Shared": 1,
+          "Independent": 7,
+          "Stream": 7
+        },
+        "joint_host_visit": {
+          "Shared": 1,
+          "Independent": 8,
+          "Stream": 8
+        }
+      }
+    }
+  ],
+  "input_sha256": {
+    "app.fedilab.openmaps.tsv.gz": "df57c0a60ca82b0f69c3f9be01896748dd8e11a6fe1795c0619974e85b299777",
+    "appnewnessoflifefellowshiporg.wpapp.tsv.gz": "b8285732f815f8148bfd19ba78203cf7f9cafd74012656f7a9b74196df7389c7",
+    "ch.bailu.aat.tsv.gz": "b8a078a5ff3c011a60129614ee9345bd906b426a39ab6d8e7f4af7707c0c0b38",
+    "com.alb.plusapp.tsv.gz": "e4758dc8cd02874b05db1eb9fedc3579a4da4c553352c54e1804cf0719fc75e1",
+    "com.asdoi.quicktiles.tsv.gz": "41deee9fee397a70307aa961acff59367677ea2a50639054479c9296458f5a73",
+    "com.e.ulillgo.tsv.gz": "5cc314a6a3db9ebe5ab635783094f379b4360aa716f74d35fa8a0e1ba7da75d3",
+    "com.gimranov.zandy.app.tsv.gz": "ddaeccc282d3290d4e47c8455304d4ca6c75e94a75122bef1ead2e1b1c036b05",
+    "com.mobile.bummerzaehler.tsv.gz": "4447bb17cd0e54878e83955b2f8e1c61455f0275a9a8f30bbc1b6593f6fdd6c6",
+    "com.pinayromances.twa.en.tsv.gz": "a74c1cbd09ba981b9aab9597ca25703825fd0235756bc1cb5062ee54a0487ce5",
+    "com.tuyafeng.watt.tsv.gz": "e274abf1d8bc81da6087abb3f71ac8a2bcc986192c4c5903c1943dfd35c18e90",
+    "com.uberspot.a2048_25.tsv.gz": "f8edf28f027ab07ff44ec66c73947c2ec0eb12b77ed389f160fd51eb406d8ce7",
+    "f.fajrak.barbatstudio.smartturnv2.tsv.gz": "6bb8745952611dcc161aeee5ff621bfa72db7a04beb0dcdd0d408013951b9077",
+    "it.discorsionline.discorsi.tsv.gz": "d3963d84cb84412958714ea4d649f44c8d4fe2dd1afd9410fddcd6c558e94796",
+    "jp.takke.cpustats.tsv.gz": "cef503d9c816597410a7abd62463eb68fa7046aeeb6dbd429f1a8452b3a6118a",
+    "kick.wpapp.tsv.gz": "8d29341c7dedd5891f41d5482cf2fd5bcef16fd8a31e47c5b9f39cfcfc89e2a9",
+    "kr.ieodo.tsv.gz": "c6f94090f406a60520dd963714296c8141c26ccf0e1840183f69af18a2142eb1",
+    "net.easyjoin.zipnship.tsv.gz": "9990e5546aa813164a4fdb58783d673c0c5265015fa8d0ce8146b1da855fec52",
+    "net.gitsaibot.af.tsv.gz": "14b5d151c95ec247e2ed32109f53ffd151240c89034f1cd774b31f7961c8083b",
+    "usd.aleavt.usd.tsv.gz": "65037f21f1894d223e3695967699d2a87ff52c0c9cf37d506cc63217fc6aabc9",
+    "xyz.myachin.downloader.tsv.gz": "f4dd53d198f8e38f12f317af8d2de02498197ead8a9cbcfdd739aeded1500ede"
+  }
+}

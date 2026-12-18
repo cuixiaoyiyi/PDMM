@@ -1,0 +1,15 @@
+{
+  "api": 30,
+  "apk_sha256": "faa12415984a2afbd228a78998b33929feac368f281d36af73709bf2cffd8566",
+  "end": "2026-12-16T02:01:56.103446+00:00",
+  "events": [
+    "handoff same=true blue=true",
+    "same_reference same=true blue=true",
+    "cleared same=true blue=false",
+    "copied same=false blue=true",
+    "null_argument same=false blue=false",
+    "null_return created=true consumed=false"
+  ],
+  "start": "2026-12-16T02:01:54.315196+00:00",
+  "target": 29
+}

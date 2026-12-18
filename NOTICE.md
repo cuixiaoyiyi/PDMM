@@ -1,6 +1,6 @@
 # Source and dependency notices
 
-The current implementation is in `src/rev`, `src/rev8`, and `src/shadow`. The shadow classes modify FlowDroid 2.15.1 entry-point and callback construction. Their upstream source is https://github.com/secure-software-engineering/FlowDroid/tree/v2.15.1; its licence text is preserved in `third_party/FlowDroid-LICENSE.txt`.
+The SyncDMM generator is in `syncdmm/src`. The earlier implementation is in `src/rev`, `src/rev8`, and `src/shadow`. The shadow classes modify FlowDroid 2.15.1 entry-point and callback construction. Their upstream source is https://github.com/secure-software-engineering/FlowDroid/tree/v2.15.1; its licence text is preserved in `third_party/FlowDroid-LICENSE.txt`.
 
 DMMPP and Androlic dependency files come from https://github.com/cuixiaoyiyi/DMMPP at commit `67585397c564a84295e3bd545b8e6b38438bfff8`. Their JAR contents retain their bundled notices. The dependency downloader preserves the original JAR bytes and verifies recorded SHA-256 hashes.
 

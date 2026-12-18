@@ -1,0 +1,268 @@
+{
+  "seal2_sha256": "846dc8f2fa786ea8c4702957391fed2ea8b29fb1040d78a916178a51abcc887f",
+  "index_sha256": "e7cc98bcc86ee849037165812f4214df418687a0ba5dbf114db3aab319c0d405",
+  "cohorts": {
+    "fifo_XY": {
+      "programs": 1055,
+      "unique_words": 1003,
+      "negative_controls": 5271,
+      "controls_by_kind": {
+        "host_reversed": 1055,
+        "resume_before_start": 1054,
+        "post_destroy_pause": 1054,
+        "missing_creation": 1054,
+        "wrong_destroy_receiver": 1054
+      },
+      "off": {
+        "matches": 80,
+        "missing": 975,
+        "distinct_matches": 60,
+        "false_admissions": 0
+      },
+      "on": {
+        "matches": 305,
+        "missing": 750,
+        "distinct_matches": 270,
+        "false_admissions": 0
+      },
+      "added": 225,
+      "lost": 0,
+      "added_distinct": 210,
+      "by_initial": {
+        "empty": {
+          "n": 109,
+          "off": 25,
+          "on": 78
+        },
+        "X": {
+          "n": 159,
+          "off": 20,
+          "on": 83
+        },
+        "Y": {
+          "n": 159,
+          "off": 20,
+          "on": 66
+        },
+        "XY": {
+          "n": 229,
+          "off": 15,
+          "on": 78
+        },
+        "YX": {
+          "n": 229,
+          "off": 0,
+          "on": 0
+        },
+        "XX": {
+          "n": 170,
+          "off": 0,
+          "on": 0
+        }
+      },
+      "by_overlap": {
+        "False": {
+          "n": 203,
+          "on": 163,
+          "off": 40
+        },
+        "True": {
+          "n": 852,
+          "on": 142,
+          "off": 40
+        }
+      },
+      "verdicts_sha256": "92ec3a082d715a3bd23d0e2ae85d2f4c097525d065d3a9c3f417133273aa819b",
+      "admitted_mutants": []
+    },
+    "fifo_X": {
+      "programs": 94,
+      "unique_words": 89,
+      "negative_controls": 466,
+      "controls_by_kind": {
+        "host_reversed": 94,
+        "resume_before_start": 93,
+        "post_destroy_pause": 93,
+        "missing_creation": 93,
+        "wrong_destroy_receiver": 93
+      },
+      "off": {
+        "matches": 11,
+        "missing": 83,
+        "distinct_matches": 8,
+        "false_admissions": 0
+      },
+      "on": {
+        "matches": 30,
+        "missing": 64,
+        "distinct_matches": 25,
+        "false_admissions": 0
+      },
+      "added": 19,
+      "lost": 0,
+      "added_distinct": 17,
+      "by_initial": {
+        "empty": {
+          "n": 21,
+          "off": 7,
+          "on": 15
+        },
+        "X": {
+          "n": 34,
+          "off": 4,
+          "on": 15
+        },
+        "XX": {
+          "n": 39,
+          "off": 0,
+          "on": 0
+        }
+      },
+      "by_overlap": {
+        "False": {
+          "n": 18,
+          "on": 18,
+          "off": 8
+        },
+        "True": {
+          "n": 76,
+          "on": 12,
+          "off": 3
+        }
+      },
+      "verdicts_sha256": "9ecfa15deac2c151689620e3acc950de1a0349f14a42fb6d03809b247cde3bb2",
+      "admitted_mutants": []
+    },
+    "reverse_XY": {
+      "programs": 1055,
+      "unique_words": 1003,
+      "negative_controls": 5271,
+      "controls_by_kind": {
+        "host_reversed": 1055,
+        "resume_before_start": 1054,
+        "post_destroy_pause": 1054,
+        "missing_creation": 1054,
+        "wrong_destroy_receiver": 1054
+      },
+      "off": {
+        "matches": 65,
+        "missing": 990,
+        "distinct_matches": 45,
+        "false_admissions": 0
+      },
+      "on": {
+        "matches": 290,
+        "missing": 765,
+        "distinct_matches": 255,
+        "false_admissions": 0
+      },
+      "added": 225,
+      "lost": 0,
+      "added_distinct": 210,
+      "by_initial": {
+        "empty": {
+          "n": 109,
+          "off": 25,
+          "on": 78
+        },
+        "X": {
+          "n": 159,
+          "off": 20,
+          "on": 66
+        },
+        "Y": {
+          "n": 159,
+          "off": 20,
+          "on": 83
+        },
+        "XY": {
+          "n": 229,
+          "off": 0,
+          "on": 63
+        },
+        "YX": {
+          "n": 229,
+          "off": 0,
+          "on": 0
+        },
+        "XX": {
+          "n": 170,
+          "off": 0,
+          "on": 0
+        }
+      },
+      "by_overlap": {
+        "False": {
+          "n": 203,
+          "on": 162,
+          "off": 39
+        },
+        "True": {
+          "n": 852,
+          "on": 128,
+          "off": 26
+        }
+      },
+      "verdicts_sha256": "30c8ebd8f6fdf41896038737f5906e5c67d28911541d0fe3624e64af12612ca9",
+      "admitted_mutants": []
+    },
+    "reverse_X": {
+      "programs": 94,
+      "unique_words": 89,
+      "negative_controls": 466,
+      "controls_by_kind": {
+        "host_reversed": 94,
+        "resume_before_start": 93,
+        "post_destroy_pause": 93,
+        "missing_creation": 93,
+        "wrong_destroy_receiver": 93
+      },
+      "off": {
+        "matches": 11,
+        "missing": 83,
+        "distinct_matches": 8,
+        "false_admissions": 0
+      },
+      "on": {
+        "matches": 30,
+        "missing": 64,
+        "distinct_matches": 25,
+        "false_admissions": 0
+      },
+      "added": 19,
+      "lost": 0,
+      "added_distinct": 17,
+      "by_initial": {
+        "empty": {
+          "n": 21,
+          "off": 7,
+          "on": 15
+        },
+        "X": {
+          "n": 34,
+          "off": 4,
+          "on": 15
+        },
+        "XX": {
+          "n": 39,
+          "off": 0,
+          "on": 0
+        }
+      },
+      "by_overlap": {
+        "False": {
+          "n": 18,
+          "on": 18,
+          "off": 8
+        },
+        "True": {
+          "n": 76,
+          "on": 12,
+          "off": 3
+        }
+      },
+      "verdicts_sha256": "311cb169134b2aae960dda100ed2e808836276d1cbdc2529a0a1c9bbfb5f7c2c",
+      "admitted_mutants": []
+    }
+  }
+}

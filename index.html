@@ -2,5 +2,18 @@
 <html lang="en">
 <head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>PDMM research artifact</title>
 <style>body{max-width:760px;margin:64px auto;padding:0 24px;font:18px/1.65 system-ui,sans-serif;color:#202124}h1{line-height:1.2}a{color:#1759a6}li{margin:10px 0}code{font-size:.9em}</style></head>
-<body><main><h1>PDMM</h1><p>Implementation and experiment data for <em>Lifecycle-Synchronized Dummy Main Construction for Android Program Analysis</em>.</p><p>The artifact contains Activity–Fragment lifecycle construction, role-based parameter selection, benchmark sources, and the per-run data used for the detection, parameter, and cost studies.</p><ul><li><a href="https://github.com/cuixiaoyiyi/PDMM#readme">Getting started</a></li><li><a href="https://github.com/cuixiaoyiyi/PDMM/blob/main/docs/RESULTS.md">Results and measurement definitions</a></li><li><a href="https://github.com/cuixiaoyiyi/PDMM/blob/main/docs/REPRODUCTION.md">Build and reproduction instructions</a></li><li><a href="https://github.com/cuixiaoyiyi/PDMM/tree/main/experiments/data">Experiment data</a></li><li><a href="https://github.com/cuixiaoyiyi/PDMM/blob/main/docs/VERIFICATION.md">Verification record</a></li></ul><p>The saved-data analysis runs with <code>python scripts/reproduce_results.py --output reproduced</code>.</p></main></body>
+<body>
+<main>
+<h1>PDMM</h1>
+<p>SyncDMM implementation and data for <em>Semantic Consistency in the Construction of Android Dummy Main Methods</em>.</p>
+<p>The generator tracks Fragment membership, orders callbacks at Activity transitions and binds arguments to the appropriate objects.</p>
+<ul>
+<li><a href="https://github.com/cuixiaoyiyi/PDMM#readme">Getting started</a></li>
+<li><a href="https://github.com/cuixiaoyiyi/PDMM/blob/main/syncdmm/GENERATOR.md">Build and export an Android dummy main method</a></li>
+<li><a href="https://github.com/cuixiaoyiyi/PDMM/tree/main/syncdmm">Study results and offline checks</a></li>
+<li><a href="https://github.com/cuixiaoyiyi/PDMM/blob/main/docs/RESULTS.md">Earlier PDMM experiments</a></li>
+</ul>
+<p>From the repository root, run <code>python -B -X utf8 syncdmm/verify.py</code> with Python 3.11 or later.</p>
+</main>
+</body>
 </html>

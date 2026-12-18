@@ -1,0 +1,380 @@
+    public static test.A DMMPP(android.os.Bundle, android.os.Bundle[], android.view.LayoutInflater, android.view.ViewGroup, android.os.Bundle[], android.view.LayoutInflater, android.view.ViewGroup, boolean[])
+    {
+        android.os.Bundle activityOutput_5, activityInput_8, p_9, fragmentInput_12, fragmentInput_23, fragmentOutput_31;
+        android.view.View r_16, r_27;
+        boolean z_4, attached_7, z_17, z_18, nestedAttached_20, z_28, z_29, z_30, z_32, z_33;
+        android.view.ViewGroup p_15, p_26;
+        android.os.Bundle[] p_10, p_21;
+        test.A self_1;
+        int cursor_2, capacity_3, epochIndex_11, numEpochs_13, epochIndex_22, numEpochs_24;
+        test.F frag_6, nestedFrag_19;
+        android.view.LayoutInflater p_14, p_25;
+        boolean[] preds_0;
+
+        p_9 := @parameter0: android.os.Bundle;
+
+        p_10 := @parameter1: android.os.Bundle[];
+
+        p_14 := @parameter2: android.view.LayoutInflater;
+
+        p_15 := @parameter3: android.view.ViewGroup;
+
+        p_21 := @parameter4: android.os.Bundle[];
+
+        p_25 := @parameter5: android.view.LayoutInflater;
+
+        p_26 := @parameter6: android.view.ViewGroup;
+
+        preds_0 := @parameter7: boolean[];
+
+        activityInput_8 = p_9;
+
+        epochIndex_11 = 0;
+
+        r_16 = null;
+
+        epochIndex_22 = 0;
+
+        r_27 = null;
+
+        self_1 = null;
+
+        if preds_0 == null goto label24;
+
+        cursor_2 = 0;
+
+        capacity_3 = lengthof preds_0;
+
+     label01:
+        nop;
+
+        if cursor_2 >= capacity_3 goto label24;
+
+        z_4 = preds_0[cursor_2];
+
+        cursor_2 = cursor_2 + 1;
+
+        if z_4 == 0 goto label23;
+
+        self_1 = new test.A;
+
+        specialinvoke self_1.<test.A: void <init>()>();
+
+        frag_6 = null;
+
+        if cursor_2 >= capacity_3 goto label24;
+
+        attached_7 = preds_0[cursor_2];
+
+        cursor_2 = cursor_2 + 1;
+
+        virtualinvoke self_1.<test.A: void onCreate(android.os.Bundle)>(activityInput_8);
+
+        if attached_7 == 0 goto label04;
+
+        frag_6 = new test.F;
+
+        specialinvoke frag_6.<test.F: void <init>()>();
+
+        if p_10 == null goto label25;
+
+        numEpochs_13 = lengthof p_10;
+
+        if epochIndex_11 >= numEpochs_13 goto label25;
+
+        fragmentInput_12 = p_10[epochIndex_11];
+
+        epochIndex_11 = epochIndex_11 + 1;
+
+        virtualinvoke frag_6.<test.F: void onAttach(android.app.Activity)>(self_1);
+
+        virtualinvoke frag_6.<test.F: void onAttach(android.content.Context)>(self_1);
+
+        virtualinvoke self_1.<test.A: void onAttachFragment(android.app.Fragment)>(frag_6);
+
+        virtualinvoke frag_6.<test.F: void onCreate(android.os.Bundle)>(fragmentInput_12);
+
+        r_16 = virtualinvoke frag_6.<test.F: android.view.View onCreateView(android.view.LayoutInflater,android.view.ViewGroup,android.os.Bundle)>(p_14, p_15, fragmentInput_12);
+
+        if r_16 == null goto label02;
+
+        virtualinvoke frag_6.<test.F: void onViewCreated(android.view.View,android.os.Bundle)>(r_16, fragmentInput_12);
+
+     label02:
+        nop;
+
+        virtualinvoke frag_6.<test.F: void onActivityCreated(android.os.Bundle)>(fragmentInput_12);
+
+        if r_16 == null goto label03;
+
+        virtualinvoke frag_6.<test.F: void onViewStateRestored(android.os.Bundle)>(fragmentInput_12);
+
+     label03:
+        nop;
+
+     label04:
+        nop;
+
+        virtualinvoke self_1.<test.A: void onStart()>();
+
+        if attached_7 == 0 goto label05;
+
+        virtualinvoke frag_6.<test.F: void onStart()>();
+
+     label05:
+        nop;
+
+        if cursor_2 >= capacity_3 goto label24;
+
+        z_17 = preds_0[cursor_2];
+
+        cursor_2 = cursor_2 + 1;
+
+        if z_17 == 0 goto label06;
+
+        if activityInput_8 == null goto label06;
+
+        virtualinvoke self_1.<test.A: void onRestoreInstanceState(android.os.Bundle)>(activityInput_8);
+
+     label06:
+        nop;
+
+        virtualinvoke self_1.<test.A: void onPostCreate(android.os.Bundle)>(activityInput_8);
+
+     label07:
+        nop;
+
+        activityOutput_5 = null;
+
+        virtualinvoke self_1.<test.A: void onResume()>();
+
+        if attached_7 == 0 goto label08;
+
+        virtualinvoke frag_6.<test.F: void onResume()>();
+
+     label08:
+        nop;
+
+        nop;
+
+     label09:
+        nop;
+
+        if cursor_2 >= capacity_3 goto label24;
+
+        z_18 = preds_0[cursor_2];
+
+        cursor_2 = cursor_2 + 1;
+
+        if z_18 == 0 goto label14;
+
+        if cursor_2 >= capacity_3 goto label24;
+
+        nestedAttached_20 = preds_0[cursor_2];
+
+        cursor_2 = cursor_2 + 1;
+
+        if nestedAttached_20 == 0 goto label13;
+
+        nestedFrag_19 = new test.F;
+
+        specialinvoke nestedFrag_19.<test.F: void <init>()>();
+
+        if p_21 == null goto label25;
+
+        numEpochs_24 = lengthof p_21;
+
+        if epochIndex_22 >= numEpochs_24 goto label25;
+
+        fragmentInput_23 = p_21[epochIndex_22];
+
+        epochIndex_22 = epochIndex_22 + 1;
+
+        virtualinvoke nestedFrag_19.<test.F: void onAttach(android.app.Activity)>(self_1);
+
+        virtualinvoke nestedFrag_19.<test.F: void onAttach(android.content.Context)>(self_1);
+
+        virtualinvoke self_1.<test.A: void onAttachFragment(android.app.Fragment)>(nestedFrag_19);
+
+        virtualinvoke nestedFrag_19.<test.F: void onCreate(android.os.Bundle)>(fragmentInput_23);
+
+        r_27 = virtualinvoke nestedFrag_19.<test.F: android.view.View onCreateView(android.view.LayoutInflater,android.view.ViewGroup,android.os.Bundle)>(p_25, p_26, fragmentInput_23);
+
+        if r_27 == null goto label10;
+
+        virtualinvoke nestedFrag_19.<test.F: void onViewCreated(android.view.View,android.os.Bundle)>(r_27, fragmentInput_23);
+
+     label10:
+        nop;
+
+        virtualinvoke nestedFrag_19.<test.F: void onActivityCreated(android.os.Bundle)>(fragmentInput_23);
+
+        if r_27 == null goto label11;
+
+        virtualinvoke nestedFrag_19.<test.F: void onViewStateRestored(android.os.Bundle)>(fragmentInput_23);
+
+     label11:
+        nop;
+
+        virtualinvoke nestedFrag_19.<test.F: void onStart()>();
+
+        virtualinvoke nestedFrag_19.<test.F: void onResume()>();
+
+        virtualinvoke nestedFrag_19.<test.F: void onPause()>();
+
+        virtualinvoke nestedFrag_19.<test.F: void onStop()>();
+
+        if r_27 == null goto label12;
+
+        virtualinvoke nestedFrag_19.<test.F: void onDestroyView()>();
+
+     label12:
+        nop;
+
+        r_27 = null;
+
+        virtualinvoke nestedFrag_19.<test.F: void onDestroy()>();
+
+        virtualinvoke nestedFrag_19.<test.F: void onDetach()>();
+
+     label13:
+        nop;
+
+        if cursor_2 >= capacity_3 goto label24;
+
+        z_28 = preds_0[cursor_2];
+
+        cursor_2 = cursor_2 + 1;
+
+        if z_28 == 0 goto label09;
+
+     label14:
+        nop;
+
+        if attached_7 == 0 goto label15;
+
+        virtualinvoke frag_6.<test.F: void onPause()>();
+
+     label15:
+        nop;
+
+        virtualinvoke self_1.<test.A: void onPause()>();
+
+        if cursor_2 >= capacity_3 goto label24;
+
+        z_29 = preds_0[cursor_2];
+
+        cursor_2 = cursor_2 + 1;
+
+        if z_29 == 0 goto label07;
+
+        nop;
+
+        if attached_7 == 0 goto label16;
+
+        virtualinvoke frag_6.<test.F: void onStop()>();
+
+     label16:
+        nop;
+
+        virtualinvoke self_1.<test.A: void onStop()>();
+
+        if cursor_2 >= capacity_3 goto label24;
+
+        z_30 = preds_0[cursor_2];
+
+        cursor_2 = cursor_2 + 1;
+
+        if z_30 == 0 goto label18;
+
+        if attached_7 == 0 goto label17;
+
+        fragmentOutput_31 = new android.os.Bundle;
+
+        specialinvoke fragmentOutput_31.<android.os.Bundle: void <init>()>();
+
+        virtualinvoke frag_6.<test.F: void onSaveInstanceState(android.os.Bundle)>(fragmentOutput_31);
+
+     label17:
+        nop;
+
+        activityOutput_5 = new android.os.Bundle;
+
+        specialinvoke activityOutput_5.<android.os.Bundle: void <init>()>();
+
+        virtualinvoke self_1.<test.A: void onSaveInstanceState(android.os.Bundle)>(activityOutput_5);
+
+     label18:
+        nop;
+
+        nop;
+
+        if cursor_2 >= capacity_3 goto label24;
+
+        z_32 = preds_0[cursor_2];
+
+        cursor_2 = cursor_2 + 1;
+
+        if z_32 == 0 goto label20;
+
+        virtualinvoke self_1.<test.A: void onRestart()>();
+
+        virtualinvoke self_1.<test.A: void onStart()>();
+
+        if attached_7 == 0 goto label19;
+
+        virtualinvoke frag_6.<test.F: void onStart()>();
+
+     label19:
+        nop;
+
+        goto label07;
+
+     label20:
+        nop;
+
+        if attached_7 == 0 goto label22;
+
+        if r_16 == null goto label21;
+
+        virtualinvoke frag_6.<test.F: void onDestroyView()>();
+
+     label21:
+        nop;
+
+        r_16 = null;
+
+        virtualinvoke frag_6.<test.F: void onDestroy()>();
+
+        virtualinvoke frag_6.<test.F: void onDetach()>();
+
+     label22:
+        nop;
+
+        virtualinvoke self_1.<test.A: void onDestroy()>();
+
+        activityInput_8 = activityOutput_5;
+
+        if cursor_2 >= capacity_3 goto label24;
+
+        z_33 = preds_0[cursor_2];
+
+        cursor_2 = cursor_2 + 1;
+
+        if z_33 == 0 goto label01;
+
+     label23:
+        nop;
+
+        return self_1;
+
+     label24:
+        nop;
+
+        return null;
+
+     label25:
+        nop;
+
+        return null;
+    }

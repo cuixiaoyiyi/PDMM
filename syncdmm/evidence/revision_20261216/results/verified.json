@@ -1,0 +1,17 @@
+{
+  "accepted_by_panel": {
+    "Expanded": 85,
+    "Main": 206
+  },
+  "attempts": 305,
+  "bodies": 38913,
+  "complete": 291,
+  "files": {
+    "components.csv.gz": "c7f82f292bc70992b53a06d93e8281208962edcbaafdd3b5c0b362163869bda6",
+    "fingerprint.json": "a2c4ea4d160bcf904d63a8ddead6b1fb22a7ad9d95edf03db0cf83a41023484b",
+    "matches.csv": "19d662d6569532f1bb5308dfa800c42e27e755b9652b5c977d6af8f2094aef5e",
+    "reductions.csv": "d74e3721cdf6d451e2fb0615209a1ea60e18be860851a101aaf9c8f4e221cad7",
+    "resources.csv": "97d784d6045902733340b4906cbbb4e37b4b79a164fd5bdc59a623b28e98b0fd"
+  },
+  "overlap_checks": 2748
+}
